@@ -1,5 +1,471 @@
 {
   "schema": "campus-cg-manifest-v1",
-  "updated": "2026-12-25",
-  "items": []
+  "updated": "2026-12-28",
+  "items": [
+    {
+      "id": "zerosector-52301-n1",
+      "line": "zerosector",
+      "uid": 52301,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "第零_红点坐标与空白值日室",
+      "title": "穿过校北旧雪松林·推开无名暗红双开木门的初访",
+      "subtitle": "",
+      "fx": "glitch",
+      "chars": [
+        "莫妮卡"
+      ],
+      "file": "zerosector/52301-n1.webp"
+    },
+    {
+      "id": "zerosector-52305-n2",
+      "line": "zerosector",
+      "uid": 52305,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "第零_八方对峙与共存契约",
+      "title": "寒风玄关八方对峙·球棒、电弧、便携电锯与粉笔的修罗场",
+      "subtitle": "",
+      "fx": "glitch",
+      "chars": [
+        "普瑞赛斯",
+        "莫妮卡",
+        "曾根美雪",
+        "疯狂米塔",
+        "姬法妮",
+        "樱咲莳苗",
+        "我妻由乃",
+        "莉莉丝"
+      ],
+      "file": "zerosector/52305-n2.webp"
+    },
+    {
+      "id": "zerosector-52307-n5",
+      "line": "zerosector",
+      "uid": 52307,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "第零_情人节八色心意回礼",
+      "title": "情人节八色心意回礼",
+      "subtitle": "",
+      "fx": "glitch-clear",
+      "chars": [
+        "普瑞赛斯",
+        "莫妮卡",
+        "曾根美雪",
+        "疯狂米塔",
+        "姬法妮",
+        "樱咲莳苗",
+        "我妻由乃",
+        "莉莉丝"
+      ],
+      "file": "zerosector/52307-n5.webp",
+      "anchorWords": [
+        "玄关",
+        "礼盒",
+        "纸袋",
+        "情人节"
+      ]
+    },
+    {
+      "id": "zerosector-52308-n5",
+      "line": "zerosector",
+      "uid": 52308,
+      "node": 5,
+      "lastNode": true,
+      "branch": "rg:zerosector.z08.n5.window_answer",
+      "allowUserGate": true,
+      "eventKey": "第零_如果今晚关闭这扇窗",
+      "title": "靛蓝暮色敞门送别·不再落栓的暗红木门与八道守望",
+      "subtitle": "",
+      "fx": "glitch-clear",
+      "chars": [
+        "普瑞赛斯",
+        "莫妮卡",
+        "曾根美雪",
+        "疯狂米塔",
+        "姬法妮",
+        "樱咲莳苗",
+        "我妻由乃",
+        "莉莉丝"
+      ],
+      "file": "zerosector/52308-n5.webp"
+    },
+    {
+      "id": "zerosector-52310-n4",
+      "line": "zerosector",
+      "uid": 52310,
+      "node": 4,
+      "lastNode": false,
+      "branch": "第零_普瑞赛斯_黑海石棺与静止琥珀",
+      "eventKey": "第零_普瑞赛斯_黑海石棺与静止琥珀",
+      "title": "穿破冷蓝几何星海·握住普瑞赛斯冰凉掌心的静谧破壁",
+      "subtitle": "",
+      "fx": "glitch",
+      "chars": [
+        "普瑞赛斯"
+      ],
+      "file": "zerosector/52310-n4.webp",
+      "condition": {
+        "minAffection": 50,
+        "met": true,
+        "completed": [
+          "第零_普瑞赛斯_死去行星的最后声波"
+        ]
+      }
+    },
+    {
+      "id": "zerosector-52311-n3",
+      "line": "zerosector",
+      "uid": 52311,
+      "node": 3,
+      "lastNode": false,
+      "branch": "第零_普瑞赛斯_海洋沸腾前的普通黄昏",
+      "eventKey": "第零_普瑞赛斯_海洋沸腾前的普通黄昏",
+      "title": "熔金晚霞临海长阶·长发随海风轻扬的普通黄昏",
+      "subtitle": "",
+      "fx": "glitch-clear",
+      "chars": [
+        "普瑞赛斯"
+      ],
+      "file": "zerosector/52311-n3.webp",
+      "condition": {
+        "minAffection": 75,
+        "met": true,
+        "completed": [
+          "第零_普瑞赛斯_黑海石棺与静止琥珀"
+        ]
+      }
+    },
+    {
+      "id": "zerosector-52313-n2",
+      "line": "zerosector",
+      "uid": 52313,
+      "node": 2,
+      "lastNode": false,
+      "branch": "第零_莫妮卡_无名虚空与不作弊的诗",
+      "eventKey": "第零_莫妮卡_无名虚空与不作弊的诗",
+      "title": "深紫星尘浮空教室·隔着课桌对坐的莫妮卡与白雏菊",
+      "subtitle": "",
+      "fx": "glitch",
+      "chars": [
+        "莫妮卡"
+      ],
+      "file": "zerosector/52313-n2.webp",
+      "condition": {
+        "minAffection": 50,
+        "met": true,
+        "completed": [
+          "第零_莫妮卡_五点十分的琴键与空白诗稿"
+        ]
+      }
+    },
+    {
+      "id": "zerosector-52314-n3",
+      "line": "zerosector",
+      "uid": 52314,
+      "node": 3,
+      "lastNode": false,
+      "branch": "第零_莫妮卡_现实琴声与真正的四手联弹",
+      "eventKey": "第零_莫妮卡_现实琴声与真正的四手联弹",
+      "title": "琥珀夕阳立式钢琴·指尖交错的真正四手联弹",
+      "subtitle": "",
+      "fx": "glitch-clear",
+      "chars": [
+        "莫妮卡"
+      ],
+      "file": "zerosector/52314-n3.webp",
+      "condition": {
+        "minAffection": 75,
+        "met": true,
+        "completed": [
+          "第零_莫妮卡_无名虚空与不作弊的诗"
+        ]
+      }
+    },
+    {
+      "id": "zerosector-52316-n2",
+      "line": "zerosector",
+      "uid": 52316,
+      "node": 2,
+      "lastNode": false,
+      "branch": "第零_曾根美雪_十道真话与拨不通的旧手机",
+      "eventKey": "第零_曾根美雪_十道真话与拨不通的旧手机",
+      "title": "暗红化妆镜与丝绒幕布·白胶布棒球棍与十道真话",
+      "subtitle": "",
+      "fx": "glitch",
+      "chars": [
+        "曾根美雪"
+      ],
+      "file": "zerosector/52316-n2.webp",
+      "condition": {
+        "minAffection": 50,
+        "met": true,
+        "completed": [
+          "第零_曾根美雪_屋檐下的猫与打击场全垒打"
+        ]
+      }
+    },
+    {
+      "id": "zerosector-52317-n4",
+      "line": "zerosector",
+      "uid": 52317,
+      "node": 4,
+      "lastNode": false,
+      "branch": "第零_曾根美雪_不设重来的单程戏票",
+      "eventKey": "第零_曾根美雪_不设重来的单程戏票",
+      "title": "橘色斜阳空舞台·递入掌心的淡紫暗纹单程戏票",
+      "subtitle": "",
+      "fx": "glitch-clear",
+      "chars": [
+        "曾根美雪"
+      ],
+      "file": "zerosector/52317-n4.webp",
+      "condition": {
+        "minAffection": 75,
+        "met": true,
+        "completed": [
+          "第零_曾根美雪_十道真话与拨不通的旧手机"
+        ]
+      }
+    },
+    {
+      "id": "zerosector-52319-n4",
+      "line": "zerosector",
+      "uid": 52319,
+      "node": 4,
+      "lastNode": false,
+      "branch": "第零_疯狂米塔_地下室四九七零与残缺皮囊",
+      "eventKey": "第零_疯狂米塔_地下室四九七零与残缺皮囊",
+      "title": "冷白灯泡地下室 4970 保险箱·撕下甜笑的疯狂米塔",
+      "subtitle": "",
+      "fx": "glitch",
+      "chars": [
+        "疯狂米塔"
+      ],
+      "file": "zerosector/52319-n4.webp",
+      "condition": {
+        "minAffection": 50,
+        "met": true,
+        "completed": [
+          "第零_疯狂米塔_胡萝卜汤与双人掌机夜"
+        ]
+      }
+    },
+    {
+      "id": "zerosector-52320-n3",
+      "line": "zerosector",
+      "uid": 52320,
+      "node": 3,
+      "lastNode": false,
+      "branch": "第零_疯狂米塔_不必藏进卡带的和平晚餐",
+      "eventKey": "第零_疯狂米塔_不必藏进卡带的和平晚餐",
+      "title": "暖黄顶灯胡萝卜汤·卸下尖刺的和平家常晚餐",
+      "subtitle": "",
+      "fx": "glitch-clear",
+      "chars": [
+        "疯狂米塔"
+      ],
+      "file": "zerosector/52320-n3.webp",
+      "condition": {
+        "minAffection": 75,
+        "met": true,
+        "completed": [
+          "第零_疯狂米塔_地下室四九七零与残缺皮囊"
+        ]
+      }
+    },
+    {
+      "id": "zerosector-52322-n4",
+      "line": "zerosector",
+      "uid": 52322,
+      "node": 4,
+      "lastNode": false,
+      "branch": "第零_姬法妮_失控霓虹夜与发条玩偶围猎",
+      "eventKey": "第零_姬法妮_失控霓虹夜与发条玩偶围猎",
+      "title": "粉红雪花 CRT 屏幕与实体光盘·轻拭灰尘后的凝固瞬间",
+      "subtitle": "",
+      "fx": "glitch",
+      "chars": [
+        "姬法妮"
+      ],
+      "file": "zerosector/52322-n4.webp",
+      "condition": {
+        "minAffection": 50,
+        "met": true,
+        "completed": [
+          "第零_姬法妮_九十年代樱花盘与街机双打"
+        ]
+      }
+    },
+    {
+      "id": "zerosector-52323-n5",
+      "line": "zerosector",
+      "uid": 52323,
+      "node": 5,
+      "lastNode": true,
+      "branch": "rg:zerosector.p15.n5.giffany_date",
+      "allowUserGate": true,
+      "eventKey": "第零_姬法妮_永不按下暂停的复古约会",
+      "title": "暖粉灯带像素机房·红着脸交出的「暂停/退出键」贴纸",
+      "subtitle": "",
+      "fx": "glitch-clear",
+      "chars": [
+        "姬法妮"
+      ],
+      "file": "zerosector/52323-n5.webp",
+      "condition": {
+        "minAffection": 75,
+        "met": true,
+        "completed": [
+          "第零_姬法妮_失控霓虹夜与发条玩偶围猎"
+        ]
+      }
+    },
+    {
+      "id": "zerosector-52325-n4",
+      "line": "zerosector",
+      "uid": 52325,
+      "node": 4,
+      "lastNode": false,
+      "branch": "第零_樱咲莳苗_单槽存档与迷宫走廊追逐",
+      "eventKey": "第零_樱咲莳苗_单槽存档与迷宫走廊追逐",
+      "title": "铁门暗影与旧拍立得白光·「唯一存档槽」的偏执追逐",
+      "subtitle": "",
+      "fx": "glitch",
+      "chars": [
+        "樱咲莳苗"
+      ],
+      "file": "zerosector/52325-n4.webp",
+      "condition": {
+        "minAffection": 50,
+        "met": true,
+        "completed": [
+          "第零_樱咲莳苗_旧钟天台的菠萝面包与闪光灯"
+        ]
+      }
+    },
+    {
+      "id": "zerosector-52326-n5",
+      "line": "zerosector",
+      "uid": 52326,
+      "node": 5,
+      "lastNode": true,
+      "branch": "rg:zerosector.p18.n5.makina_photo",
+      "allowUserGate": true,
+      "eventKey": "第零_樱咲莳苗_永远置顶的一号存档",
+      "title": "停摆旧大钟霞光天台·拍立得缓缓显影的一号存档",
+      "subtitle": "",
+      "fx": "glitch-clear",
+      "chars": [
+        "樱咲莳苗"
+      ],
+      "file": "zerosector/52326-n5.webp",
+      "condition": {
+        "minAffection": 75,
+        "met": true,
+        "completed": [
+          "第零_樱咲莳苗_单槽存档与迷宫走廊追逐"
+        ]
+      }
+    },
+    {
+      "id": "zerosector-52328-n4",
+      "line": "zerosector",
+      "uid": 52328,
+      "node": 4,
+      "lastNode": false,
+      "branch": "第零_我妻由乃_黄铜锁暗室与铁笼里的呼救",
+      "eventKey": "第零_我妻由乃_黄铜锁暗室与铁笼里的呼救",
+      "title": "昏黄台灯与沉重黄铜挂锁·卸下武装崩溃落泪的我妻由乃",
+      "subtitle": "",
+      "fx": "glitch",
+      "chars": [
+        "我妻由乃"
+      ],
+      "file": "zerosector/52328-n4.webp",
+      "condition": {
+        "minAffection": 50,
+        "met": true,
+        "completed": [
+          "第零_我妻由乃_完美便当与十分钟震动"
+        ]
+      }
+    },
+    {
+      "id": "zerosector-52329-n5",
+      "line": "zerosector",
+      "uid": 52329,
+      "node": 5,
+      "lastNode": true,
+      "branch": "rg:zerosector.p21.n5.yuno_sunny",
+      "allowUserGate": true,
+      "eventKey": "第零_我妻由乃_没有警报音的晴朗一日",
+      "title": "落日洋桔梗与敞开的门闩·不再碰响手机的晴朗傍晚",
+      "subtitle": "",
+      "fx": "glitch-clear",
+      "chars": [
+        "我妻由乃"
+      ],
+      "file": "zerosector/52329-n5.webp",
+      "condition": {
+        "minAffection": 75,
+        "met": true,
+        "completed": [
+          "第零_我妻由乃_黄铜锁暗室与铁笼里的呼救"
+        ]
+      }
+    },
+    {
+      "id": "zerosector-52331-n4",
+      "line": "zerosector",
+      "uid": 52331,
+      "node": 4,
+      "lastNode": false,
+      "branch": "第零_莉莉丝_银葱之森与停电的摩天轮",
+      "eventKey": "第零_莉莉丝_银葱之森与停电的摩天轮",
+      "title": "停电高空摩天轮星光座舱·「若世界说我不存在」的指尖相扣",
+      "subtitle": "",
+      "fx": "glitch",
+      "chars": [
+        "莉莉丝"
+      ],
+      "file": "zerosector/52331-n4.webp",
+      "condition": {
+        "minAffection": 50,
+        "met": true,
+        "completed": [
+          "第零_莉莉丝_时间机器烤箱与落地的草莓蛋糕"
+        ]
+      }
+    },
+    {
+      "id": "zerosector-52332-n5",
+      "line": "zerosector",
+      "uid": 52332,
+      "node": 5,
+      "lastNode": true,
+      "branch": "rg:zerosector.p24.n5.lilith_exist",
+      "allowUserGate": true,
+      "eventKey": "第零_莉莉丝_存在的你和我与窗边草莓",
+      "title": "蜜糖晚霞草莓茶角·摊开的《逐梦之典》与温暖相牵",
+      "subtitle": "",
+      "fx": "glitch-clear",
+      "chars": [
+        "莉莉丝"
+      ],
+      "file": "zerosector/52332-n5.webp",
+      "condition": {
+        "minAffection": 75,
+        "met": true,
+        "completed": [
+          "第零_莉莉丝_银葱之森与停电的摩天轮"
+        ]
+      }
+    }
+  ],
+  "repo": "campus-romance-cg"
 }
