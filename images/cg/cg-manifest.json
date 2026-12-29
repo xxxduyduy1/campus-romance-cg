@@ -1,6 +1,6 @@
 {
   "schema": "campus-cg-manifest-v1",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
     {
       "id": "zerosector-52301-n1",
@@ -465,6 +465,8401 @@
           "第零_莉莉丝_银葱之森与停电的摩天轮"
         ]
       }
+    },
+    {
+      "id": "oregairu-462-n1",
+      "line": "oregairu",
+      "uid": 462,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "春物_结衣的曲奇委托",
+      "title": "侍奉部初遇与曲奇委托",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "由比滨结衣"
+      ],
+      "file": "oregairu/462-n1.webp"
+    },
+    {
+      "id": "oregairu-479-n3",
+      "line": "oregairu",
+      "uid": 479,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "春物_萨布雷寄养与烟火旧事",
+      "title": "夏夜花火与浴衣的结衣",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "由比滨结衣"
+      ],
+      "file": "oregairu/479-n3.webp"
+    },
+    {
+      "id": "oregairu-468-n2",
+      "line": "oregairu",
+      "uid": 468,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "春物_闭幕风波与参展分工",
+      "title": "文化祭屋顶的对峙与落幕",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "相模南"
+      ],
+      "file": "oregairu/468-n2.webp"
+    },
+    {
+      "id": "oregairu-469-n5",
+      "line": "oregairu",
+      "uid": 469,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "春物_修学旅行的虚假告白",
+      "title": "京都修学旅行竹林假告白",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "由比滨结衣",
+        "雪之下雪乃"
+      ],
+      "file": "oregairu/469-n5.webp"
+    },
+    {
+      "id": "oregairu-482-n5",
+      "line": "oregairu",
+      "uid": 482,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "春物_圣诞困局与真正的求助",
+      "title": "「我想要真物」侍奉部含泪倾诉",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "由比滨结衣",
+        "雪之下雪乃"
+      ],
+      "file": "oregairu/482-n5.webp"
+    },
+    {
+      "id": "oregairu-471-n2",
+      "line": "oregairu",
+      "uid": 471,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "春物_游乐园取材与圣诞演出",
+      "title": "命运乐园取材与三人并肩",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "雪之下雪乃"
+      ],
+      "file": "oregairu/471-n2.webp"
+    },
+    {
+      "id": "oregairu-472-n6",
+      "line": "oregairu",
+      "uid": 472,
+      "node": 6,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "春物_巧克力委托与三人的愿望",
+      "title": "水族馆三人的愿望与未说出口的答案",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "由比滨结衣",
+        "雪之下雪乃"
+      ],
+      "file": "oregairu/472-n6.webp"
+    },
+    {
+      "id": "oregairu-488-n4",
+      "line": "oregairu",
+      "uid": 488,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "春物_舞会停办与竞争企划",
+      "title": "舞会停办与独自背负的雪乃",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "雪之下雪乃"
+      ],
+      "file": "oregairu/488-n4.webp"
+    },
+    {
+      "id": "oregairu-489-n5",
+      "line": "oregairu",
+      "uid": 489,
+      "node": 5,
+      "lastNode": true,
+      "branch": "rg:oregairu.312.n6.relationship",
+      "allowUserGate": true,
+      "eventKey": "春物_重启联合企划与天桥答复",
+      "title": "海滨天桥「让我扭曲你的人生」告白",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "雪之下雪乃"
+      ],
+      "file": "oregairu/489-n5.webp"
+    },
+    {
+      "id": "oregairu-473-n4",
+      "line": "oregairu",
+      "uid": 473,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "春物_联合舞会与新学年的侍奉部",
+      "title": "联合舞会晚礼服与新侍奉部重启",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "雪之下雪乃"
+      ],
+      "file": "oregairu/473-n4.webp"
+    },
+    {
+      "id": "oregairu-44022-n4",
+      "line": "oregairu",
+      "uid": 44022,
+      "node": 4,
+      "lastNode": false,
+      "branch": "rg:oregairu.29.n4.shizuka-flirt",
+      "allowUserGate": true,
+      "eventKey": "春物_小町入学、新侍奉部与平冢静的海边兜风",
+      "title": "平冢静的海边公路告别兜风",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "平冢静"
+      ],
+      "file": "oregairu/44022-n4.webp"
+    },
+    {
+      "id": "oregairu-44031-n2",
+      "line": "oregairu",
+      "uid": 44031,
+      "node": 2,
+      "lastNode": false,
+      "branch": "rg:oregairu.38.n2.hanabi-yukino",
+      "allowUserGate": true,
+      "eventKey": "春物_千叶大学首夏重聚与海滨花火下的真物",
+      "title": "大学首夏海滨花火下的真物",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "雪之下雪乃",
+        "由比滨结衣"
+      ],
+      "file": "oregairu/44031-n2.webp"
+    },
+    {
+      "id": "saekano-929-n1",
+      "line": "saekano",
+      "uid": 929,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "路人_坡道的命运邂逅",
+      "title": "四月樱花坡道与飞落的白色草帽",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "加藤惠"
+      ],
+      "file": "saekano/929-n1.webp"
+    },
+    {
+      "id": "saekano-931-n3",
+      "line": "saekano",
+      "uid": 931,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "路人_恋爱节拍器签名会",
+      "title": "霞之丘诗羽《恋爱节拍器》签名会",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "霞之丘诗羽"
+      ],
+      "file": "saekano/931-n3.webp"
+    },
+    {
+      "id": "saekano-933-n5",
+      "line": "saekano",
+      "uid": 933,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "路人_雨夜的乐团主唱",
+      "title": "Live House 舞台抱吉他的冰堂美智留",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "冰堂美智留"
+      ],
+      "file": "saekano/933-n5.webp"
+    },
+    {
+      "id": "saekano-936-n5",
+      "line": "saekano",
+      "uid": 936,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "路人_圣诞前夜的完成发布",
+      "title": "圣诞前夜第一作完成与社团欢呼",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "加藤惠",
+        "泽村·史宾瑟·英梨梨",
+        "霞之丘诗羽",
+        "冰堂美智留"
+      ],
+      "file": "saekano/936-n5.webp"
+    },
+    {
+      "id": "saekano-937-n6",
+      "line": "saekano",
+      "uid": 937,
+      "node": 6,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "路人_英梨梨的抉择",
+      "title": "三封告别信与新版包装图·英梨梨含泪的抉择",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "泽村·史宾瑟·英梨梨"
+      ],
+      "file": "saekano/937-n6.webp"
+    },
+    {
+      "id": "saekano-938-n3",
+      "line": "saekano",
+      "uid": 938,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "路人_毕业与新的开始",
+      "title": "毕业日咖啡厅与诗羽学姐的告别",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "霞之丘诗羽"
+      ],
+      "file": "saekano/938-n3.webp"
+    },
+    {
+      "id": "saekano-935-n3",
+      "line": "saekano",
+      "uid": 935,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "路人_温泉旅馆的取材合宿",
+      "title": "温泉旅馆取材合宿与浴衣夜谈",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "加藤惠"
+      ],
+      "file": "saekano/935-n3.webp"
+    },
+    {
+      "id": "saekano-939-n6",
+      "line": "saekano",
+      "uid": 939,
+      "node": 6,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "路人_红坂朱音的危殆",
+      "title": "红坂朱音病倒与接过重担的夜",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "红坂朱音"
+      ],
+      "file": "saekano/939-n6.webp"
+    },
+    {
+      "id": "saekano-44032-n3",
+      "line": "saekano",
+      "uid": 44032,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "路人_加藤惠的沉默与创作分歧",
+      "title": "加藤惠沉默的冷战与深夜长谈",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "加藤惠"
+      ],
+      "file": "saekano/44032-n3.webp"
+    },
+    {
+      "id": "saekano-44033-n4",
+      "line": "saekano",
+      "uid": 44033,
+      "node": 4,
+      "lastNode": true,
+      "branch": "rg:saekano.16.n4.megumi-vow",
+      "allowUserGate": true,
+      "eventKey": "路人_冬Comi新作完售与侦探坂告白",
+      "title": "冬 Comi 完售与侦探坂最终告白",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "加藤惠"
+      ],
+      "file": "saekano/44033-n4.webp"
+    },
+    {
+      "id": "saekano-44037-n2",
+      "line": "saekano",
+      "uid": 44037,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "路人_BlessingSoftware新企划重启夜宴",
+      "title": "Blessing Software 重启与多年后重逢",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "加藤惠",
+        "霞之丘诗羽",
+        "泽村·史宾瑟·英梨梨",
+        "冰堂美智留",
+        "波岛出海"
+      ],
+      "file": "saekano/44037-n2.webp"
+    },
+    {
+      "id": "aobuta-1013-n1",
+      "line": "aobuta",
+      "uid": 1013,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "青猪_兔女郎学姐的邂逅",
+      "title": "藤泽图书馆的野生兔女郎学姐",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "樱岛麻衣"
+      ],
+      "file": "aobuta/1013-n1.webp"
+    },
+    {
+      "id": "aobuta-1025-n3",
+      "line": "aobuta",
+      "uid": 1025,
+      "node": 3,
+      "lastNode": false,
+      "branch": "青猪_操场呼喊与麻衣归来",
+      "eventKey": "青猪_操场呼喊与麻衣归来",
+      "title": "中庭操场向全校大喊「我喜欢麻衣学姐」",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "樱岛麻衣"
+      ],
+      "file": "aobuta/1025-n3.webp"
+    },
+    {
+      "id": "aobuta-1015-n6",
+      "line": "aobuta",
+      "uid": 1015,
+      "node": 6,
+      "lastNode": false,
+      "branch": "rg:aobuta.603.n6.tomoe-confession",
+      "allowUserGate": true,
+      "eventKey": "青猪_小恶魔学妹的时间循环",
+      "title": "七里滨海岸与小恶魔学妹古贺朋绘",
+      "subtitle": "",
+      "fx": "rain",
+      "chars": [
+        "古贺朋绘"
+      ],
+      "file": "aobuta/1015-n6.webp"
+    },
+    {
+      "id": "aobuta-1016-n6",
+      "line": "aobuta",
+      "uid": 1016,
+      "node": 6,
+      "lastNode": true,
+      "branch": "rg:aobuta.604.n6.rio-confession",
+      "allowUserGate": true,
+      "eventKey": "青猪_无口小魔女的分裂",
+      "title": "海滩烟花与两个双叶理央的和解",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "双叶理央"
+      ],
+      "file": "aobuta/1016-n6.webp"
+    },
+    {
+      "id": "aobuta-1017-n5",
+      "line": "aobuta",
+      "uid": 1017,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "青猪_恋姊俏偶像的身体交换",
+      "title": "偶像舞台与丰滨和香的姐妹和解",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "丰滨和香",
+        "樱岛麻衣"
+      ],
+      "file": "aobuta/1017-n5.webp"
+    },
+    {
+      "id": "aobuta-1019-n5",
+      "line": "aobuta",
+      "uid": 1019,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "青猪_花枫的回归与枫的消失",
+      "title": "「枫」的消失与最后一本愿望日记",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "梓川花枫"
+      ],
+      "file": "aobuta/1019-n5.webp"
+    },
+    {
+      "id": "aobuta-1020-n3",
+      "line": "aobuta",
+      "uid": 1020,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:aobuta.608.n3.wedding-visit",
+      "allowUserGate": true,
+      "eventKey": "青猪_怀梦美少女的命运揭示",
+      "title": "七里滨海边身穿纯白婚纱的牧之原翔子",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "牧之原翔子"
+      ],
+      "file": "aobuta/1020-n3.webp"
+    },
+    {
+      "id": "aobuta-1021-n5",
+      "line": "aobuta",
+      "uid": 1021,
+      "node": 5,
+      "lastNode": true,
+      "branch": "青猪_圣诞夜的命运抉择",
+      "eventKey": "青猪_圣诞夜的命运抉择",
+      "title": "平安夜雪街麻衣舍身推开的瞬间",
+      "subtitle": "",
+      "fx": "snow",
+      "chars": [
+        "樱岛麻衣"
+      ],
+      "file": "aobuta/1021-n5.webp"
+    },
+    {
+      "id": "aobuta-1022-n3",
+      "line": "aobuta",
+      "uid": 1022,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:aobuta.610.n3.mai-reunion",
+      "allowUserGate": true,
+      "eventKey": "青猪_穿越时空拯救麻衣",
+      "title": "穿越时空重逢并拉住麻衣的手",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "樱岛麻衣"
+      ],
+      "file": "aobuta/1022-n3.webp"
+    },
+    {
+      "id": "aobuta-1026-n5",
+      "line": "aobuta",
+      "uid": 1026,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "青猪_翔子的抉择与奇迹重逢",
+      "title": "冬日七里滨奇迹重逢的小翔子",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "牧之原翔子"
+      ],
+      "file": "aobuta/1026-n5.webp"
+    },
+    {
+      "id": "aobuta-1023-n5",
+      "line": "aobuta",
+      "uid": 1023,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "青猪_娇怜外出妹的重生",
+      "title": "花枫迈出家门穿上制服的新生",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "梓川花枫"
+      ],
+      "file": "aobuta/1023-n5.webp"
+    },
+    {
+      "id": "aobuta-45014-n2",
+      "line": "aobuta",
+      "uid": 45014,
+      "node": 2,
+      "lastNode": false,
+      "branch": "rg:aobuta.23.n2.mai-valentine",
+      "allowUserGate": true,
+      "eventKey": "青猪_江之岛冬日海岸与落幕的青春期症候群",
+      "title": "江之岛冬日海岸落幕与牵手",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "樱岛麻衣"
+      ],
+      "file": "aobuta/45014-n2.webp"
+    },
+    {
+      "id": "tenshi-54-n1",
+      "line": "tenshi",
+      "uid": 54,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "邻家_雨天邂逅邻里初识与借伞结缘",
+      "title": "雨夜公园秋千上的湿透天使与借伞",
+      "subtitle": "",
+      "fx": "rain",
+      "chars": [
+        "椎名真昼"
+      ],
+      "file": "tenshi/54-n1.webp"
+    },
+    {
+      "id": "tenshi-55-n4",
+      "line": "tenshi",
+      "uid": 55,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "邻家_还伞与生病照料",
+      "title": "发烧夜的温柔照料与热粥",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "椎名真昼"
+      ],
+      "file": "tenshi/55-n4.webp"
+    },
+    {
+      "id": "tenshi-128-n5",
+      "line": "tenshi",
+      "uid": 128,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "邻家_从饭盒到同一张餐桌",
+      "title": "同一张餐桌的家的温度",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "椎名真昼"
+      ],
+      "file": "tenshi/128-n5.webp"
+    },
+    {
+      "id": "tenshi-131-n4",
+      "line": "tenshi",
+      "uid": 131,
+      "node": 4,
+      "lastNode": false,
+      "branch": "rg:tenshi.1126.n4.share-cake",
+      "allowUserGate": true,
+      "eventKey": "邻家_给努力的真昼一份奖励",
+      "title": "客厅互喂蛋糕的甜蜜奖励",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "椎名真昼"
+      ],
+      "file": "tenshi/131-n4.webp"
+    },
+    {
+      "id": "tenshi-58-n2",
+      "line": "tenshi",
+      "uid": 58,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "邻家_好友登门圣诞聚会与社交圈融入",
+      "title": "圣诞夜的客厅派对与红色圣诞帽",
+      "subtitle": "",
+      "fx": "snow",
+      "chars": [
+        "椎名真昼",
+        "白河千岁"
+      ],
+      "file": "tenshi/58-n2.webp"
+    },
+    {
+      "id": "tenshi-60-n4",
+      "line": "tenshi",
+      "uid": 60,
+      "node": 4,
+      "lastNode": false,
+      "branch": "rg:tenshi.1037.n1.newyear-visit",
+      "allowUserGate": true,
+      "eventKey": "邻家_神社新年参拜与暧昧情愫萌芽",
+      "title": "新年初诣身穿淡雅振袖和服的真昼",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "椎名真昼"
+      ],
+      "file": "tenshi/60-n4.webp"
+    },
+    {
+      "id": "tenshi-61-n3",
+      "line": "tenshi",
+      "uid": 61,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:tenshi.1038.n3.private-gifts",
+      "allowUserGate": true,
+      "eventKey": "邻家_情人节赠礼与白色情人节回礼",
+      "title": "情人节手工巧克力与白色情人节回礼",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "椎名真昼"
+      ],
+      "file": "tenshi/61-n3.webp"
+    },
+    {
+      "id": "tenshi-64-n6",
+      "line": "tenshi",
+      "uid": 64,
+      "node": 6,
+      "lastNode": false,
+      "branch": "rg:tenshi.1041.n6.accept-confession",
+      "allowUserGate": true,
+      "eventKey": "邻家_体育祭心意公示与归家告白",
+      "title": "体育祭冲线牵手与归家正式告白",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "椎名真昼"
+      ],
+      "file": "tenshi/64-n6.webp"
+    },
+    {
+      "id": "tenshi-70-n3",
+      "line": "tenshi",
+      "uid": 70,
+      "node": 3,
+      "lastNode": false,
+      "branch": "邻家_浴衣祭典与夏夜相处",
+      "eventKey": "邻家_浴衣祭典与夏夜相处",
+      "title": "夏夜祭典浴衣与仰望花火的侧颜",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "椎名真昼"
+      ],
+      "file": "tenshi/70-n3.webp"
+    },
+    {
+      "id": "tenshi-67-n3",
+      "line": "tenshi",
+      "uid": 67,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:tenshi.1044.n2.festival-work",
+      "allowUserGate": true,
+      "eventKey": "邻家_学园祭女仆执事与占有欲沟通",
+      "title": "学园祭女仆装天使与微醋的独占欲",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "椎名真昼"
+      ],
+      "file": "tenshi/67-n3.webp"
+    },
+    {
+      "id": "tenshi-45022-n2",
+      "line": "tenshi",
+      "uid": 45022,
+      "node": 2,
+      "lastNode": false,
+      "branch": "rg:tenshi.33.n2.mahiru-keys",
+      "allowUserGate": true,
+      "eventKey": "邻家_大学放榜、两把钥匙与诚城毕业前夕",
+      "title": "两把钥匙与迈向同一扇门的未来",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "椎名真昼"
+      ],
+      "file": "tenshi/45022-n2.webp"
+    },
+    {
+      "id": "white2-555-n3",
+      "line": "white2",
+      "uid": 555,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "白二_主唱招募与屋顶歌声",
+      "title": "夕阳音乐室与天台《White Album》初闻歌声",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "小木曾雪菜"
+      ],
+      "file": "white2/555-n3.webp"
+    },
+    {
+      "id": "white2-557-n3",
+      "line": "white2",
+      "uid": 557,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "白二_分工重整与夜间特训",
+      "title": "第二音乐室深夜特训与靠肩小憩的和纱",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "冬马和纱",
+        "小木曾雪菜"
+      ],
+      "file": "white2/557-n3.webp"
+    },
+    {
+      "id": "white2-560-n6",
+      "line": "white2",
+      "uid": 560,
+      "node": 6,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "白二_文化祭公演与三人舞台",
+      "title": "峰城文化祭三人舞台《届かない恋》",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "小木曾雪菜",
+        "冬马和纱"
+      ],
+      "file": "white2/560-n6.webp"
+    },
+    {
+      "id": "white2-561-n3",
+      "line": "white2",
+      "uid": 561,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:white2.3619.n3.confession",
+      "allowUserGate": true,
+      "eventKey": "白二_公演后的告白与友情约定",
+      "title": "第二音乐室的告白与友情约定",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "小木曾雪菜"
+      ],
+      "file": "white2/561-n3.webp"
+    },
+    {
+      "id": "white2-43010-n4",
+      "line": "white2",
+      "uid": 43010,
+      "node": 4,
+      "lastNode": false,
+      "branch": "rg:white2.27.n4.kazusa-onsen",
+      "allowUserGate": true,
+      "eventKey": "白二_雪夜温泉旅馆、失守的防线与无法回头的背叛",
+      "title": "雪夜温泉旅馆·失守的防线",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "冬马和纱"
+      ],
+      "file": "white2/43010-n4.webp"
+    },
+    {
+      "id": "white2-565-n5",
+      "line": "white2",
+      "uid": 565,
+      "node": 5,
+      "lastNode": false,
+      "branch": "rg:white2.3623.n5.confession",
+      "allowUserGate": true,
+      "eventKey": "白二_提前的生日聚会与雪中争执",
+      "title": "雪夜街头「明明是我先来的」经典修罗场",
+      "subtitle": "",
+      "fx": "snow",
+      "chars": [
+        "冬马和纱"
+      ],
+      "file": "white2/565-n5.webp"
+    },
+    {
+      "id": "white2-568-n5",
+      "line": "white2",
+      "uid": 568,
+      "node": 5,
+      "lastNode": true,
+      "branch": "rg:white2.3626.n5.future-choice",
+      "allowUserGate": true,
+      "eventKey": "白二_机场送别与未完的关系",
+      "title": "三月二日羽田机场雪中吻别（IC 终幕）",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "冬马和纱",
+        "小木曾雪菜"
+      ],
+      "file": "white2/568-n5.webp"
+    },
+    {
+      "id": "white2-43002-n4",
+      "line": "white2",
+      "uid": 43002,
+      "node": 4,
+      "lastNode": false,
+      "branch": "rg:white2.19.n4.koharu-care",
+      "allowUserGate": true,
+      "eventKey": "白二_杉浦小春的介入与直面逃避",
+      "title": "CC 篇·梅雨傍晚后巷杉浦小春的强硬介入",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "杉浦小春"
+      ],
+      "file": "white2/43002-n4.webp"
+    },
+    {
+      "id": "white2-43004-n3",
+      "line": "white2",
+      "uid": 43004,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:white2.21.n3.chiaki-backstage",
+      "allowUserGate": true,
+      "eventKey": "白二_峰城学园祭、轻音重演与千晶的真身",
+      "title": "CC 篇·峰城学园祭与和泉千晶摘下面具",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "和泉千晶"
+      ],
+      "file": "white2/43004-n3.webp"
+    },
+    {
+      "id": "white2-43005-n5",
+      "line": "white2",
+      "uid": 43005,
+      "node": 5,
+      "lastNode": true,
+      "branch": "rg:white2.22.n5.setsuna-thaw",
+      "allowUserGate": true,
+      "eventKey": "白二_圣诞前夜的礼堂崩塌与冰封融化",
+      "title": "CC 篇·平安夜空礼堂《届かない恋》冰封融化",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "小木曾雪菜"
+      ],
+      "file": "white2/43005-n5.webp"
+    },
+    {
+      "id": "white2-43007-n2",
+      "line": "white2",
+      "uid": 43007,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "白二_盛夏欧洲取材、斯特拉斯堡偶遇与酒店夜谈",
+      "title": "盛夏斯特拉斯堡运河畔偶遇和纱",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "冬马和纱"
+      ],
+      "file": "white2/43007-n2.webp"
+    },
+    {
+      "id": "white2-43012-n4-setsuna",
+      "line": "white2",
+      "uid": 43012,
+      "node": 4,
+      "lastNode": false,
+      "branch": "rg:white2.29.n4.setsuna-vow",
+      "allowUserGate": true,
+      "eventKey": "白二_冬末雪夜的最终抉择",
+      "title": "CODA 终局·冬末雪夜最终抉择（雪菜线）",
+      "subtitle": "",
+      "fx": "snow",
+      "chars": [
+        "小木曾雪菜"
+      ],
+      "file": "white2/43012-n4-setsuna.webp"
+    },
+    {
+      "id": "white2-43012-n5-kazusa",
+      "line": "white2",
+      "uid": 43012,
+      "node": 5,
+      "lastNode": false,
+      "branch": "rg:white2.29.n5.kazusa-vow",
+      "allowUserGate": true,
+      "eventKey": "白二_冬末雪夜的最终抉择",
+      "title": "CODA 终局·冬末雪夜最终抉择（和纱线）",
+      "subtitle": "",
+      "fx": "snow",
+      "chars": [
+        "冬马和纱"
+      ],
+      "file": "white2/43012-n5-kazusa.webp"
+    },
+    {
+      "id": "makeine-651-n1",
+      "line": "makeine",
+      "uid": 651,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "败犬_家庭餐厅的败北目击",
+      "title": "家庭餐厅「4K 超清败北现场」八奈见痛哭",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "八奈见杏菜"
+      ],
+      "file": "makeine/651-n1.webp"
+    },
+    {
+      "id": "makeine-655-n3",
+      "line": "makeine",
+      "uid": 655,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "败犬_炎夏的田径部逃兵",
+      "title": "盛夏体育仓库与汗湿的烧盐柠檬",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "烧盐柠檬"
+      ],
+      "file": "makeine/655-n3.webp"
+    },
+    {
+      "id": "makeine-659-n1",
+      "line": "makeine",
+      "uid": 659,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "败犬_勇敢的告白与失恋",
+      "title": "夏夜海滨小鞠知花勇敢告白与失恋痛哭",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "小鞠知花"
+      ],
+      "file": "makeine/659-n1.webp"
+    },
+    {
+      "id": "makeine-52001-n6",
+      "line": "makeine",
+      "uid": 52001,
+      "node": 6,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "败犬_石蕗祭的食之阅读与小鞠的孤军奋战",
+      "title": "石蕗祭旧校舍逃生梯小鞠崩溃哭泣",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "小鞠知花"
+      ],
+      "file": "makeine/52001-n6.webp"
+    },
+    {
+      "id": "makeine-666-n7",
+      "line": "makeine",
+      "uid": 666,
+      "node": 7,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "败犬_圣诞节的败犬联盟",
+      "title": "市政厅瞭望厅·刻错名字的钢珠笔 Anna Yanami",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "八奈见杏菜"
+      ],
+      "file": "makeine/666-n7.webp"
+    },
+    {
+      "id": "makeine-52002-n6",
+      "line": "makeine",
+      "uid": 52002,
+      "node": 6,
+      "lastNode": true,
+      "branch": "rg:makeine.new2.n6.shikiya-eve",
+      "allowUserGate": true,
+      "eventKey": "败犬_被没收的同人志与圣诞夜的指尖约定",
+      "title": "圣诞夜苍白辣妹志喜屋梦子的温柔靠近",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "志喜屋梦子",
+        "月之木古都"
+      ],
+      "file": "makeine/52002-n6.webp"
+    },
+    {
+      "id": "makeine-52003-n5",
+      "line": "makeine",
+      "uid": 52003,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "败犬_桃园中学潜入大作战与二月十四日",
+      "title": "桃园中学潜入与温水佳树的完美妹妹笑容",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "温水佳树"
+      ],
+      "file": "makeine/52003-n5.webp"
+    },
+    {
+      "id": "makeine-673-n6",
+      "line": "makeine",
+      "uid": 673,
+      "node": 6,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "败犬_烧盐柠檬的退部危机",
+      "title": "夕阳田径场与烧盐柠檬的一对一冲刺决胜",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "烧盐柠檬"
+      ],
+      "file": "makeine/673-n6.webp"
+    },
+    {
+      "id": "makeine-668-n5",
+      "line": "makeine",
+      "uid": 668,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "败犬_白玉莉子的复仇大作战",
+      "title": "小圣堂纯白婚纱·白玉莉子的复仇大作战",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "白玉莉子"
+      ],
+      "file": "makeine/668-n5.webp"
+    },
+    {
+      "id": "makeine-678-n6",
+      "line": "makeine",
+      "uid": 678,
+      "node": 6,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "败犬_选举风波",
+      "title": "体育馆学生会选举演说与马剃天爱星的逆转",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "马剃天爱星"
+      ],
+      "file": "makeine/678-n6.webp"
+    },
+    {
+      "id": "makeine-45029-n3",
+      "line": "makeine",
+      "uid": 45029,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:makeine.22.n3.anna-vow",
+      "allowUserGate": true,
+      "eventKey": "败犬_冬日家庭餐厅长谈与不再当败犬的宣言",
+      "title": "冬日家庭餐厅重访与八奈见不再当败犬的告白",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "八奈见杏菜"
+      ],
+      "file": "makeine/45029-n3.webp"
+    },
+    {
+      "id": "sakura-1078-n4",
+      "line": "sakura",
+      "uid": 1078,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "樱花庄_流放樱花庄与真白降临",
+      "title": "樱花庄 202 室初见画布前的椎名真白",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "椎名真白"
+      ],
+      "file": "sakura/1078-n4.webp"
+    },
+    {
+      "id": "sakura-1080-n3",
+      "line": "sakura",
+      "uid": 1080,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "樱花庄_七海搬入与三角萌芽",
+      "title": "青山七海搬入樱花庄与努力的马尾少女",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "青山七海",
+        "上井草美咲"
+      ],
+      "file": "sakura/1080-n3.webp"
+    },
+    {
+      "id": "sakura-1081-n4",
+      "line": "sakura",
+      "uid": 1081,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "樱花庄_丽塔来袭与真白的过去",
+      "title": "英国少女丽塔来访与伦敦旧画室真相",
+      "subtitle": "",
+      "fx": "maple",
+      "chars": [
+        "丽塔·爱因兹沃斯",
+        "椎名真白"
+      ],
+      "file": "sakura/1081-n4.webp"
+    },
+    {
+      "id": "sakura-1082-n3",
+      "line": "sakura",
+      "uid": 1082,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "樱花庄_银河猫喵波隆与文化祭",
+      "title": "《银河猫喵波隆》文化祭公演全场掌声",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "青山七海",
+        "椎名真白",
+        "上井草美咲"
+      ],
+      "file": "sakura/1082-n3.webp"
+    },
+    {
+      "id": "sakura-1084-n3",
+      "line": "sakura",
+      "uid": 1084,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "樱花庄_圣诞裂痕与仁的告别",
+      "title": "平安夜雪街三鹰仁离别与美咲的眼泪",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "上井草美咲"
+      ],
+      "file": "sakura/1084-n3.webp"
+    },
+    {
+      "id": "sakura-1086-n4",
+      "line": "sakura",
+      "uid": 1086,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "樱花庄_跌入谷底后重新站起",
+      "title": "声优落选与雨夜车站崩塌痛哭的青山七海",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "青山七海"
+      ],
+      "file": "sakura/1086-n4.webp"
+    },
+    {
+      "id": "sakura-1087-n5",
+      "line": "sakura",
+      "uid": 1087,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "樱花庄_拆除危机与毕业奇迹",
+      "title": "水明毕业礼堂上井草美咲含泪演讲与全校合唱",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "上井草美咲"
+      ],
+      "file": "sakura/1087-n5.webp"
+    },
+    {
+      "id": "sakura-1088-n6",
+      "line": "sakura",
+      "uid": 1088,
+      "node": 6,
+      "lastNode": true,
+      "branch": "rg:sakurasou.811.n6.mashiro-confession",
+      "allowUserGate": true,
+      "eventKey": "樱花庄_新学年与新住人的混乱",
+      "title": "暮色美术教室·真白捧出樱花与猫的肖像画告白",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "椎名真白"
+      ],
+      "file": "sakura/1088-n6.webp"
+    },
+    {
+      "id": "sakura-1089-n6-mashiro",
+      "line": "sakura",
+      "uid": 1089,
+      "node": 6,
+      "lastNode": true,
+      "branch": "sakuraMashiro",
+      "allowUserGate": true,
+      "eventKey": "樱花庄_三人感情线爆发与最终选择",
+      "title": "函馆教堂最终选择·椎名真白轨",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "椎名真白"
+      ],
+      "file": "sakura/1089-n6-mashiro.webp"
+    },
+    {
+      "id": "sakura-1089-n6-nanami",
+      "line": "sakura",
+      "uid": 1089,
+      "node": 6,
+      "lastNode": true,
+      "branch": "sakuraNanami",
+      "allowUserGate": true,
+      "eventKey": "樱花庄_三人感情线爆发与最终选择",
+      "title": "函馆教堂最终选择·青山七海轨",
+      "subtitle": "",
+      "fx": "maple",
+      "chars": [
+        "青山七海"
+      ],
+      "file": "sakura/1089-n6-nanami.webp"
+    },
+    {
+      "id": "sakura-43017-n4",
+      "line": "sakura",
+      "uid": 43017,
+      "node": 4,
+      "lastNode": false,
+      "branch": "rg:sakurasou.20.n4.mashiro-reunion",
+      "allowUserGate": true,
+      "eventKey": "樱花庄_早春樱花庄重聚与分手一周年复合",
+      "title": "分手一周年·樱花庄庭院早春复合",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "椎名真白"
+      ],
+      "file": "sakura/43017-n4.webp"
+    },
+    {
+      "id": "kaguya-226-n1",
+      "line": "kaguya",
+      "uid": 226,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "辉夜_学生会电影票博弈与影院赴约",
+      "title": "秀知院学生会「恋爱即战争」电影票对决",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "四宫辉夜",
+        "藤原千花"
+      ],
+      "file": "kaguya/226-n1.webp"
+    },
+    {
+      "id": "kaguya-232-n4",
+      "line": "kaguya",
+      "uid": 232,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "辉夜_雨中守候与探病和解",
+      "title": "雨天探病与发烧中无比坦率的辉夜",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "四宫辉夜"
+      ],
+      "file": "kaguya/232-n4.webp"
+    },
+    {
+      "id": "kaguya-233-n5",
+      "line": "kaguya",
+      "uid": 233,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "辉夜_夏日烟花大会情愫升温",
+      "title": "「听不到烟花的声音」冲破封锁看盛夏花火",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "四宫辉夜",
+        "藤原千花",
+        "石上优"
+      ],
+      "file": "kaguya/233-n5.webp"
+    },
+    {
+      "id": "kaguya-236-n5",
+      "line": "kaguya",
+      "uid": 236,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "辉夜_学生会二次选举风波",
+      "title": "学生会选举与「我请你当我的副会长」",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "四宫辉夜"
+      ],
+      "file": "kaguya/236-n5.webp"
+    },
+    {
+      "id": "kaguya-237-n7",
+      "line": "kaguya",
+      "uid": 237,
+      "node": 7,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "辉夜_秋季运动会和子安燕相识",
+      "title": "体育祭冲线「吵死了，笨蛋」石上优睁开双眼",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "石上优",
+        "子安燕"
+      ],
+      "file": "kaguya/237-n7.webp"
+    },
+    {
+      "id": "kaguya-241-n7",
+      "line": "kaguya",
+      "uid": 241,
+      "node": 7,
+      "lastNode": true,
+      "branch": "rg:kaguya.1473.n7.clocktower-kiss",
+      "allowUserGate": true,
+      "eventKey": "辉夜_奉心祭典与心意相证",
+      "title": "奉心祭钟楼万千心形气球与「超级浪漫」之吻",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "四宫辉夜"
+      ],
+      "file": "kaguya/241-n7.webp"
+    },
+    {
+      "id": "kaguya-242-n3",
+      "line": "kaguya",
+      "uid": 242,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "辉夜_冰辉夜与不完美的一面",
+      "title": "冬日冰辉夜降临与笨拙的真意",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "四宫辉夜"
+      ],
+      "file": "kaguya/242-n3.webp"
+    },
+    {
+      "id": "kaguya-243-n5",
+      "line": "kaguya",
+      "uid": 243,
+      "node": 5,
+      "lastNode": false,
+      "branch": "rg:kaguya.1475.n5.park-kiss",
+      "allowUserGate": true,
+      "eventKey": "辉夜_圣诞节约会与正式交往",
+      "title": "圣诞夜雪中公园「不完美的我们」正式交往",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "四宫辉夜"
+      ],
+      "file": "kaguya/243-n5.webp"
+    },
+    {
+      "id": "kaguya-246-n7",
+      "line": "kaguya",
+      "uid": 246,
+      "node": 7,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "辉夜_京都修学旅行与早坂的选择",
+      "title": "京都返程后·早坂爱剪去束缚长发重获自由",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "早坂爱",
+        "四宫辉夜"
+      ],
+      "file": "kaguya/246-n7.webp"
+    },
+    {
+      "id": "kaguya-44018-n3",
+      "line": "kaguya",
+      "uid": 44018,
+      "node": 3,
+      "lastNode": false,
+      "branch": "辉夜_秀知院全员破局与夜空抢回辉夜",
+      "eventKey": "辉夜_秀知院全员破局与夜空抢回辉夜",
+      "title": "秀知院全员破局·夜空直升机绳梯抢回辉夜",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "四宫辉夜"
+      ],
+      "file": "kaguya/44018-n3.webp"
+    },
+    {
+      "id": "kaguya-44020-n4",
+      "line": "kaguya",
+      "uid": 44020,
+      "node": 4,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "辉夜_秀知院毕业式与启程前的约定",
+      "title": "秀知院毕业式与启程斯坦福前的约定",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "四宫辉夜"
+      ],
+      "file": "kaguya/44020-n4.webp"
+    },
+    {
+      "id": "gotoubun-417-n4",
+      "line": "gotoubun",
+      "uid": 417,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "五等分_转学受聘与初次相遇",
+      "title": "五张卷子，一百分",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "中野一花",
+        "中野二乃",
+        "中野三玖",
+        "中野四叶",
+        "中野五月"
+      ],
+      "file": "gotoubun/417-n4.webp"
+    },
+    {
+      "id": "gotoubun-418-n2",
+      "line": "gotoubun",
+      "uid": 418,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "五等分_三玖的历史话题与补习破冰",
+      "title": "风吹过屋顶",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "中野三玖"
+      ],
+      "file": "gotoubun/418-n2.webp"
+    },
+    {
+      "id": "gotoubun-421-n6",
+      "line": "gotoubun",
+      "uid": 421,
+      "node": 6,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "五等分_烟花大会与一花试镜",
+      "title": "五色浴衣",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "中野一花",
+        "中野二乃",
+        "中野三玖",
+        "中野四叶",
+        "中野五月"
+      ],
+      "file": "gotoubun/421-n6.webp"
+    },
+    {
+      "id": "gotoubun-425-n7",
+      "line": "gotoubun",
+      "uid": 425,
+      "node": 7,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "五等分_林间合宿与篝火约定",
+      "title": "一人一根手指",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "中野一花",
+        "中野二乃",
+        "中野三玖",
+        "中野四叶",
+        "中野五月"
+      ],
+      "file": "gotoubun/425-n7.webp"
+    },
+    {
+      "id": "gotoubun-430-n6",
+      "line": "gotoubun",
+      "uid": 430,
+      "node": 6,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "五等分_金太郎身份与二乃接受变化",
+      "title": "短发的二乃",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "中野二乃"
+      ],
+      "file": "gotoubun/430-n6.webp"
+    },
+    {
+      "id": "gotoubun-436-n2",
+      "line": "gotoubun",
+      "uid": 436,
+      "node": 2,
+      "lastNode": false,
+      "branch": "rg:gotoubun.2729.n3.confession",
+      "allowUserGate": true,
+      "eventKey": "五等分_二乃正式告白",
+      "title": "摩托车后座的告白",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "中野二乃"
+      ],
+      "file": "gotoubun/436-n2.webp"
+    },
+    {
+      "id": "gotoubun-438-n7",
+      "line": "gotoubun",
+      "uid": 438,
+      "node": 7,
+      "lastNode": true,
+      "branch": "rg:gotoubun.2730.n7.kiss",
+      "allowUserGate": true,
+      "eventKey": "五等分_温泉辨认与钟下伏笔",
+      "title": "钟声响起的那一刻",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "中野一花",
+        "中野二乃",
+        "中野三玖",
+        "中野四叶",
+        "中野五月"
+      ],
+      "file": "gotoubun/438-n7.webp"
+    },
+    {
+      "id": "gotoubun-447-n4",
+      "line": "gotoubun",
+      "uid": 447,
+      "node": 4,
+      "lastNode": false,
+      "branch": "rg:gotoubun.2739.n4.confession",
+      "allowUserGate": true,
+      "eventKey": "五等分_三玖表达与京都收束",
+      "title": "三玖指向的人",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "中野三玖"
+      ],
+      "file": "gotoubun/447-n4.webp"
+    },
+    {
+      "id": "gotoubun-45000-n4",
+      "line": "gotoubun",
+      "uid": 45000,
+      "node": 4,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "五等分_写真之子与四叶藏了五年的秘密",
+      "title": "秋千上的五年",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "中野四叶"
+      ],
+      "file": "gotoubun/45000-n4.webp"
+    },
+    {
+      "id": "gotoubun-45004-n3-ichika",
+      "line": "gotoubun",
+      "uid": 45004,
+      "node": 3,
+      "lastNode": false,
+      "branch": "gotoubunIchika",
+      "allowUserGate": true,
+      "eventKey": "五等分_日出祭第三日、五间教室与最终答复",
+      "title": "一花 · 窗边的脚步声",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "中野一花"
+      ],
+      "file": "gotoubun/45004-n3-ichika.webp"
+    },
+    {
+      "id": "gotoubun-45004-n3-nino",
+      "line": "gotoubun",
+      "uid": 45004,
+      "node": 3,
+      "lastNode": false,
+      "branch": "gotoubunNino",
+      "allowUserGate": true,
+      "eventKey": "五等分_日出祭第三日、五间教室与最终答复",
+      "title": "二乃 · 围裙上的褶皱",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "中野二乃"
+      ],
+      "file": "gotoubun/45004-n3-nino.webp"
+    },
+    {
+      "id": "gotoubun-45004-n4-miku",
+      "line": "gotoubun",
+      "uid": 45004,
+      "node": 4,
+      "lastNode": false,
+      "branch": "gotoubunMiku",
+      "allowUserGate": true,
+      "eventKey": "五等分_日出祭第三日、五间教室与最终答复",
+      "title": "三玖 · 面包刚出炉",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "中野三玖"
+      ],
+      "file": "gotoubun/45004-n4-miku.webp"
+    },
+    {
+      "id": "gotoubun-45004-n5-yotsuba",
+      "line": "gotoubun",
+      "uid": 45004,
+      "node": 5,
+      "lastNode": false,
+      "branch": "gotoubunYotsuba",
+      "allowUserGate": true,
+      "eventKey": "五等分_日出祭第三日、五间教室与最终答复",
+      "title": "四叶 · 保健室的门",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "中野四叶"
+      ],
+      "file": "gotoubun/45004-n5-yotsuba.webp"
+    },
+    {
+      "id": "gotoubun-45004-n3-itsuki",
+      "line": "gotoubun",
+      "uid": 45004,
+      "node": 3,
+      "lastNode": false,
+      "branch": "gotoubunItsuki",
+      "allowUserGate": true,
+      "eventKey": "五等分_日出祭第三日、五间教室与最终答复",
+      "title": "五月 · 合上的课本",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "中野五月"
+      ],
+      "file": "gotoubun/45004-n3-itsuki.webp"
+    },
+    {
+      "id": "gotoubun-45007-n2",
+      "line": "gotoubun",
+      "uid": 45007,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "五等分_大学首夏的温泉重聚与五胞胎认人游戏",
+      "title": "这次认得出吗",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "中野一花",
+        "中野二乃",
+        "中野三玖",
+        "中野四叶",
+        "中野五月"
+      ],
+      "file": "gotoubun/45007-n2.webp"
+    },
+    {
+      "id": "alya-495-n1",
+      "line": "alya",
+      "uid": 495,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "艾莉_邻座俄语与评议会邀请",
+      "title": "也看看我呀",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "艾莉莎·米哈伊罗夫纳·九条"
+      ],
+      "file": "alya/495-n1.webp"
+    },
+    {
+      "id": "alya-496-n3",
+      "line": "alya",
+      "uid": 496,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "艾莉_周末同行与搭档成立",
+      "title": "长椅旁的邀请",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "艾莉莎·米哈伊罗夫纳·九条"
+      ],
+      "file": "alya/496-n3.webp"
+    },
+    {
+      "id": "alya-497-n4",
+      "line": "alya",
+      "uid": 497,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "艾莉_谷山挑战与教师审核讨论会",
+      "title": "聚光灯下的停顿",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "艾莉莎·米哈伊罗夫纳·九条"
+      ],
+      "file": "alya/497-n4.webp"
+    },
+    {
+      "id": "alya-499-n2",
+      "line": "alya",
+      "uid": 499,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "艾莉_病中照料与期末反击",
+      "title": "留下的一锅汤",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "艾莉莎·米哈伊罗夫纳·九条",
+        "君岛绫乃"
+      ],
+      "file": "alya/499-n2.webp"
+    },
+    {
+      "id": "alya-500-n5",
+      "line": "alya",
+      "uid": 500,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "艾莉_学生会海边合宿",
+      "title": "浴衣与夏夜",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "艾莉莎·米哈伊罗夫纳·九条"
+      ],
+      "file": "alya/500-n5.webp"
+    },
+    {
+      "id": "alya-503-n7",
+      "line": "alya",
+      "uid": 503,
+      "node": 7,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "艾莉_校庆骚动与钢琴对决",
+      "title": "把告别弹给你听",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "玛利亚·米哈伊罗夫纳·九条"
+      ],
+      "file": "alya/503-n7.webp"
+    },
+    {
+      "id": "alya-504-n6",
+      "line": "alya",
+      "uid": 504,
+      "node": 6,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "艾莉_后夜祭约定与共同成果",
+      "title": "别再提麦克风啦",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "艾莉莎·米哈伊罗夫纳·九条"
+      ],
+      "file": "alya/504-n6.webp"
+    },
+    {
+      "id": "alya-507-n2",
+      "line": "alya",
+      "uid": 507,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "艾莉_生日聚会与兄妹揭密",
+      "title": "最后一支蜡烛",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "艾莉莎·米哈伊罗夫纳·九条"
+      ],
+      "file": "alya/507-n2.webp"
+    },
+    {
+      "id": "alya-46018-n4",
+      "line": "alya",
+      "uid": 46018,
+      "node": 4,
+      "lastNode": true,
+      "branch": "rg:alya.al24.n4.masha-past",
+      "allowUserGate": true,
+      "eventKey": "艾莉_夏夜坦白与玛夏幼时初恋心结的温柔解开",
+      "title": "信封里的秋千",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "玛利亚·米哈伊罗夫纳·九条"
+      ],
+      "file": "alya/46018-n4.webp"
+    },
+    {
+      "id": "alya-46021-n3",
+      "line": "alya",
+      "uid": 46021,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:alya.al27.n3.alya-russian",
+      "allowUserGate": true,
+      "eventKey": "艾莉_高三换届交接与「我听得懂俄语」的秘密摊牌",
+      "title": "你到底听懂了多少",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "艾莉莎·米哈伊罗夫纳·九条"
+      ],
+      "file": "alya/46021-n3.webp"
+    },
+    {
+      "id": "alya-46023-n3",
+      "line": "alya",
+      "uid": 46023,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:alya.al29.n3.alya-future",
+      "allowUserGate": true,
+      "eventKey": "艾莉_高三毕业前夕的俄语答复与并肩走向明天",
+      "title": "再走几回这条坡道",
+      "subtitle": "",
+      "fx": "snow",
+      "chars": [
+        "艾莉莎·米哈伊罗夫纳·九条"
+      ],
+      "file": "alya/46023-n3.webp"
+    },
+    {
+      "id": "toradora-50001-n3",
+      "line": "toradora",
+      "uid": 50001,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "龙与虎_樱花始业与空信封乌龙",
+      "title": "空信封和木刀",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "逢坂大河"
+      ],
+      "file": "toradora/50001-n3.webp"
+    },
+    {
+      "id": "toradora-50002-n2",
+      "line": "toradora",
+      "uid": 50002,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "龙与虎_手工饼干与楼梯间风波",
+      "title": "碎掉的星星饼干",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "逢坂大河"
+      ],
+      "file": "toradora/50002-n2.webp"
+    },
+    {
+      "id": "toradora-50004-n2",
+      "line": "toradora",
+      "uid": 50004,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "龙与虎_笨蛋美降临与家庭餐厅撕破脸",
+      "title": "亚美的另一张脸",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "川岛亚美",
+        "逢坂大河"
+      ],
+      "file": "toradora/50004-n2.webp"
+    },
+    {
+      "id": "toradora-50007-n2",
+      "line": "toradora",
+      "uid": 50007,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "龙与虎_泳道意外与池边的喊声",
+      "title": "谁也别靠过来",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "逢坂大河"
+      ],
+      "file": "toradora/50007-n2.webp"
+    },
+    {
+      "id": "toradora-50009-n3",
+      "line": "toradora",
+      "uid": 50009,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "龙与虎_临海别墅与月下幽灵露台",
+      "title": "看不见的幽灵",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "栉枝实乃梨"
+      ],
+      "file": "toradora/50009-n3.webp"
+    },
+    {
+      "id": "toradora-50011-n2",
+      "line": "toradora",
+      "uid": 50011,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "龙与虎_联合学园祭、选美摔角与失约之痛",
+      "title": "一直没响的电话",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "逢坂大河"
+      ],
+      "file": "toradora/50011-n2.webp"
+    },
+    {
+      "id": "toradora-50015-n3",
+      "line": "toradora",
+      "uid": 50015,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "龙与虎_圣诞夜熊头哭泣与校门心碎",
+      "title": "门关上以后",
+      "subtitle": "",
+      "fx": "snow",
+      "chars": [
+        "逢坂大河"
+      ],
+      "file": "toradora/50015-n3.webp"
+    },
+    {
+      "id": "toradora-50018-n4",
+      "line": "toradora",
+      "uid": 50018,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "龙与虎_雪山修学、发夹决裂与雪道救援",
+      "title": "风雪里说漏的心事",
+      "subtitle": "",
+      "fx": "snow",
+      "chars": [
+        "逢坂大河"
+      ],
+      "file": "toradora/50018-n4.webp"
+    },
+    {
+      "id": "toradora-50020-n3",
+      "line": "toradora",
+      "uid": 50020,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "龙与虎_西点屋特卖与情人节旧校舍撕破假面",
+      "title": "先别走，大河",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "栉枝实乃梨",
+        "逢坂大河"
+      ],
+      "file": "toradora/50020-n3.webp"
+    },
+    {
+      "id": "toradora-50022-n3",
+      "line": "toradora",
+      "uid": 50022,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:TD-17",
+      "allowUserGate": true,
+      "eventKey": "龙与虎_高须外祖家与泰子的泪水",
+      "title": "老屋廊下的手",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "逢坂大河"
+      ],
+      "file": "toradora/50022-n3.webp"
+    },
+    {
+      "id": "toradora-50025-n4",
+      "line": "toradora",
+      "uid": 50025,
+      "node": 4,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "龙与虎_高三始业与住宅街重逢",
+      "title": "明天也要等我",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "逢坂大河"
+      ],
+      "file": "toradora/50025-n4.webp"
+    },
+    {
+      "id": "clannad-49001-n1",
+      "line": "clannad",
+      "uid": 49001,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "CLANNAD_樱花坡道与面包店初遇",
+      "title": "坡道上的红豆面包",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "古河渚"
+      ],
+      "file": "clannad/49001-n1.webp"
+    },
+    {
+      "id": "clannad-49006-n4-seen",
+      "line": "clannad",
+      "uid": 49006,
+      "node": 4,
+      "lastNode": true,
+      "branch": "clannadWeddingSeen",
+      "allowUserGate": true,
+      "eventKey": "CLANNAD_海星祝福与旧校舍婚礼",
+      "title": "最后一枚海星",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "伊吹风子"
+      ],
+      "file": "clannad/49006-n4-seen.webp"
+    },
+    {
+      "id": "clannad-49008-n4",
+      "line": "clannad",
+      "uid": 49008,
+      "node": 4,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "CLANNAD_老宅除草与跨洋遗物箱",
+      "title": "漂洋过海的小熊",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "一之濑琴美"
+      ],
+      "file": "clannad/49008-n4.webp"
+    },
+    {
+      "id": "clannad-49010-n3",
+      "line": "clannad",
+      "uid": 49010,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "CLANNAD_学生会长竞选与樱花承诺",
+      "title": "想留下的那排樱树",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "坂上智代"
+      ],
+      "file": "clannad/49010-n3.webp"
+    },
+    {
+      "id": "clannad-49017-n3",
+      "line": "clannad",
+      "uid": 49017,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "CLANNAD_光坂创立祭与台下怒吼",
+      "title": "从礼堂后排传来的声音",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "古河渚",
+        "古河秋生"
+      ],
+      "file": "clannad/49017-n3.webp"
+    },
+    {
+      "id": "clannad-49018-n3",
+      "line": "clannad",
+      "uid": 49018,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:CL-09",
+      "allowUserGate": true,
+      "eventKey": "CLANNAD_深秋冷雨与藤林双子摊牌",
+      "title": "雨声盖不住的话",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "藤林杏"
+      ],
+      "file": "clannad/49018-n3.webp"
+    },
+    {
+      "id": "clannad-49021-n3",
+      "line": "clannad",
+      "uid": 49021,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:CL-11",
+      "allowUserGate": true,
+      "eventKey": "CLANNAD_平安夜病危与十九岁生日",
+      "title": "十九岁的第一场雪",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "古河渚"
+      ],
+      "file": "clannad/49021-n3.webp"
+    },
+    {
+      "id": "clannad-49034-n3",
+      "line": "clannad",
+      "uid": 49034,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:CL-18",
+      "allowUserGate": true,
+      "eventKey": "CLANNAD_高三毕业式与迟来的樱花胸花",
+      "title": "再走一次这条坡道",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "古河渚"
+      ],
+      "file": "clannad/49034-n3.webp"
+    },
+    {
+      "id": "clannad-49036-n2",
+      "line": "clannad",
+      "uid": 49036,
+      "node": 2,
+      "lastNode": false,
+      "branch": "clannadFatherTravel",
+      "allowUserGate": true,
+      "eventKey": "CLANNAD_盛夏向日葵山坡与双人生日夜",
+      "title": "已经可以歇一歇了",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "冈崎直幸"
+      ],
+      "file": "clannad/49036-n2.webp"
+    },
+    {
+      "id": "clannad-49039-n4-stable",
+      "line": "clannad",
+      "uid": 49039,
+      "node": 4,
+      "lastNode": true,
+      "branch": "nagisaStable",
+      "allowUserGate": true,
+      "eventKey": "CLANNAD_二十一岁平安夜的雪夜总考",
+      "title": "雪停了，早安",
+      "subtitle": "",
+      "fx": "snow",
+      "chars": [
+        "古河渚"
+      ],
+      "file": "clannad/49039-n4-stable.webp"
+    },
+    {
+      "id": "hyouka-1120-n2",
+      "line": "hyouka",
+      "uid": 1120,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "冰菓_节能主义入部与古典部重启",
+      "title": "上锁的教室",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "千反田爱瑠"
+      ],
+      "file": "hyouka/1120-n2.webp"
+    },
+    {
+      "id": "hyouka-1121-n7",
+      "line": "hyouka",
+      "uid": 1121,
+      "node": 7,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "冰菓_旧刊挖掘与关谷纯尘封往事调查",
+      "title": "藏在刊名里的呼喊",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "千反田爱瑠"
+      ],
+      "file": "hyouka/1121-n7.webp"
+    },
+    {
+      "id": "hyouka-1124-n6",
+      "line": "hyouka",
+      "uid": 1124,
+      "node": 6,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "冰菓_未完成电影试映会与愚者的片尾",
+      "title": "女帝的最后一个答案",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "入须冬实"
+      ],
+      "file": "hyouka/1124-n6.webp"
+    },
+    {
+      "id": "hyouka-1126-n3",
+      "line": "hyouka",
+      "uid": 1126,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "冰菓_学园祭开幕与十文字的委托",
+      "title": "最后一棒，摩耶花",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "伊原摩耶花"
+      ],
+      "file": "hyouka/1126-n3.webp"
+    },
+    {
+      "id": "hyouka-1128-n5",
+      "line": "hyouka",
+      "uid": 1128,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "冰菓_连峰放晴与救援直升机心结溯源",
+      "title": "窗边的旧报纸",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "千反田爱瑠"
+      ],
+      "file": "hyouka/1128-n5.webp"
+    },
+    {
+      "id": "hyouka-1133-n1",
+      "line": "hyouka",
+      "uid": 1133,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "冰菓_元旦神社密室",
+      "title": "初诣的签文",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "千反田爱瑠",
+        "十文字香穗"
+      ],
+      "file": "hyouka/1133-n1.webp"
+    },
+    {
+      "id": "hyouka-1130-n5",
+      "line": "hyouka",
+      "uid": 1130,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "冰菓_情人节手工巧克力失窃与里志情感桎梏",
+      "title": "袋子里的碎响",
+      "subtitle": "",
+      "fx": "snow",
+      "chars": [
+        "福部里志"
+      ],
+      "file": "hyouka/1130-n5.webp",
+      "anchorWords": [
+        "河桥",
+        "束口袋",
+        "巧克力"
+      ]
+    },
+    {
+      "id": "hyouka-1131-n6",
+      "line": "hyouka",
+      "uid": 1131,
+      "node": 6,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "冰菓_雏人偶祭典巡礼与前路心意委婉告白",
+      "title": "风吹过袖口",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "千反田爱瑠"
+      ],
+      "file": "hyouka/1131-n6.webp"
+    },
+    {
+      "id": "hyouka-46027-n4",
+      "line": "hyouka",
+      "uid": 46027,
+      "node": 4,
+      "lastNode": false,
+      "branch": "rg:hyouka.hy18.n4.chitanda-wings",
+      "allowUserGate": true,
+      "eventKey": "冰菓_合唱祭《迟来的翅膀》与失踪的千反田",
+      "title": "雨声里的衣袖",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "千反田爱瑠"
+      ],
+      "file": "hyouka/46027-n4.webp",
+      "anchorWords": [
+        "荒楠神社",
+        "屋檐",
+        "衣袖"
+      ]
+    },
+    {
+      "id": "hyouka-46029-n4",
+      "line": "hyouka",
+      "uid": 46029,
+      "node": 4,
+      "lastNode": true,
+      "branch": "rg:hyouka.hy20.n4.chitanda-rose",
+      "allowUserGate": true,
+      "eventKey": "冰菓_深秋神山校舍的玫瑰色答复与未来经营之约",
+      "title": "深秋的答复",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "千反田爱瑠"
+      ],
+      "file": "hyouka/46029-n4.webp",
+      "anchorWords": [
+        "河岸",
+        "老樱树",
+        "经营战略"
+      ]
+    },
+    {
+      "id": "tomozaki-87-n3",
+      "line": "tomozaki",
+      "uid": 87,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "友崎_线下奔现与人生改造启动",
+      "title": "三秒钟，换了个人",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "日南葵"
+      ],
+      "file": "tomozaki/87-n3.webp",
+      "anchorWords": [
+        "长椅",
+        "表情",
+        "姿势"
+      ]
+    },
+    {
+      "id": "tomozaki-88-n3",
+      "line": "tomozaki",
+      "uid": 88,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "友崎_基础社交开荒与班级人际初识",
+      "title": "把麦可叫成了米歇尔",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "菊池风香"
+      ],
+      "file": "tomozaki/88-n3.webp",
+      "anchorWords": [
+        "图书室",
+        "安迪",
+        "书签"
+      ]
+    },
+    {
+      "id": "tomozaki-90-n2",
+      "line": "tomozaki",
+      "uid": 90,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "友崎_模拟约会特训与模板社交理念动摇",
+      "title": "比预想中快的回信",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "日南葵"
+      ],
+      "file": "tomozaki/90-n2.webp",
+      "anchorWords": [
+        "电影",
+        "邀约",
+        "回信"
+      ]
+    },
+    {
+      "id": "tomozaki-92-n2",
+      "line": "tomozaki",
+      "uid": 92,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "友崎_烟火大会真诚相处与师徒理念让步",
+      "title": "烟火升起时的沉默",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "菊池风香"
+      ],
+      "file": "tomozaki/92-n2.webp",
+      "anchorWords": [
+        "河岸",
+        "烟火",
+        "浴衣"
+      ]
+    },
+    {
+      "id": "tomozaki-96-n4",
+      "line": "tomozaki",
+      "uid": 96,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "友崎_七海参选立项与学生自治会选举决战",
+      "title": "全礼堂都笑了",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "七海深奈实"
+      ],
+      "file": "tomozaki/96-n4.webp",
+      "anchorWords": [
+        "礼堂",
+        "演讲",
+        "闹铃"
+      ]
+    },
+    {
+      "id": "tomozaki-97-n1-nanami",
+      "line": "tomozaki",
+      "uid": 97,
+      "node": 1,
+      "lastNode": false,
+      "branch": "tomozakiNanami",
+      "allowUserGate": true,
+      "eventKey": "友崎_选举后连锁情感抉择",
+      "title": "这句喜欢，没收回去",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "七海深奈实"
+      ],
+      "file": "tomozaki/97-n1-nanami.webp",
+      "anchorWords": [
+        "屋顶",
+        "漫才",
+        "喜欢"
+      ]
+    },
+    {
+      "id": "tomozaki-97-n3-fuka",
+      "line": "tomozaki",
+      "uid": 97,
+      "node": 3,
+      "lastNode": false,
+      "branch": "tomozakiFuka",
+      "allowUserGate": true,
+      "eventKey": "友崎_选举后连锁情感抉择",
+      "title": "另一个结局",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "菊池风香"
+      ],
+      "file": "tomozaki/97-n3-fuka.webp",
+      "anchorWords": [
+        "河畔",
+        "克莉丝",
+        "结局"
+      ]
+    },
+    {
+      "id": "tomozaki-93-n5",
+      "line": "tomozaki",
+      "uid": 93,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "友崎_班级派系对立与夏林花火独立成长",
+      "title": "花火站到了中间",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "夏林花火"
+      ],
+      "file": "tomozaki/93-n5.webp",
+      "anchorWords": [
+        "教室",
+        "围攻",
+        "文具"
+      ]
+    },
+    {
+      "id": "tomozaki-100-n6",
+      "line": "tomozaki",
+      "uid": 100,
+      "node": 6,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "友崎_风香的心意与关系危机",
+      "title": "让她自己选一次",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "菊池风香"
+      ],
+      "file": "tomozaki/100-n6.webp",
+      "anchorWords": [
+        "桥栏",
+        "剧稿",
+        "选择"
+      ]
+    },
+    {
+      "id": "tomozaki-46030-n4",
+      "line": "tomozaki",
+      "uid": 46030,
+      "node": 4,
+      "lastNode": false,
+      "branch": "rg:tomozaki.tm21.n4.aoi-unmask",
+      "allowUserGate": true,
+      "eventKey": "友崎_高三暑期合宿与脱下神之面具的日南葵",
+      "title": "今夜不用争第一",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "日南葵"
+      ],
+      "file": "tomozaki/46030-n4.webp",
+      "anchorWords": [
+        "露台",
+        "渔火",
+        "外套"
+      ]
+    },
+    {
+      "id": "tomozaki-46032-n3",
+      "line": "tomozaki",
+      "uid": 46032,
+      "node": 3,
+      "lastNode": false,
+      "branch": "仅日南葵恋爱线",
+      "allowUserGate": true,
+      "eventKey": "友崎_毕业前夕的《AttaFami》最终对决与课题结业",
+      "title": "第九局，最后十秒",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "日南葵"
+      ],
+      "file": "tomozaki/46032-n3.webp",
+      "anchorWords": [
+        "手柄",
+        "第九局",
+        "决胜局"
+      ]
+    },
+    {
+      "id": "oreimo-612-n1",
+      "line": "oreimo",
+      "uid": 612,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "俺妹_玄关光盘与归还的退路",
+      "title": "玄关里的一盒梅露露",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "高坂桐乃"
+      ],
+      "file": "oreimo/612-n1.webp",
+      "anchorWords": [
+        "玄关",
+        "梅露露",
+        "光盘盒"
+      ]
+    },
+    {
+      "id": "oreimo-613-n5",
+      "line": "oreimo",
+      "uid": 613,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "俺妹_寻找能够说话的同好",
+      "title": "四个人的第二场聚会",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "高坂桐乃",
+        "五更瑠璃",
+        "槙岛沙织"
+      ],
+      "file": "oreimo/613-n5.webp",
+      "anchorWords": [
+        "麦当劳",
+        "问答",
+        "联谊",
+        "洋装"
+      ]
+    },
+    {
+      "id": "oreimo-617-n4",
+      "line": "oreimo",
+      "uid": 617,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "俺妹_零时首卖与雨夜借车",
+      "title": "凌晨三点，窗帘动了",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "高坂桐乃"
+      ],
+      "file": "oreimo/617-n4.webp",
+      "anchorWords": [
+        "凌晨三点",
+        "毛巾",
+        "游戏",
+        "道谢"
+      ]
+    },
+    {
+      "id": "oreimo-619-n4",
+      "line": "oreimo",
+      "uid": 619,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "俺妹_越洋寻人与桐乃归来",
+      "title": "隔着太平洋带来的游戏",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "高坂桐乃"
+      ],
+      "file": "oreimo/619-n4.webp",
+      "anchorWords": [
+        "宿舍",
+        "游戏",
+        "教练",
+        "训练"
+      ]
+    },
+    {
+      "id": "oreimo-620-n4",
+      "line": "oreimo",
+      "uid": 620,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "俺妹_沙织的真面目与过去",
+      "title": "请叫我槙岛沙织",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "槙岛沙织"
+      ],
+      "file": "oreimo/620-n4.webp",
+      "anchorWords": [
+        "珍藏馆",
+        "眼镜",
+        "换装",
+        "合影"
+      ]
+    },
+    {
+      "id": "oreimo-621-n1",
+      "line": "oreimo",
+      "uid": 621,
+      "node": 1,
+      "lastNode": false,
+      "branch": "rg:oreimo.3820.n1.confess",
+      "allowUserGate": true,
+      "eventKey": "俺妹_黑猫的告白与夏日相处",
+      "title": "还没说完的诅咒",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "五更瑠璃"
+      ],
+      "file": "oreimo/621-n1.webp",
+      "anchorWords": [
+        "长椅",
+        "诅咒",
+        "交往"
+      ]
+    },
+    {
+      "id": "oreimo-622-n5",
+      "line": "oreimo",
+      "uid": 622,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "俺妹_《命运纪录》与分手真相",
+      "title": "《命运纪录》的最后一页",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "五更瑠璃",
+        "高坂桐乃"
+      ],
+      "file": "oreimo/622-n5.webp",
+      "anchorWords": [
+        "笔记",
+        "最后一页",
+        "搬家",
+        "联络"
+      ]
+    },
+    {
+      "id": "oreimo-623-n7",
+      "line": "oreimo",
+      "uid": 623,
+      "node": 7,
+      "lastNode": true,
+      "branch": "rg:oreimo.3822.n7.confess",
+      "allowUserGate": true,
+      "eventKey": "俺妹_独居备考与绫濑的心意",
+      "title": "绫濑又往前走了半步",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "新垣绫濑"
+      ],
+      "file": "oreimo/623-n7.webp",
+      "anchorWords": [
+        "备考公寓",
+        "走廊",
+        "照料",
+        "半步"
+      ]
+    },
+    {
+      "id": "oreimo-625-n6",
+      "line": "oreimo",
+      "uid": 625,
+      "node": 6,
+      "lastNode": true,
+      "branch": "rg:oreimo.3824.n6.confess",
+      "allowUserGate": true,
+      "eventKey": "俺妹_毕业前的坦白与选择",
+      "title": "长椅旁的真心话",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "田村麻奈实"
+      ],
+      "file": "oreimo/625-n6.webp",
+      "anchorWords": [
+        "公园",
+        "长椅",
+        "毕业",
+        "陪伴"
+      ]
+    },
+    {
+      "id": "oreimo-47034-n4",
+      "line": "oreimo",
+      "uid": 47034,
+      "node": 4,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "俺妹_冬末秋叶原夜归与走向春天的答复",
+      "title": "晚霞里的下次见",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "高坂桐乃"
+      ],
+      "file": "oreimo/47034-n4.webp",
+      "anchorWords": [
+        "天桥",
+        "铁轨",
+        "晚霞",
+        "补货"
+      ]
+    },
+    {
+      "id": "nisekoi-1151-n1",
+      "line": "nisekoi",
+      "uid": 1151,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "伪恋_伪恋的开始与第一次约会",
+      "title": "翻墙而来的转学生",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "桐崎千棘"
+      ],
+      "file": "nisekoi/1151-n1.webp",
+      "anchorWords": [
+        "校门",
+        "翻墙",
+        "膝盖",
+        "吊坠"
+      ]
+    },
+    {
+      "id": "nisekoi-1154-n5",
+      "line": "nisekoi",
+      "uid": 1154,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "伪恋_鶫诚士郎转入监视",
+      "title": "回去的路上",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "鶫诚士郎"
+      ],
+      "file": "nisekoi/1154-n5.webp",
+      "anchorWords": [
+        "饲料",
+        "磨脚",
+        "背起",
+        "归途"
+      ]
+    },
+    {
+      "id": "nisekoi-1157-n3",
+      "line": "nisekoi",
+      "uid": 1157,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "伪恋_万里花转入与补习",
+      "title": "万里花的钥匙",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "橘万里花"
+      ],
+      "file": "nisekoi/1157-n3.webp",
+      "anchorWords": [
+        "公园",
+        "钥匙",
+        "照片",
+        "疗养所"
+      ]
+    },
+    {
+      "id": "nisekoi-1158-n1",
+      "line": "nisekoi",
+      "uid": 1158,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "伪恋_小野寺家的帮工与毕业相册",
+      "title": "掌心里的和果子",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "小野寺小咲"
+      ],
+      "file": "nisekoi/1158-n1.webp",
+      "anchorWords": [
+        "和果子",
+        "豆大福",
+        "造型",
+        "柜台"
+      ]
+    },
+    {
+      "id": "nisekoi-1162-n3",
+      "line": "nisekoi",
+      "uid": 1162,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "伪恋_文化祭公演与屋顶补演",
+      "title": "朱丽叶登场",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "桐崎千棘"
+      ],
+      "file": "nisekoi/1162-n3.webp",
+      "anchorWords": [
+        "舞台",
+        "朱丽叶",
+        "忘词",
+        "拌嘴"
+      ]
+    },
+    {
+      "id": "nisekoi-1163-n4",
+      "line": "nisekoi",
+      "uid": 1163,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "伪恋_千棘母亲桐崎华来访",
+      "title": "终于能一起吃顿饭",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "桐崎千棘",
+        "桐崎华"
+      ],
+      "file": "nisekoi/1163-n4.webp",
+      "anchorWords": [
+        "电话",
+        "妈妈",
+        "晚餐",
+        "酒店"
+      ]
+    },
+    {
+      "id": "nisekoi-1168-n5",
+      "line": "nisekoi",
+      "uid": 1168,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "伪恋_找回发带与未说出口的话",
+      "title": "道口的红发带",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "桐崎千棘"
+      ],
+      "file": "nisekoi/1168-n5.webp",
+      "anchorWords": [
+        "道口",
+        "旧发带",
+        "列车",
+        "红布"
+      ]
+    },
+    {
+      "id": "nisekoi-46002-n3",
+      "line": "nisekoi",
+      "uid": 46002,
+      "node": 3,
+      "lastNode": false,
+      "branch": "仅万里花达标",
+      "allowUserGate": true,
+      "eventKey": "伪恋_九州婚宴强闯、橘千花对峙与万里花的十年告白",
+      "title": "礼堂的门开了",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "橘万里花",
+        "橘千花"
+      ],
+      "file": "nisekoi/46002-n3.webp",
+      "anchorWords": [
+        "礼堂",
+        "婚纱",
+        "头纱",
+        "红毯"
+      ]
+    },
+    {
+      "id": "nisekoi-46005-n4",
+      "line": "nisekoi",
+      "uid": 46005,
+      "node": 4,
+      "lastNode": true,
+      "branch": "rg:nisekoi.nk24.n4.kosaki-truth",
+      "allowUserGate": true,
+      "eventKey": "伪恋_暑期寻踪、天驹高原旧址与小咲千棘正面坦白",
+      "title": "十年前的约定",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "小野寺小咲"
+      ],
+      "file": "nisekoi/46005-n4.webp",
+      "anchorWords": [
+        "高原",
+        "旧凉亭",
+        "钥匙",
+        "山坡"
+      ]
+    },
+    {
+      "id": "nisekoi-46006-n3",
+      "line": "nisekoi",
+      "uid": 46006,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:nisekoi.nk25.n3.chitoge-promise",
+      "allowUserGate": true,
+      "eventKey": "伪恋_打开挂坠的钥匙与十年约定的最终答案",
+      "title": "晚风里的真心话",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "桐崎千棘"
+      ],
+      "file": "nisekoi/46006-n3.webp",
+      "anchorWords": [
+        "坡道",
+        "发带",
+        "晚霞",
+        "真心"
+      ]
+    },
+    {
+      "id": "bisque-371-n2",
+      "line": "bisque",
+      "uid": 371,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "更衣人偶_缝纫室的请求与首套服装准备",
+      "title": "滚到鞋尖的雏人偶",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "喜多川海梦"
+      ],
+      "file": "bisque/371-n2.webp",
+      "anchorWords": [
+        "缝纫室",
+        "人偶",
+        "和服",
+        "针脚"
+      ]
+    },
+    {
+      "id": "bisque-372-n6",
+      "line": "bisque",
+      "uid": 372,
+      "node": 6,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "更衣人偶_交期误会与第一次试装",
+      "title": "第一次扮成小雫",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "喜多川海梦"
+      ],
+      "file": "bisque/372-n6.webp",
+      "anchorWords": [
+        "门帘",
+        "裙摆",
+        "袖口",
+        "定妆照"
+      ]
+    },
+    {
+      "id": "bisque-373-n7",
+      "line": "bisque",
+      "uid": 373,
+      "node": 7,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "更衣人偶_首次参展与回程",
+      "title": "回程电车忽然安静了",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "喜多川海梦"
+      ],
+      "file": "bisque/373-n7.webp",
+      "anchorWords": [
+        "电车",
+        "车窗",
+        "瞌睡",
+        "回程"
+      ]
+    },
+    {
+      "id": "bisque-374-n3",
+      "line": "bisque",
+      "uid": 374,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "更衣人偶_珠珠的委托与合拍准备",
+      "title": "珠珠大人就在眼前",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "喜多川海梦",
+        "乾纱寿叶"
+      ],
+      "file": "bisque/374-n3.webp",
+      "anchorWords": [
+        "人偶店",
+        "墙角",
+        "合拍",
+        "棚租"
+      ]
+    },
+    {
+      "id": "bisque-377-n1",
+      "line": "bisque",
+      "uid": 377,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "更衣人偶_海边邀约与姐妹合拍",
+      "title": "浪花追上了凉鞋",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "喜多川海梦"
+      ],
+      "file": "bisque/377-n1.webp",
+      "anchorWords": [
+        "海边",
+        "凉鞋",
+        "浪花",
+        "海藻"
+      ]
+    },
+    {
+      "id": "bisque-379-n4",
+      "line": "bisque",
+      "uid": 379,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "更衣人偶_简略图稿与订错的拍摄房间",
+      "title": "快门停下的时候",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "喜多川海梦"
+      ],
+      "file": "bisque/379-n4.webp",
+      "anchorWords": [
+        "摄影场地",
+        "配件",
+        "镜头",
+        "焦距"
+      ]
+    },
+    {
+      "id": "bisque-380-n5",
+      "line": "bisque",
+      "uid": 380,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "更衣人偶_暑假作业与花火之夜",
+      "title": "金色的柳叶花火",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "喜多川海梦"
+      ],
+      "file": "bisque/380-n5.webp",
+      "anchorWords": [
+        "河堤",
+        "草坡",
+        "烟花",
+        "小吃"
+      ]
+    },
+    {
+      "id": "bisque-386-n3",
+      "line": "bisque",
+      "uid": 386,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "更衣人偶_文化祭登台与庆功之后",
+      "title": "海梦的男装，鸿上丽",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "喜多川海梦"
+      ],
+      "file": "bisque/386-n3.webp",
+      "anchorWords": [
+        "舞台",
+        "西装",
+        "彩虹玫瑰",
+        "道具箱"
+      ]
+    },
+    {
+      "id": "bisque-392-n5",
+      "line": "bisque",
+      "uid": 392,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "更衣人偶_六位修女的团拍与误会澄清",
+      "title": "《棺》里的六位修女",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "喜多川海梦",
+        "绪方旭"
+      ],
+      "file": "bisque/392-n5.webp",
+      "anchorWords": [
+        "摄影棚",
+        "修女服",
+        "卫衣",
+        "合照"
+      ]
+    },
+    {
+      "id": "bisque-46011-n2",
+      "line": "bisque",
+      "uid": 46011,
+      "node": 2,
+      "lastNode": false,
+      "branch": "仅海梦高潮",
+      "allowUserGate": true,
+      "eventKey": "更衣人偶_冬Comiket《天命》降临、全场失声与自卑崩盘",
+      "title": "哈尼尔，快门停了一拍",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "喜多川海梦"
+      ],
+      "file": "bisque/46011-n2.webp",
+      "anchorWords": [
+        "广场",
+        "通道",
+        "快门",
+        "隔离带"
+      ]
+    },
+    {
+      "id": "bisque-46012-n3",
+      "line": "bisque",
+      "uid": 46012,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:bisque.bq25.n3.marin-confess",
+      "allowUserGate": true,
+      "eventKey": "更衣人偶_寒雨夜的敞开心扉与新起点",
+      "title": "寒雨停在门外",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "喜多川海梦"
+      ],
+      "file": "bisque/46012-n3.webp",
+      "anchorWords": [
+        "玄关",
+        "寒雨",
+        "拥抱",
+        "暖灯"
+      ]
+    },
+    {
+      "id": "bokuben-282-n1",
+      "line": "bokuben",
+      "uid": 282,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "学不来_学园长室与第一次试教",
+      "title": "推荐名额的附加条件",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "古桥文乃",
+        "绪方理珠"
+      ],
+      "file": "bokuben/282-n1.webp",
+      "anchorWords": [
+        "学园长室",
+        "教育员",
+        "推荐",
+        "志愿大学"
+      ]
+    },
+    {
+      "id": "bokuben-299-n3",
+      "line": "bokuben",
+      "uid": 299,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "学不来_文乃的星空、理珠的棋盘",
+      "title": "妈妈的那颗星",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "古桥文乃"
+      ],
+      "file": "bokuben/299-n3.webp",
+      "anchorWords": [
+        "围栏",
+        "夜空",
+        "星星",
+        "天文学"
+      ]
+    },
+    {
+      "id": "bokuben-283-n5",
+      "line": "bokuben",
+      "uid": 283,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "学不来_润香入组与泳池单词练习",
+      "title": "泳道边的五十张词卡",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "武元润香",
+        "绪方理珠"
+      ],
+      "file": "bokuben/283-n5.webp",
+      "anchorWords": [
+        "游泳池",
+        "换气",
+        "单词",
+        "卡片"
+      ]
+    },
+    {
+      "id": "bokuben-287-n2",
+      "line": "bokuben",
+      "uid": 287,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "学不来_真冬的公寓",
+      "title": "架子上的冰场照片",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "桐须真冬"
+      ],
+      "file": "bokuben/287-n2.webp",
+      "anchorWords": [
+        "公寓",
+        "运动服",
+        "奖杯",
+        "冰场照片"
+      ]
+    },
+    {
+      "id": "bokuben-289-n3",
+      "line": "bokuben",
+      "uid": 289,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "学不来_三枝讲堂与小美浪诊所",
+      "title": "门帘后是学姐",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "小美浪爱澄"
+      ],
+      "file": "bokuben/289-n3.webp",
+      "anchorWords": [
+        "女仆咖啡店",
+        "门帘",
+        "座位费",
+        "讲堂"
+      ]
+    },
+    {
+      "id": "bokuben-293-n7",
+      "line": "bokuben",
+      "uid": 293,
+      "node": 7,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "学不来_一之濑学园祭",
+      "title": "迟到的第一发烟花",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "古桥文乃",
+        "绪方理珠",
+        "武元润香",
+        "桐须真冬",
+        "小美浪爱澄"
+      ],
+      "file": "bokuben/293-n7.webp",
+      "anchorWords": [
+        "后夜祭",
+        "倒数",
+        "烟花",
+        "剪影"
+      ]
+    },
+    {
+      "id": "bokuben-297-n8",
+      "line": "bokuben",
+      "uid": 297,
+      "node": 8,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "学不来_文乃与父亲",
+      "title": "藏在密码里的名字",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "古桥文乃",
+        "古桥静流"
+      ],
+      "file": "bokuben/297-n8.webp",
+      "anchorWords": [
+        "电脑",
+        "录像",
+        "眼镜",
+        "数学卷"
+      ]
+    },
+    {
+      "id": "bokuben-307-n4",
+      "line": "bokuben",
+      "uid": 307,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "学不来_真冬重回冰场",
+      "title": "冰面上伸来的手",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "桐须真冬"
+      ],
+      "file": "bokuben/307-n4.webp",
+      "anchorWords": [
+        "冰场",
+        "花滑",
+        "摔跤",
+        "一对一"
+      ]
+    },
+    {
+      "id": "bokuben-47022-n5",
+      "line": "bokuben",
+      "uid": 47022,
+      "node": 5,
+      "lastNode": true,
+      "branch": "rg:BK-30",
+      "allowUserGate": true,
+      "eventKey": "学不来_一之濑毕业式与机场送别润香",
+      "title": "最后一遍登机广播",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "武元润香"
+      ],
+      "file": "bokuben/47022-n5.webp",
+      "anchorWords": [
+        "安检口",
+        "登机广播",
+        "背包",
+        "登机牌"
+      ]
+    },
+    {
+      "id": "bokuben-47026-n4",
+      "line": "bokuben",
+      "uid": 47026,
+      "node": 4,
+      "lastNode": true,
+      "branch": "rg:BK-34",
+      "allowUserGate": true,
+      "eventKey": "学不来_冬日教育见习与真冬老师的教研室",
+      "title": "天桥下，围巾低了半寸",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "桐须真冬"
+      ],
+      "file": "bokuben/47026-n4.webp",
+      "anchorWords": [
+        "车站",
+        "天桥",
+        "路灯",
+        "围巾"
+      ]
+    },
+    {
+      "id": "bokuyaba-1229-n1",
+      "line": "bokuyaba",
+      "uid": 1229,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "我心危_图书室的第一次往来",
+      "title": "嘴角的米粒",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山田杏奈"
+      ],
+      "file": "bokuyaba/1229-n1.webp",
+      "anchorWords": [
+        "图书室",
+        "饭团",
+        "纸板",
+        "美工刀"
+      ]
+    },
+    {
+      "id": "bokuyaba-1233-n2",
+      "line": "bokuyaba",
+      "uid": 1233,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "我心危_高年级来往和雨天",
+      "title": "藏在书包里的伞",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山田杏奈"
+      ],
+      "file": "bokuyaba/1233-n2.webp",
+      "anchorWords": [
+        "南门",
+        "雨衣",
+        "书包",
+        "折叠伞"
+      ]
+    },
+    {
+      "id": "bokuyaba-1237-n4",
+      "line": "bokuyaba",
+      "uid": 1237,
+      "node": 4,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "我心危_第一次涩谷相约",
+      "title": "走不完的回家路",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山田杏奈"
+      ],
+      "file": "bokuyaba/1237-n4.webp",
+      "anchorWords": [
+        "电车",
+        "车厢",
+        "牵手",
+        "回家路"
+      ]
+    },
+    {
+      "id": "bokuyaba-1239-n2",
+      "line": "bokuyaba",
+      "uid": 1239,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "我心危_新年初诣及市川家作客",
+      "title": "翻到相遇以前",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山田杏奈",
+        "市川香菜"
+      ],
+      "file": "bokuyaba/1239-n2.webp",
+      "anchorWords": [
+        "客厅",
+        "毕业相册",
+        "小学",
+        "元旦"
+      ]
+    },
+    {
+      "id": "bokuyaba-1241-n4",
+      "line": "bokuyaba",
+      "uid": 1241,
+      "node": 4,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "我心危_情人节的准备和心意",
+      "title": "分你一半",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山田杏奈"
+      ],
+      "file": "bokuyaba/1241-n4.webp",
+      "anchorWords": [
+        "公园",
+        "长椅",
+        "巧克力",
+        "路灯"
+      ]
+    },
+    {
+      "id": "bokuyaba-1244-n3",
+      "line": "bokuyaba",
+      "uid": 1244,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "我心危_白色情人节与同伴同行",
+      "title": "玛芬里的回礼",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "山田杏奈"
+      ],
+      "file": "bokuyaba/1244-n3.webp",
+      "anchorWords": [
+        "公园长椅",
+        "玛芬",
+        "包装纸",
+        "手链"
+      ]
+    },
+    {
+      "id": "bokuyaba-1249-n4",
+      "line": "bokuyaba",
+      "uid": 1249,
+      "node": 4,
+      "lastNode": true,
+      "branch": "rg:bokuyaba.trip.n4.reply",
+      "allowUserGate": true,
+      "eventKey": "我心危_修学旅行、试镜与回应",
+      "title": "老地方的答复",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山田杏奈"
+      ],
+      "file": "bokuyaba/1249-n4.webp",
+      "anchorWords": [
+        "图书室",
+        "夕阳",
+        "木椅",
+        "额头"
+      ]
+    },
+    {
+      "id": "bokuyaba-1253-n5",
+      "line": "bokuyaba",
+      "uid": 1253,
+      "node": 5,
+      "lastNode": true,
+      "branch": "rg:bokuyaba.camp.n5.kiss",
+      "allowUserGate": true,
+      "eventKey": "我心危_四日海边学习合宿",
+      "title": "江之岛的骤雨",
+      "subtitle": "",
+      "fx": "rain",
+      "chars": [
+        "山田杏奈"
+      ],
+      "file": "bokuyaba/1253-n5.webp",
+      "anchorWords": [
+        "江之岛",
+        "雷阵雨",
+        "屋檐",
+        "手帕"
+      ]
+    },
+    {
+      "id": "bokuyaba-1260-n2",
+      "line": "bokuyaba",
+      "uid": 1260,
+      "node": 2,
+      "lastNode": false,
+      "branch": "仅杏奈恋爱线",
+      "allowUserGate": true,
+      "eventKey": "我心危_第二个涩谷平安夜",
+      "title": "围巾轻轻一紧",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山田杏奈"
+      ],
+      "file": "bokuyaba/1260-n2.webp",
+      "anchorWords": [
+        "涩谷",
+        "洗足站",
+        "车门",
+        "围巾"
+      ]
+    },
+    {
+      "id": "bokuyaba-1266-n2",
+      "line": "bokuyaba",
+      "uid": 1266,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "我心危_高三毕业式与答辞",
+      "title": "答辞念到一半",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山田杏奈"
+      ],
+      "file": "bokuyaba/1266-n2.webp",
+      "anchorWords": [
+        "礼堂",
+        "讲台",
+        "答辞",
+        "稿纸"
+      ]
+    },
+    {
+      "id": "shikimori-1368-n1",
+      "line": "shikimori",
+      "uid": 1368,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "式守_樱花道上的意外与保龄球对决",
+      "title": "樱花坡道上的左手",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "式守都"
+      ],
+      "file": "shikimori/1368-n1.webp",
+      "anchorWords": [
+        "樱花坡道",
+        "招牌",
+        "单车",
+        "车把"
+      ]
+    },
+    {
+      "id": "shikimori-1369-n4",
+      "line": "shikimori",
+      "uid": 1369,
+      "node": 4,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "式守_回忆篇_高中入学考的准考证与树梢之缘",
+      "title": "树梢上的准考证",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "式守都"
+      ],
+      "file": "shikimori/1369-n4.webp",
+      "anchorWords": [
+        "坡道",
+        "樱树",
+        "准考证",
+        "树梢"
+      ]
+    },
+    {
+      "id": "shikimori-1370-n3",
+      "line": "shikimori",
+      "uid": 1370,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "式守_球技大会与压线扣杀的余温",
+      "title": "压线的一分",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "式守都",
+        "猫崎享"
+      ],
+      "file": "shikimori/1370-n3.webp",
+      "anchorWords": [
+        "体育馆",
+        "排球",
+        "二传",
+        "边线"
+      ]
+    },
+    {
+      "id": "shikimori-1373-n3",
+      "line": "shikimori",
+      "uid": 1373,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "式守_初夏河岸烧烤与落水救援",
+      "title": "逆着水流伸来的手",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "式守都"
+      ],
+      "file": "shikimori/1373-n3.webp",
+      "anchorWords": [
+        "河岸",
+        "深水区",
+        "手腕",
+        "碎石滩"
+      ]
+    },
+    {
+      "id": "shikimori-1374-n5",
+      "line": "shikimori",
+      "uid": 1374,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "式守_仲夏烟花大会与浴衣之约",
+      "title": "河湾上空的花火",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "式守都"
+      ],
+      "file": "shikimori/1374-n5.webp",
+      "anchorWords": [
+        "河湾",
+        "花火",
+        "烟花",
+        "夜空"
+      ]
+    },
+    {
+      "id": "shikimori-1375-n3",
+      "line": "shikimori",
+      "uid": 1375,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "式守_文化祭的图书室与狼谷的心结",
+      "title": "夕照里的图书室",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "狼谷蓝"
+      ],
+      "file": "shikimori/1375-n3.webp",
+      "anchorWords": [
+        "图书室",
+        "清单",
+        "热茶",
+        "窗边"
+      ]
+    },
+    {
+      "id": "shikimori-1377-n3",
+      "line": "shikimori",
+      "uid": 1377,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "式守_秋季体育祭与逆转夺冠的接力棒",
+      "title": "第四棒的追赶",
+      "subtitle": "",
+      "fx": "maple",
+      "chars": [
+        "式守都",
+        "猫崎享",
+        "八满结"
+      ],
+      "file": "shikimori/1377-n3.webp",
+      "anchorWords": [
+        "操场",
+        "接力棒",
+        "弯道",
+        "接力区"
+      ]
+    },
+    {
+      "id": "shikimori-1379-n5",
+      "line": "shikimori",
+      "uid": 1379,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "式守_秋末游乐园约会与摩天轮的心声",
+      "title": "摩天轮升到最高处",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "式守都"
+      ],
+      "file": "shikimori/1379-n5.webp",
+      "anchorWords": [
+        "摩天轮",
+        "座舱",
+        "海面",
+        "灯光"
+      ]
+    },
+    {
+      "id": "shikimori-1381-n2",
+      "line": "shikimori",
+      "uid": 1381,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "式守_冬季京都修学旅行与猿荻的蜕变",
+      "title": "递给新同伴的团子",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "式守都"
+      ],
+      "file": "shikimori/1381-n2.webp",
+      "anchorWords": [
+        "清水寺",
+        "竹林",
+        "团子",
+        "石阶"
+      ]
+    },
+    {
+      "id": "shikimori-1387-n4",
+      "line": "shikimori",
+      "uid": 1387,
+      "node": 4,
+      "lastNode": true,
+      "branch": "终章",
+      "allowUserGate": true,
+      "eventKey": "式守_毕业前旅行与不止于可爱的誓言",
+      "title": "早樱下的回眸",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "式守都"
+      ],
+      "file": "shikimori/1387-n4.webp",
+      "anchorWords": [
+        "早樱",
+        "海风",
+        "坡道",
+        "夕阳"
+      ]
+    },
+    {
+      "id": "uzaki-879-n1",
+      "line": "uzaki",
+      "uid": 879,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "宇崎_放学后重新搭上话",
+      "title": "今天看哪一场",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "宇崎花"
+      ],
+      "file": "uzaki/879-n1.webp",
+      "anchorWords": [
+        "校门",
+        "场次单",
+        "电影",
+        "片名"
+      ]
+    },
+    {
+      "id": "uzaki-881-n2",
+      "line": "uzaki",
+      "uid": 881,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "宇崎_薄荷巧克力与暑假的约伴",
+      "title": "薄荷巧克力保卫战",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "宇崎花"
+      ],
+      "file": "uzaki/881-n2.webp",
+      "anchorWords": [
+        "冰品店",
+        "薄荷",
+        "巧克力",
+        "牙膏"
+      ]
+    },
+    {
+      "id": "uzaki-883-n2",
+      "line": "uzaki",
+      "uid": 883,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "宇崎_猫、料理和母亲的初见",
+      "title": "隔着门听错的话",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "宇崎月",
+        "宇崎花"
+      ],
+      "file": "uzaki/883-n2.webp",
+      "anchorWords": [
+        "客厅",
+        "茶盘",
+        "茶杯",
+        "点心模具"
+      ]
+    },
+    {
+      "id": "uzaki-884-n2",
+      "line": "uzaki",
+      "uid": 884,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "宇崎_泳池边说起换气",
+      "title": "游泳部的旧事",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "宇崎花"
+      ],
+      "file": "uzaki/884-n2.webp",
+      "anchorWords": [
+        "室内泳池",
+        "泳道",
+        "池沿",
+        "换气"
+      ]
+    },
+    {
+      "id": "uzaki-885-n4",
+      "line": "uzaki",
+      "uid": 885,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "宇崎_联合学园祭的占卜与称呼",
+      "title": "方方正正的签纸",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "宇崎花"
+      ],
+      "file": "uzaki/885-n4.webp",
+      "anchorWords": [
+        "学园祭",
+        "占卜",
+        "签文",
+        "签纸"
+      ]
+    },
+    {
+      "id": "uzaki-888-n7",
+      "line": "uzaki",
+      "uid": 888,
+      "node": 7,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "宇崎_宇崎家的圣诞聚餐",
+      "title": "爸爸，碗里是空的",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "宇崎花",
+        "宇崎月",
+        "宇崎柳"
+      ],
+      "file": "uzaki/888-n7.webp",
+      "anchorWords": [
+        "客厅",
+        "健身房",
+        "汤勺",
+        "空碗"
+      ]
+    },
+    {
+      "id": "uzaki-889-n2",
+      "line": "uzaki",
+      "uid": 889,
+      "node": 2,
+      "lastNode": false,
+      "branch": "rg:uzaki.4744.n2.confession",
+      "allowUserGate": true,
+      "eventKey": "宇崎_说出口的心意与各自回应",
+      "title": "这回没有开玩笑",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "宇崎花"
+      ],
+      "file": "uzaki/889-n2.webp",
+      "anchorWords": [
+        "商店街",
+        "咖啡厅",
+        "衣角",
+        "告白"
+      ]
+    },
+    {
+      "id": "uzaki-892-n2",
+      "line": "uzaki",
+      "uid": 892,
+      "node": 2,
+      "lastNode": false,
+      "branch": "仅宇崎交往线",
+      "allowUserGate": true,
+      "eventKey": "宇崎_包装歪了的情人节巧克力",
+      "title": "偏要你猜这一块",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "宇崎花",
+        "亚细亚实"
+      ],
+      "file": "uzaki/892-n2.webp",
+      "anchorWords": [
+        "咖啡厅",
+        "礼盒",
+        "巧克力",
+        "包装纸"
+      ]
+    },
+    {
+      "id": "uzaki-47016-n3",
+      "line": "uzaki",
+      "uid": 47016,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:UZ-28",
+      "allowUserGate": true,
+      "eventKey": "宇崎_初夏海滨温泉与藏不住的心跳",
+      "title": "借一下肩膀",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "宇崎花"
+      ],
+      "file": "uzaki/47016-n3.webp",
+      "anchorWords": [
+        "观海走廊",
+        "木灯",
+        "肩膀",
+        "渔火"
+      ]
+    },
+    {
+      "id": "uzaki-47021-n2",
+      "line": "uzaki",
+      "uid": 47021,
+      "node": 2,
+      "lastNode": false,
+      "branch": "终章",
+      "allowUserGate": true,
+      "eventKey": "宇崎_片平高三毕业式与亚细亚的庆功夜",
+      "title": "今夜包场",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "宇崎花",
+        "亚细亚实"
+      ],
+      "file": "uzaki/47021-n2.webp",
+      "anchorWords": [
+        "咖啡厅",
+        "木牌",
+        "果汁",
+        "庆功"
+      ]
+    },
+    {
+      "id": "komi-757-n4",
+      "line": "komi",
+      "uid": 757,
+      "node": 4,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "古见_放学后的黑板",
+      "title": "第一个朋友",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "古见硝子"
+      ],
+      "file": "komi/757-n4.webp",
+      "anchorWords": [
+        "黑板",
+        "粉笔",
+        "朋友簿",
+        "教室"
+      ]
+    },
+    {
+      "id": "komi-758-n3",
+      "line": "komi",
+      "uid": 758,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "古见_长名、第一次跑腿和交换号码",
+      "title": "玻璃门外的三圈",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "古见硝子"
+      ],
+      "file": "komi/758-n3.webp",
+      "anchorWords": [
+        "咖啡店",
+        "玻璃门",
+        "纸袋",
+        "焦糖酱"
+      ]
+    },
+    {
+      "id": "komi-760-n5",
+      "line": "komi",
+      "uid": 760,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "古见_第一次主动约朋友过暑假",
+      "title": "泳池边的反击",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "古见硝子"
+      ],
+      "file": "komi/760-n5.webp",
+      "anchorWords": [
+        "泳池",
+        "毛巾",
+        "水枪",
+        "水柱"
+      ]
+    },
+    {
+      "id": "komi-762-n6",
+      "line": "komi",
+      "uid": 762,
+      "node": 6,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "古见_一年一班女仆咖啡店",
+      "title": "说反的送客词",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "古见硝子"
+      ],
+      "file": "komi/762-n6.webp",
+      "anchorWords": [
+        "女仆咖啡厅",
+        "蛋包饭",
+        "番茄酱",
+        "点单板"
+      ]
+    },
+    {
+      "id": "komi-765-n7",
+      "line": "komi",
+      "uid": 765,
+      "node": 7,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "古见_京都修学旅行",
+      "title": "红伞下的舞妓",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "古见硝子",
+        "佐佐木绫美"
+      ],
+      "file": "komi/765-n7.webp",
+      "anchorWords": [
+        "电影村",
+        "舞妓装",
+        "般若面具",
+        "悠悠球"
+      ]
+    },
+    {
+      "id": "komi-766-n5",
+      "line": "komi",
+      "uid": 766,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "古见_第一年的巧克力",
+      "title": "留到傍晚的那一袋",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "古见硝子"
+      ],
+      "file": "komi/766-n5.webp",
+      "anchorWords": [
+        "小公园",
+        "书包",
+        "纸袋",
+        "巧克力"
+      ]
+    },
+    {
+      "id": "komi-767-n6",
+      "line": "komi",
+      "uid": 767,
+      "node": 6,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "古见_万场木在新班的第一个朋友",
+      "title": "卸妆后的第一声铃",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "古见硝子",
+        "万场木留美子"
+      ],
+      "file": "komi/767-n6.webp",
+      "anchorWords": [
+        "教室",
+        "素颜",
+        "山姥妆",
+        "铃声"
+      ]
+    },
+    {
+      "id": "komi-772-n5",
+      "line": "komi",
+      "uid": 772,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "古见_舞台告白与后台谈心",
+      "title": "原来我们喜欢的是同一点",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "古见硝子",
+        "万场木留美子"
+      ],
+      "file": "komi/772-n5.webp",
+      "anchorWords": [
+        "楼梯间",
+        "台阶",
+        "学园祭",
+        "眼泪"
+      ]
+    },
+    {
+      "id": "komi-775-n2-manbagi",
+      "line": "komi",
+      "uid": 775,
+      "node": 2,
+      "lastNode": false,
+      "branch": "komiManbagi",
+      "allowUserGate": true,
+      "eventKey": "古见_第二年的情人节",
+      "title": "夕照里的丝带",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "万场木留美子"
+      ],
+      "file": "komi/775-n2-manbagi.webp",
+      "anchorWords": [
+        "教室",
+        "课桌",
+        "丝带",
+        "巧克力"
+      ]
+    },
+    {
+      "id": "komi-775-n4-komi",
+      "line": "komi",
+      "uid": 775,
+      "node": 4,
+      "lastNode": false,
+      "branch": "komiShoko",
+      "allowUserGate": true,
+      "eventKey": "古见_第二年的情人节",
+      "title": "门铃响过之后",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "古见硝子"
+      ],
+      "file": "komi/775-n4-komi.webp",
+      "anchorWords": [
+        "门铃",
+        "玄关",
+        "巧克力",
+        "笔记本"
+      ]
+    },
+    {
+      "id": "komi-783-n3",
+      "line": "komi",
+      "uid": 783,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:komi.27.n3.rain",
+      "allowUserGate": true,
+      "eventKey": "古见_夏祭散场后的雨",
+      "title": "听雨的屋檐",
+      "subtitle": "",
+      "fx": "rain",
+      "chars": [
+        "古见硝子"
+      ],
+      "file": "komi/783-n3.webp",
+      "anchorWords": [
+        "屋檐",
+        "夏祭",
+        "石板路",
+        "雨幕"
+      ]
+    },
+    {
+      "id": "komi-792-n5",
+      "line": "komi",
+      "uid": 792,
+      "node": 5,
+      "lastNode": true,
+      "branch": "终章",
+      "allowUserGate": true,
+      "eventKey": "古见_毕业式与学妹说出口的那句话",
+      "title": "第一百个名字",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "古见硝子"
+      ],
+      "file": "komi/792-n5.webp",
+      "anchorWords": [
+        "校门",
+        "朋友簿",
+        "合影",
+        "名字"
+      ]
+    },
+    {
+      "id": "amnesia-910-n1",
+      "line": "amnesia",
+      "uid": 910,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "黄昏少女_旧校舍的相遇与遗骨",
+      "title": "镜子里多了一张脸",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "庚夕子"
+      ],
+      "file": "amnesia/910-n1.webp",
+      "anchorWords": [
+        "旧校舍",
+        "长镜",
+        "镜框",
+        "刮痕"
+      ]
+    },
+    {
+      "id": "amnesia-913-n3",
+      "line": "amnesia",
+      "uid": 913,
+      "node": 3,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "黄昏少女_叫住之窗",
+      "title": "栏杆下的笑声",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "庚夕子",
+        "小此木桃绘"
+      ],
+      "file": "amnesia/913-n3.webp",
+      "anchorWords": [
+        "第四校舍",
+        "屋顶",
+        "护栏",
+        "平台"
+      ]
+    },
+    {
+      "id": "amnesia-916-n3",
+      "line": "amnesia",
+      "uid": 916,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "黄昏少女_六年樱",
+      "title": "六年樱下的寒意",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "影夕子",
+        "安永直"
+      ],
+      "file": "amnesia/916-n3.webp",
+      "anchorWords": [
+        "六年樱",
+        "树影",
+        "蝉鸣",
+        "寒意"
+      ]
+    },
+    {
+      "id": "amnesia-918-n3",
+      "line": "amnesia",
+      "uid": 918,
+      "node": 3,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "黄昏少女_影夕子与两份目击",
+      "title": "阶梯上下的两个圈",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "庚雾江"
+      ],
+      "file": "amnesia/918-n3.webp",
+      "anchorWords": [
+        "活动室",
+        "示意图",
+        "外阶",
+        "圆珠笔"
+      ]
+    },
+    {
+      "id": "amnesia-920-n2",
+      "line": "amnesia",
+      "uid": 920,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "黄昏少女_你是谁",
+      "title": "又问了一遍名字",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "庚夕子"
+      ],
+      "file": "amnesia/920-n2.webp",
+      "anchorWords": [
+        "活动室",
+        "木门",
+        "绷带",
+        "吊带"
+      ]
+    },
+    {
+      "id": "amnesia-923-n3",
+      "line": "amnesia",
+      "uid": 923,
+      "node": 3,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "黄昏少女_六点的哭声",
+      "title": "只有标题的怪谈",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "小此木桃绘",
+        "佐原笹叶"
+      ],
+      "file": "amnesia/923-n3.webp",
+      "anchorWords": [
+        "新闻社",
+        "标题",
+        "采访本",
+        "出处"
+      ]
+    },
+    {
+      "id": "amnesia-927-n4",
+      "line": "amnesia",
+      "uid": 927,
+      "node": 4,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "黄昏少女_影的记忆与紫子的证词",
+      "title": "迟了六十年的名字",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "庚雾江",
+        "庚紫子"
+      ],
+      "file": "amnesia/927-n4.webp",
+      "anchorWords": [
+        "理事室",
+        "祖母",
+        "白发",
+        "名字"
+      ]
+    },
+    {
+      "id": "amnesia-870-n3",
+      "line": "amnesia",
+      "uid": 870,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "黄昏少女_夕子的告别",
+      "title": "指尖透过暮光",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "庚夕子"
+      ],
+      "file": "amnesia/870-n3.webp",
+      "anchorWords": [
+        "地下祠",
+        "石阶",
+        "指尖",
+        "微光"
+      ]
+    },
+    {
+      "id": "amnesia-871-n4",
+      "line": "amnesia",
+      "uid": 871,
+      "node": 4,
+      "lastNode": true,
+      "branch": "通用/HE",
+      "allowUserGate": true,
+      "eventKey": "黄昏少女_校门口的重逢",
+      "title": "校门口又见到你",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "庚夕子"
+      ],
+      "file": "amnesia/871-n4.webp",
+      "anchorWords": [
+        "校门",
+        "铁门",
+        "落樱",
+        "晚霞"
+      ]
+    },
+    {
+      "id": "amnesia-48002-n4",
+      "line": "amnesia",
+      "uid": 48002,
+      "node": 4,
+      "lastNode": false,
+      "branch": "rg:AM-24",
+      "allowUserGate": true,
+      "eventKey": "黄昏少女_高三送别与雾江不甘沉默的告白",
+      "title": "攥在手里的毕业胸花",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "庚雾江"
+      ],
+      "file": "amnesia/48002-n4.webp",
+      "anchorWords": [
+        "屋顶",
+        "胸花",
+        "晚风",
+        "夕阳"
+      ]
+    },
+    {
+      "id": "shigatsu-42100-n1",
+      "line": "shigatsu",
+      "uid": 42100,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "四月是你的谎言_樱花公园与藤和初赛",
+      "title": "四月的口风琴",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "宫园薰"
+      ],
+      "file": "shigatsu/42100-n1.webp",
+      "anchorWords": [
+        "樱花公园",
+        "攀爬架",
+        "口风琴",
+        "白鸽"
+      ]
+    },
+    {
+      "id": "shigatsu-42101-n4",
+      "line": "shigatsu",
+      "uid": 42101,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "四月是你的谎言_散落的乐谱与春日合奏",
+      "title": "琴弓指向钢琴",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "宫园薰"
+      ],
+      "file": "shigatsu/42101-n4.webp",
+      "anchorWords": [
+        "藤和会馆",
+        "琴弓",
+        "琴凳",
+        "二次赛"
+      ]
+    },
+    {
+      "id": "shigatsu-42102-n1",
+      "line": "shigatsu",
+      "uid": 42102,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "四月是你的谎言_试胆桥与重新报名",
+      "title": "试胆桥下的水花",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "宫园薰"
+      ],
+      "file": "shigatsu/42102-n1.webp",
+      "anchorWords": [
+        "试胆桥",
+        "河心",
+        "水花",
+        "桥栏"
+      ]
+    },
+    {
+      "id": "shigatsu-42106-n2",
+      "line": "shigatsu",
+      "uid": 42106,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "四月是你的谎言_藤和特别公演的空位",
+      "title": "一架钢琴的告别",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "濑户纮子",
+        "有马早希"
+      ],
+      "file": "shigatsu/42106-n2.webp",
+      "anchorWords": [
+        "聚光灯",
+        "三角钢琴",
+        "侧幕",
+        "白键"
+      ]
+    },
+    {
+      "id": "shigatsu-42108-n3",
+      "line": "shigatsu",
+      "uid": 42108,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "四月是你的谎言_可露丽、单车星空与病房崩溃",
+      "title": "两个人都跑调了",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "宫园薰"
+      ],
+      "file": "shigatsu/42108-n3.webp",
+      "anchorWords": [
+        "河岸",
+        "单车",
+        "后座",
+        "星空"
+      ]
+    },
+    {
+      "id": "shigatsu-42109-n1",
+      "line": "shigatsu",
+      "uid": 42109,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "四月是你的谎言_胡桃丘学园祭的四手联弹",
+      "title": "黑白键上的较量",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "蓝里凪"
+      ],
+      "file": "shigatsu/42109-n1.webp",
+      "anchorWords": [
+        "礼堂",
+        "乐谱",
+        "四手联弹",
+        "琴键"
+      ]
+    },
+    {
+      "id": "shigatsu-42112-n2",
+      "line": "shigatsu",
+      "uid": 42112,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "四月是你的谎言_雨中的真话与冬夜电话",
+      "title": "热饮凉了以后",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "泽部椿"
+      ],
+      "file": "shigatsu/42112-n2.webp",
+      "anchorWords": [
+        "巷口",
+        "屋檐",
+        "热饮罐",
+        "冬雨"
+      ]
+    },
+    {
+      "id": "shigatsu-42113-n4",
+      "line": "shigatsu",
+      "uid": 42113,
+      "node": 4,
+      "lastNode": true,
+      "branch": "rg:shigatsu.g12.n04.confession",
+      "allowUserGate": true,
+      "eventKey": "四月是你的谎言_冬日危象、黑猫与雪中约定",
+      "title": "落在袖口的雪",
+      "subtitle": "",
+      "fx": "snow",
+      "chars": [
+        "宫园薰"
+      ],
+      "file": "shigatsu/42113-n4.webp",
+      "anchorWords": [
+        "医院",
+        "天台",
+        "细雪",
+        "衣袖"
+      ]
+    },
+    {
+      "id": "shigatsu-42114-n3",
+      "line": "shigatsu",
+      "uid": 42114,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "四月是你的谎言_东日本决赛与最后的二重奏",
+      "title": "光束里的二重奏",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "宫园薰"
+      ],
+      "file": "shigatsu/42114-n3.webp",
+      "anchorWords": [
+        "决赛",
+        "舞台",
+        "光束",
+        "小提琴"
+      ]
+    },
+    {
+      "id": "shigatsu-42115-n2-departed",
+      "line": "shigatsu",
+      "uid": 42115,
+      "node": 2,
+      "lastNode": false,
+      "branch": "shigatsuDeparted",
+      "allowUserGate": true,
+      "eventKey": "四月是你的谎言_墓前参拜、春天的信与留下的琴谱",
+      "title": "随春风展开的信",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "宫园薰"
+      ],
+      "file": "shigatsu/42115-n2-departed.webp",
+      "anchorWords": [
+        "墓园",
+        "白花",
+        "信封",
+        "铁道口"
+      ]
+    },
+    {
+      "id": "shigatsu-42115-n2-alive",
+      "line": "shigatsu",
+      "uid": 42115,
+      "node": 2,
+      "lastNode": false,
+      "branch": "shigatsuAlive",
+      "allowUserGate": true,
+      "eventKey": "四月是你的谎言_墓前参拜、春天的信与留下的琴谱",
+      "title": "这封信，亲手交给你",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "宫园薰"
+      ],
+      "file": "shigatsu/42115-n2-alive.webp",
+      "anchorWords": [
+        "医院",
+        "探视",
+        "信封",
+        "信纸"
+      ]
+    },
+    {
+      "id": "schooldays-972-n1",
+      "line": "schooldays",
+      "uid": 972,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "日在校园_入学电车、班委推举与第一次援助",
+      "title": "晨班车的书签",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "桂言叶"
+      ],
+      "file": "schooldays/972-n1.webp",
+      "anchorWords": [
+        "电车",
+        "文库本",
+        "书签",
+        "榊野站"
+      ]
+    },
+    {
+      "id": "schooldays-975-n6",
+      "line": "schooldays",
+      "uid": 975,
+      "node": 6,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "日在校园_新同桌与屋顶午餐",
+      "title": "第一份玉子烧",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "桂言叶",
+        "西园寺世界"
+      ],
+      "file": "schooldays/975-n6.webp",
+      "anchorWords": [
+        "便当",
+        "玉子烧",
+        "炸鸡",
+        "茶壶"
+      ]
+    },
+    {
+      "id": "schooldays-976-n3-kotonoha",
+      "line": "schooldays",
+      "uid": 976,
+      "node": 3,
+      "lastNode": false,
+      "branch": "schooldaysKotonoha",
+      "allowUserGate": true,
+      "eventKey": "日在校园_傍晚告白与车站告别",
+      "title": "步道上的点头",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "桂言叶"
+      ],
+      "file": "schooldays/976-n3-kotonoha.webp",
+      "anchorWords": [
+        "步道",
+        "书包",
+        "提带",
+        "点头"
+      ]
+    },
+    {
+      "id": "schooldays-976-n4-sekai",
+      "line": "schooldays",
+      "uid": 976,
+      "node": 4,
+      "lastNode": false,
+      "branch": "schooldaysSekai",
+      "allowUserGate": true,
+      "eventKey": "日在校园_傍晚告白与车站告别",
+      "title": "车门合上以前",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "西园寺世界"
+      ],
+      "file": "schooldays/976-n4-sekai.webp",
+      "anchorWords": [
+        "站台",
+        "电车",
+        "玻璃门",
+        "谢礼"
+      ]
+    },
+    {
+      "id": "schooldays-977-n3",
+      "line": "schooldays",
+      "uid": 977,
+      "node": 3,
+      "lastNode": false,
+      "branch": "schooldaysKotonoha",
+      "allowUserGate": true,
+      "eventKey": "日在校园_电影约会与相处的落差",
+      "title": "银幕上的牵线人",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "桂言叶"
+      ],
+      "file": "schooldays/977-n3.webp",
+      "anchorWords": [
+        "影厅",
+        "银幕",
+        "电影",
+        "朋友"
+      ]
+    },
+    {
+      "id": "schooldays-981-n3",
+      "line": "schooldays",
+      "uid": 981,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "日在校园_泳池同行与开始失衡的靠近",
+      "title": "落在队尾的片刻",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "西园寺世界"
+      ],
+      "file": "schooldays/981-n3.webp",
+      "anchorWords": [
+        "泳池",
+        "长椅",
+        "补水",
+        "队尾"
+      ]
+    },
+    {
+      "id": "schooldays-986-n3",
+      "line": "schooldays",
+      "uid": 986,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "日在校园_学园祭与被拉向不同方向的人",
+      "title": "清单的最后一项",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "清浦刹那",
+        "桂言叶"
+      ],
+      "file": "schooldays/986-n3.webp",
+      "anchorWords": [
+        "休息教室",
+        "器材",
+        "清单",
+        "门边"
+      ]
+    },
+    {
+      "id": "schooldays-987-n2",
+      "line": "schooldays",
+      "uid": 987,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "日在校园_后夜祭的第一支舞",
+      "title": "第一支舞的前奏",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "西园寺世界"
+      ],
+      "file": "schooldays/987-n2.webp",
+      "anchorWords": [
+        "篝火",
+        "广场",
+        "长桌",
+        "舞池"
+      ]
+    },
+    {
+      "id": "schooldays-994-n4",
+      "line": "schooldays",
+      "uid": 994,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "日在校园_刹那赴法与迟来的告别",
+      "title": "人海里的那张座位签",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "清浦刹那"
+      ],
+      "file": "schooldays/994-n4.webp",
+      "anchorWords": [
+        "机场",
+        "出发大厅",
+        "广播",
+        "座位签"
+      ]
+    },
+    {
+      "id": "schooldays-996-n2",
+      "line": "schooldays",
+      "uid": 996,
+      "node": 2,
+      "lastNode": false,
+      "branch": "rg:schooldays.961.n2.christmas-reply",
+      "allowUserGate": true,
+      "eventKey": "日在校园_圣诞树下重逢与被重新点燃的期待",
+      "title": "圣诞树下的等待",
+      "subtitle": "",
+      "fx": "snow",
+      "chars": [
+        "桂言叶"
+      ],
+      "file": "schooldays/996-n2.webp",
+      "anchorWords": [
+        "圣诞树",
+        "广场",
+        "手机",
+        "积雪"
+      ]
+    },
+    {
+      "id": "schooldays-1002-n4-tragedy",
+      "line": "schooldays",
+      "uid": 1002,
+      "node": 4,
+      "lastNode": true,
+      "branch": "schooldaysTragedy",
+      "allowUserGate": true,
+      "eventKey": "日在校园_圣诞夜收到的消息",
+      "title": "午夜的邀约",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "西园寺世界"
+      ],
+      "file": "schooldays/1002-n4-tragedy.webp",
+      "anchorWords": [
+        "手机",
+        "短信",
+        "大衣",
+        "午夜"
+      ]
+    },
+    {
+      "id": "schooldays-1001-n3-rescue",
+      "line": "schooldays",
+      "uid": 1001,
+      "node": 3,
+      "lastNode": false,
+      "branch": "schooldaysSaved",
+      "allowUserGate": true,
+      "eventKey": "日在校园_平安夜未解的争执",
+      "title": "没发出去的短信",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "西园寺世界"
+      ],
+      "file": "schooldays/1001-n3-rescue.webp",
+      "anchorWords": [
+        "客厅",
+        "地毯",
+        "手机",
+        "编辑框"
+      ]
+    },
+    {
+      "id": "schooldays-44008-n2-kotonoha",
+      "line": "schooldays",
+      "uid": 44008,
+      "node": 2,
+      "lastNode": false,
+      "branch": "schooldaysKotonoha",
+      "allowUserGate": true,
+      "eventKey": "日在校园_榊野毕业式与最初的电车月台",
+      "title": "屋顶的春风",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "桂言叶"
+      ],
+      "file": "schooldays/44008-n2-kotonoha.webp",
+      "anchorWords": [
+        "屋顶",
+        "栏杆",
+        "升学通知书",
+        "护身符"
+      ]
+    },
+    {
+      "id": "schooldays-44008-n3-sekai",
+      "line": "schooldays",
+      "uid": 44008,
+      "node": 3,
+      "lastNode": false,
+      "branch": "schooldaysSekai",
+      "allowUserGate": true,
+      "eventKey": "日在校园_榊野毕业式与最初的电车月台",
+      "title": "三年前的黄线",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "西园寺世界"
+      ],
+      "file": "schooldays/44008-n3-sekai.webp",
+      "anchorWords": [
+        "月台",
+        "黄线",
+        "电车",
+        "钢轨"
+      ]
+    },
+    {
+      "id": "koenokatachi-40028-n2",
+      "line": "koenokatachi",
+      "uid": 40028,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "声之形_手语教室的再会",
+      "title": "晒干的笔谈本",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "西宫硝子"
+      ],
+      "file": "koenokatachi/40028-n2.webp",
+      "anchorWords": [
+        "手语教室",
+        "走廊",
+        "笔谈本",
+        "窗玻璃"
+      ]
+    },
+    {
+      "id": "koenokatachi-40029-n1",
+      "line": "koenokatachi",
+      "uid": 40029,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "声之形_河桥约定与旧账",
+      "title": "比反了的手势",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "西宫硝子"
+      ],
+      "file": "koenokatachi/40029-n1.webp",
+      "anchorWords": [
+        "鲤鱼桥",
+        "吐司",
+        "锦鲤",
+        "手势"
+      ]
+    },
+    {
+      "id": "koenokatachi-40031-n2",
+      "line": "koenokatachi",
+      "uid": 40031,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "声之形_自称男友的人与雨夜",
+      "title": "雨里的相机",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "西宫结弦"
+      ],
+      "file": "koenokatachi/40031-n2.webp",
+      "anchorWords": [
+        "河堤",
+        "亭檐",
+        "单反相机",
+        "帽衫"
+      ]
+    },
+    {
+      "id": "koenokatachi-40035-n3",
+      "line": "koenokatachi",
+      "uid": 40035,
+      "node": 3,
+      "lastNode": false,
+      "branch": "rg:koenokatachi.moon.n3.confession",
+      "allowUserGate": true,
+      "eventKey": "声之形_没有听懂的月亮",
+      "title": "车棚旁的那句话",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "西宫硝子"
+      ],
+      "file": "koenokatachi/40035-n3.webp",
+      "anchorWords": [
+        "自行车",
+        "车棚",
+        "橱窗",
+        "告白"
+      ]
+    },
+    {
+      "id": "koenokatachi-40036-n3",
+      "line": "koenokatachi",
+      "uid": 40036,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "声之形_游乐园的旧识与摩天轮",
+      "title": "只有两个人的座舱",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "西宫硝子",
+        "植野直花"
+      ],
+      "file": "koenokatachi/40036-n3.webp",
+      "anchorWords": [
+        "摩天轮",
+        "车厢",
+        "笔谈本",
+        "封皮"
+      ]
+    },
+    {
+      "id": "koenokatachi-40039-n2",
+      "line": "koenokatachi",
+      "uid": 40039,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "声之形_公开的旧事与桥上离散",
+      "title": "争吵声停在桥上",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "西宫硝子",
+        "西宫结弦",
+        "植野直花",
+        "川井美树",
+        "佐原美代子"
+      ],
+      "file": "koenokatachi/40039-n2.webp",
+      "anchorWords": [
+        "鲤鱼桥",
+        "栏杆",
+        "手语",
+        "红叉"
+      ]
+    },
+    {
+      "id": "koenokatachi-40040-n3",
+      "line": "koenokatachi",
+      "uid": 40040,
+      "node": 3,
+      "lastNode": false,
+      "branch": "高危关键节点（含拯救切口）",
+      "allowUserGate": true,
+      "eventKey": "声之形_烟花大会与河岸救援",
+      "title": "烟花下握紧的手",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "西宫硝子"
+      ],
+      "file": "koenokatachi/40040-n3.webp",
+      "anchorWords": [
+        "烟花",
+        "阳台",
+        "栏杆",
+        "手腕"
+      ]
+    },
+    {
+      "id": "koenokatachi-40042-n3",
+      "line": "koenokatachi",
+      "uid": 40042,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "声之形_旧桥的第二次对话",
+      "title": "桥上的小指约定",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "西宫硝子"
+      ],
+      "file": "koenokatachi/40042-n3.webp",
+      "anchorWords": [
+        "鲤鱼桥",
+        "绷带",
+        "栏杆",
+        "小指"
+      ]
+    },
+    {
+      "id": "koenokatachi-40045-n3",
+      "line": "koenokatachi",
+      "uid": 40045,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "声之形_联合学园祭的放映与人群",
+      "title": "终于看清每一张脸",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "西宫硝子",
+        "佐原美代子"
+      ],
+      "file": "koenokatachi/40045-n3.webp",
+      "anchorWords": [
+        "中央广场",
+        "纸风车",
+        "蓝色纸叉",
+        "叫卖声"
+      ]
+    },
+    {
+      "id": "koenokatachi-44014-n4",
+      "line": "koenokatachi",
+      "uid": 44014,
+      "node": 4,
+      "lastNode": true,
+      "branch": "终章",
+      "allowUserGate": true,
+      "eventKey": "声之形_东地毕业式、美容志愿与摘下的叉号",
+      "title": "把每一个字比给你看",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "西宫硝子"
+      ],
+      "file": "koenokatachi/44014-n4.webp",
+      "anchorWords": [
+        "鲤鱼桥",
+        "栏杆",
+        "手语",
+        "夕阳"
+      ]
+    },
+    {
+      "id": "kimisui-42116-n1",
+      "line": "kimisui",
+      "uid": 42116,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "我想吃掉你的胰脏_候诊厅里的共病文库",
+      "title": "长椅上的《共病文库》",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山内樱良"
+      ],
+      "file": "kimisui/42116-n1.webp",
+      "anchorWords": [
+        "候诊厅",
+        "长椅",
+        "书衣",
+        "共病文库"
+      ]
+    },
+    {
+      "id": "kimisui-42117-n3",
+      "line": "kimisui",
+      "uid": 42117,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "我想吃掉你的胰脏_图书委员与口香糖",
+      "title": "冰麦茶和下次的约定",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山内樱良"
+      ],
+      "file": "kimisui/42117-n3.webp",
+      "anchorWords": [
+        "借阅台",
+        "冰麦茶",
+        "校门",
+        "烤肉"
+      ]
+    },
+    {
+      "id": "kimisui-42118-n3",
+      "line": "kimisui",
+      "uid": 42118,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "我想吃掉你的胰脏_烤肉、甜点与死前清单",
+      "title": "甜点店外的电车声",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山内樱良",
+        "泷本恭子"
+      ],
+      "file": "kimisui/42118-n3.webp",
+      "anchorWords": [
+        "甜点店",
+        "玻璃门",
+        "纸袋",
+        "电车"
+      ]
+    },
+    {
+      "id": "kimisui-42119-n4",
+      "line": "kimisui",
+      "uid": 42119,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "我想吃掉你的胰脏_西行旅行与没有答完的真心话",
+      "title": "最后一张梅花七",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山内樱良"
+      ],
+      "file": "kimisui/42119-n4.webp",
+      "anchorWords": [
+        "旅店",
+        "扑克牌",
+        "梅花七",
+        "真心话"
+      ]
+    },
+    {
+      "id": "kimisui-42121-n2",
+      "line": "kimisui",
+      "uid": 42121,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "我想吃掉你的胰脏_急性发作、夏夜花火与病房探望",
+      "title": "花火下的答案",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山内樱良"
+      ],
+      "file": "kimisui/42121-n2.webp",
+      "anchorWords": [
+        "医院屋顶",
+        "花火",
+        "扑克牌",
+        "开衫"
+      ]
+    },
+    {
+      "id": "kimisui-42122-n3",
+      "line": "kimisui",
+      "uid": 42122,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "我想吃掉你的胰脏_延住两周、病历复核与未表演的魔术",
+      "title": "还不能偷看的魔术",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山内樱良"
+      ],
+      "file": "kimisui/42122-n3.webp",
+      "anchorWords": [
+        "病房",
+        "扑克牌",
+        "魔术",
+        "牌堆"
+      ]
+    },
+    {
+      "id": "kimisui-42123-n4-departed",
+      "line": "kimisui",
+      "uid": 42123,
+      "node": 4,
+      "lastNode": false,
+      "branch": "kimisuiDeparted",
+      "allowUserGate": true,
+      "eventKey": "我想吃掉你的胰脏_咖啡馆的等待、小巷遇袭与晚间消息",
+      "title": "对面的椅子一直空着",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山内樱良"
+      ],
+      "file": "kimisui/42123-n4-departed.webp",
+      "anchorWords": [
+        "咖啡馆",
+        "冰咖啡",
+        "杯垫",
+        "空椅"
+      ]
+    },
+    {
+      "id": "kimisui-42123-n3-rescue",
+      "line": "kimisui",
+      "uid": 42123,
+      "node": 3,
+      "lastNode": false,
+      "branch": "kimisuiAlive",
+      "allowUserGate": true,
+      "eventKey": "我想吃掉你的胰脏_咖啡馆的等待、小巷遇袭与晚间消息",
+      "title": "烈日下赶上的那一步",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山内樱良"
+      ],
+      "file": "kimisui/42123-n3-rescue.webp",
+      "anchorWords": [
+        "小巷",
+        "石墙",
+        "书包",
+        "扑克牌"
+      ]
+    },
+    {
+      "id": "kimisui-42124-n2-departed",
+      "line": "kimisui",
+      "uid": 42124,
+      "node": 2,
+      "lastNode": false,
+      "branch": "kimisuiDeparted",
+      "allowUserGate": true,
+      "eventKey": "我想吃掉你的胰脏_雨天参拜、共病文库与恭子",
+      "title": "读到最后一页",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山内樱良",
+        "山内良子"
+      ],
+      "file": "kimisui/42124-n2-departed.webp",
+      "anchorWords": [
+        "榻榻米",
+        "手账",
+        "共病文库",
+        "已读"
+      ]
+    },
+    {
+      "id": "kimisui-42124-n2-alive",
+      "line": "kimisui",
+      "uid": 42124,
+      "node": 2,
+      "lastNode": false,
+      "branch": "kimisuiAlive",
+      "allowUserGate": true,
+      "eventKey": "我想吃掉你的胰脏_雨天参拜、共病文库与恭子",
+      "title": "薄毯里的小把戏",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山内樱良"
+      ],
+      "file": "kimisui/42124-n2-alive.webp",
+      "anchorWords": [
+        "客厅",
+        "薄毯",
+        "手机",
+        "屏保"
+      ]
+    },
+    {
+      "id": "kimisui-43026-n4-departed",
+      "line": "kimisui",
+      "uid": 43026,
+      "node": 4,
+      "lastNode": true,
+      "branch": "kimisuiDeparted",
+      "allowUserGate": true,
+      "eventKey": "我想吃掉你的胰脏_早春的共病文库与樱花之约",
+      "title": "她念叨过的甜点屋",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "泷本恭子",
+        "山内樱良"
+      ],
+      "file": "kimisui/43026-n4-departed.webp",
+      "anchorWords": [
+        "河堤",
+        "石阶",
+        "早樱",
+        "甜点屋"
+      ]
+    },
+    {
+      "id": "kimisui-43026-n4-alive",
+      "line": "kimisui",
+      "uid": 43026,
+      "node": 4,
+      "lastNode": true,
+      "branch": "kimisuiAlive",
+      "allowUserGate": true,
+      "eventKey": "我想吃掉你的胰脏_早春的共病文库与樱花之约",
+      "title": "等了一冬的樱花",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "山内樱良"
+      ],
+      "file": "kimisui/43026-n4-alive.webp",
+      "anchorWords": [
+        "河岸",
+        "早樱",
+        "春风",
+        "花影"
+      ]
+    },
+    {
+      "id": "kimisui-43028-n3-departed",
+      "line": "kimisui",
+      "uid": 43028,
+      "node": 3,
+      "lastNode": true,
+      "branch": "kimisuiDeparted",
+      "allowUserGate": true,
+      "eventKey": "我想吃掉你的胰脏_毕业之日与我想吃掉你的胰脏",
+      "title": "扉页留给明天",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山内樱良"
+      ],
+      "file": "kimisui/43028-n3-departed.webp",
+      "anchorWords": [
+        "咖啡馆",
+        "木桌",
+        "黑咖啡",
+        "扉页"
+      ]
+    },
+    {
+      "id": "kimisui-43028-n3-alive",
+      "line": "kimisui",
+      "uid": 43028,
+      "node": 3,
+      "lastNode": true,
+      "branch": "kimisuiAlive",
+      "allowUserGate": true,
+      "eventKey": "我想吃掉你的胰脏_毕业之日与我想吃掉你的胰脏",
+      "title": "当面回一封信",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "山内樱良"
+      ],
+      "file": "kimisui/43028-n3-alive.webp",
+      "anchorWords": [
+        "咖啡馆",
+        "靠窗",
+        "木桌",
+        "回信"
+      ]
+    },
+    {
+      "id": "hanbun-41027-n2",
+      "line": "hanbun",
+      "uid": 41027,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "仰望半月的夜空_翻墙的逃兵与东楼的女王",
+      "title": "窗外那座山",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "秋庭里香"
+      ],
+      "file": "hanbun/41027-n2.webp",
+      "anchorWords": [
+        "东楼",
+        "病房",
+        "椅腿",
+        "炮台山"
+      ]
+    },
+    {
+      "id": "hanbun-41029-n1",
+      "line": "hanbun",
+      "uid": 41029,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "仰望半月的夜空_屋顶三颗糖与多田的遗物",
+      "title": "掌心的三颗琥珀糖",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "秋庭里香"
+      ],
+      "file": "hanbun/41029-n1.webp",
+      "anchorWords": [
+        "水塔",
+        "长椅",
+        "糖球",
+        "掌心"
+      ]
+    },
+    {
+      "id": "hanbun-41030-n3",
+      "line": "hanbun",
+      "uid": 41030,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "仰望半月的夜空_通往炮台山之路",
+      "title": "半月照着伊势",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "秋庭里香"
+      ],
+      "file": "hanbun/41030-n3.webp",
+      "anchorWords": [
+        "炮台山",
+        "杉木",
+        "半月",
+        "灯火"
+      ]
+    },
+    {
+      "id": "hanbun-41031-n2",
+      "line": "hanbun",
+      "uid": 41031,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "仰望半月的夜空_烧退后的约定与想活下去",
+      "title": "没读完的书单",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "秋庭里香"
+      ],
+      "file": "hanbun/41031-n2.webp",
+      "anchorWords": [
+        "病房",
+        "被角",
+        "水手服",
+        "书单"
+      ]
+    },
+    {
+      "id": "hanbun-41035-n2",
+      "line": "hanbun",
+      "uid": 41035,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "仰望半月的夜空_老相机与仅仅一天的校园生活",
+      "title": "今天也来上学",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "秋庭里香"
+      ],
+      "file": "hanbun/41035-n2.webp",
+      "anchorWords": [
+        "校门",
+        "水手服",
+        "访客证",
+        "室内鞋"
+      ]
+    },
+    {
+      "id": "hanbun-41036-n3",
+      "line": "hanbun",
+      "uid": 41036,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "仰望半月的夜空_暂停的一分钟与生死手术室",
+      "title": "第五十七页",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "秋庭里香"
+      ],
+      "file": "hanbun/41036-n3.webp",
+      "anchorWords": [
+        "手术室",
+        "红灯",
+        "书签",
+        "签名"
+      ]
+    },
+    {
+      "id": "hanbun-41038-n2",
+      "line": "hanbun",
+      "uid": 41038,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "仰望半月的夜空_术后重逢与微温的日常",
+      "title": "先给我看看袋子",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "秋庭里香",
+        "谷崎亚希子"
+      ],
+      "file": "hanbun/41038-n2.webp",
+      "anchorWords": [
+        "病房",
+        "折椅",
+        "登记单",
+        "袋子"
+      ]
+    },
+    {
+      "id": "hanbun-41044-n3",
+      "line": "hanbun",
+      "uid": 41044,
+      "node": 3,
+      "lastNode": false,
+      "branch": "仅里香高好感",
+      "allowUserGate": true,
+      "eventKey": "仰望半月的夜空_联合学园祭与雨中的公主",
+      "title": "临时上场的公主",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "秋庭里香"
+      ],
+      "file": "hanbun/41044-n3.webp",
+      "anchorWords": [
+        "礼堂",
+        "公主礼服",
+        "面纱",
+        "玫瑰"
+      ]
+    },
+    {
+      "id": "hanbun-41046-n4",
+      "line": "hanbun",
+      "uid": 41046,
+      "node": 4,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "仰望半月的夜空_启程赴美与那条道别的围巾",
+      "title": "伊势亮灯了",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "秋庭里香"
+      ],
+      "file": "hanbun/41046-n4.webp",
+      "anchorWords": [
+        "炮台山",
+        "围巾",
+        "新书",
+        "半月"
+      ]
+    },
+    {
+      "id": "hanbun-43021-n5",
+      "line": "hanbun",
+      "uid": 43021,
+      "node": 5,
+      "lastNode": true,
+      "branch": "终章",
+      "allowUserGate": true,
+      "eventKey": "仰望半月的夜空_毕业钟声、夏目归来与奔跑的少女",
+      "title": "半月下的新一页",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "秋庭里香"
+      ],
+      "file": "hanbun/43021-n5.webp",
+      "anchorWords": [
+        "观景台",
+        "护栏",
+        "半月",
+        "书单"
+      ]
+    },
+    {
+      "id": "mo8-51001-n4",
+      "line": "mo8",
+      "uid": 51001,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "秋回八_双特初至与夕凪重逢",
+      "title": "夕凪庄的第一声招呼",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "志摩寿奈樱",
+        "汐钟京子"
+      ],
+      "file": "mo8/51001-n4.webp",
+      "anchorWords": [
+        "夕凪庄",
+        "院门",
+        "砂糖",
+        "箱子"
+      ]
+    },
+    {
+      "id": "mo8-51002-n1",
+      "line": "mo8",
+      "uid": 51002,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "秋回八_海风、流浪猫与咖啡厅的午后",
+      "title": "树荫下的小银鱼",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "嘉神川诺艾尔"
+      ],
+      "file": "mo8/51002-n1.webp",
+      "anchorWords": [
+        "石阶",
+        "灌木丛",
+        "猫罐头",
+        "纸垫"
+      ]
+    },
+    {
+      "id": "mo8-51003-n4",
+      "line": "mo8",
+      "uid": 51003,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "秋回八_梅雨季的神社屋檐与失灵的旧手机",
+      "title": "雨檐下的新群聊",
+      "subtitle": "",
+      "fx": "rain",
+      "chars": [
+        "志摩寿奈樱"
+      ],
+      "file": "mo8/51003-n4.webp",
+      "anchorWords": [
+        "神社",
+        "屋檐",
+        "通讯录",
+        "联络群"
+      ]
+    },
+    {
+      "id": "mo8-51007-n5",
+      "line": "mo8",
+      "uid": 51007,
+      "node": 5,
+      "lastNode": false,
+      "branch": "rg:mo8.e07.n5.noelle-box",
+      "allowUserGate": true,
+      "eventKey": "秋回八_十一月二十四日的蛋糕与透明的箱子",
+      "title": "透明箱子里的眼泪",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "嘉神川诺艾尔"
+      ],
+      "file": "mo8/51007-n5.webp",
+      "anchorWords": [
+        "海滨",
+        "长椅",
+        "衣袖",
+        "透明箱子"
+      ]
+    },
+    {
+      "id": "mo8-51011-n5",
+      "line": "mo8",
+      "uid": 51011,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "秋回八_夏日旧街与礼拜堂的来客",
+      "title": "礼拜堂外的石阶",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "日紫喜瑞羽"
+      ],
+      "file": "mo8/51011-n5.webp",
+      "anchorWords": [
+        "礼拜堂",
+        "石阶",
+        "领口",
+        "林荫道"
+      ]
+    },
+    {
+      "id": "mo8-51015-n2",
+      "line": "mo8",
+      "uid": 51015,
+      "node": 2,
+      "lastNode": false,
+      "branch": "mo8Noelle",
+      "allowUserGate": true,
+      "eventKey": "秋回八_芦鹿岛的两张票",
+      "title": "分你一半热栗子饼",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "嘉神川诺艾尔"
+      ],
+      "file": "mo8/51015-n2.webp",
+      "anchorWords": [
+        "海岸步道",
+        "围巾",
+        "栗子饼",
+        "木栈道"
+      ]
+    },
+    {
+      "id": "mo8-51016-n5",
+      "line": "mo8",
+      "uid": 51016,
+      "node": 5,
+      "lastNode": false,
+      "branch": "rg:mo8.e16.n5.mizuha-confess",
+      "allowUserGate": true,
+      "eventKey": "秋回八_十二月三日与海堤上的旧约",
+      "title": "冬风吹过防波堤",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "日紫喜瑞羽"
+      ],
+      "file": "mo8/51016-n5.webp",
+      "anchorWords": [
+        "防波堤",
+        "海风",
+        "大衣",
+        "火场"
+      ]
+    },
+    {
+      "id": "mo8-51018-n3-crisis",
+      "line": "mo8",
+      "uid": 51018,
+      "node": 3,
+      "lastNode": false,
+      "branch": "mo8Crisis",
+      "allowUserGate": true,
+      "eventKey": "秋回八_平安夜的旧校舍",
+      "title": "走廊尽头的脚步",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "日紫喜瑞羽",
+        "三城柚莉"
+      ],
+      "file": "mo8/51018-n3-crisis.webp",
+      "anchorWords": [
+        "旧校舍",
+        "排练室",
+        "木椅",
+        "走廊"
+      ]
+    },
+    {
+      "id": "mo8-51018-n3-safe",
+      "line": "mo8",
+      "uid": 51018,
+      "node": 3,
+      "lastNode": false,
+      "branch": "mo8Safe",
+      "allowUserGate": true,
+      "eventKey": "秋回八_平安夜的旧校舍",
+      "title": "道具箱上的旧剧本",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "茶菓月依美里",
+        "日紫喜瑞羽"
+      ],
+      "file": "mo8/51018-n3-safe.webp",
+      "anchorWords": [
+        "排练室",
+        "钥匙",
+        "旧剧本",
+        "道具箱"
+      ]
+    },
+    {
+      "id": "mo8-51019-n3-crisis",
+      "line": "mo8",
+      "uid": 51019,
+      "node": 3,
+      "lastNode": false,
+      "branch": "mo8Crisis",
+      "allowUserGate": true,
+      "eventKey": "秋回八_雨中的展望台",
+      "title": "雨声里的呼喊",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "三城柚莉"
+      ],
+      "file": "mo8/51019-n3-crisis.webp",
+      "anchorWords": [
+        "展望台",
+        "暴雨",
+        "铁护栏",
+        "小鸟挂坠"
+      ]
+    },
+    {
+      "id": "mo8-51019-n4-safe",
+      "line": "mo8",
+      "uid": 51019,
+      "node": 4,
+      "lastNode": false,
+      "branch": "mo8Safe",
+      "allowUserGate": true,
+      "eventKey": "秋回八_雨中的展望台",
+      "title": "病房的灯还亮着",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "三城柚莉"
+      ],
+      "file": "mo8/51019-n4-safe.webp",
+      "anchorWords": [
+        "诊所",
+        "病房",
+        "台灯",
+        "雨声"
+      ]
+    },
+    {
+      "id": "mo8-51022-n5",
+      "line": "mo8",
+      "uid": 51022,
+      "node": 5,
+      "lastNode": false,
+      "branch": "rg:mo8.e22.n5.yuzuri-crane",
+      "allowUserGate": true,
+      "eventKey": "秋回八_四月十日的惊喜与特别病栋的空色千纸鹤",
+      "title": "窗边的空色纸鹤",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "三城柚莉"
+      ],
+      "file": "mo8/51022-n5.webp",
+      "anchorWords": [
+        "特别病栋",
+        "海景窗",
+        "纸鹤",
+        "海面"
+      ]
+    },
+    {
+      "id": "mo8-51028-n6-noelle",
+      "line": "mo8",
+      "uid": 51028,
+      "node": 6,
+      "lastNode": true,
+      "branch": "mo8Noelle",
+      "allowUserGate": true,
+      "eventKey": "秋回八_毕业相册大作战与湘南樱花下的誓约",
+      "title": "海边转角的晚潮",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "嘉神川诺艾尔"
+      ],
+      "file": "mo8/51028-n6-noelle.webp",
+      "anchorWords": [
+        "海滨步道",
+        "樱瓣",
+        "海边转角",
+        "晚潮"
+      ]
+    },
+    {
+      "id": "mo8-51028-n6-sunao",
+      "line": "mo8",
+      "uid": 51028,
+      "node": 6,
+      "lastNode": true,
+      "branch": "mo8Sunao",
+      "allowUserGate": true,
+      "eventKey": "秋回八_毕业相册大作战与湘南樱花下的誓约",
+      "title": "新一章的卷首语",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "志摩寿奈樱"
+      ],
+      "file": "mo8/51028-n6-sunao.webp",
+      "anchorWords": [
+        "夕凪庄",
+        "海滨步道",
+        "笔记本",
+        "樱花"
+      ]
+    },
+    {
+      "id": "mo8-51028-n6-yuzuri",
+      "line": "mo8",
+      "uid": 51028,
+      "node": 6,
+      "lastNode": true,
+      "branch": "mo8Yuzuri",
+      "allowUserGate": true,
+      "eventKey": "秋回八_毕业相册大作战与湘南樱花下的誓约",
+      "title": "掌心里又多了一只鹤",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "三城柚莉"
+      ],
+      "file": "mo8/51028-n6-yuzuri.webp",
+      "anchorWords": [
+        "防波堤",
+        "纸鹤",
+        "汽水罐",
+        "道场"
+      ]
+    },
+    {
+      "id": "mo8-51028-n6-mizuha",
+      "line": "mo8",
+      "uid": 51028,
+      "node": 6,
+      "lastNode": true,
+      "branch": "mo8Mizuha",
+      "allowUserGate": true,
+      "eventKey": "秋回八_毕业相册大作战与湘南樱花下的誓约",
+      "title": "晚霞里的下一次约会",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "日紫喜瑞羽"
+      ],
+      "file": "mo8/51028-n6-mizuha.webp",
+      "anchorWords": [
+        "防波堤",
+        "晚霞",
+        "樱瓣",
+        "海风"
+      ]
+    },
+    {
+      "id": "oresuki-42310-n3",
+      "line": "oresuki",
+      "uid": 42310,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "本大爷_周末邀约与两次长椅托付",
+      "title": "长椅上的意外委托",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "秋野樱"
+      ],
+      "file": "oresuki/42310-n3.webp",
+      "anchorWords": [
+        "公园",
+        "长椅",
+        "野餐垫",
+        "记事本"
+      ]
+    },
+    {
+      "id": "oresuki-42311-n2",
+      "line": "oresuki",
+      "uid": 42311,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "本大爷_图书室的告白与代递的话",
+      "title": "合上书以后",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "三色院菫子"
+      ],
+      "file": "oresuki/42311-n2.webp",
+      "anchorWords": [
+        "图书室",
+        "精装书",
+        "镜片",
+        "木椅"
+      ]
+    },
+    {
+      "id": "oresuki-42313-n4",
+      "line": "oresuki",
+      "uid": 42313,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "本大爷_图书室摊牌与旧赛场真相",
+      "title": "图书室的那一声反问",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "三色院菫子"
+      ],
+      "file": "oresuki/42313-n4.webp",
+      "anchorWords": [
+        "图书室",
+        "桌面",
+        "牵线",
+        "反问"
+      ]
+    },
+    {
+      "id": "oresuki-42316-n5",
+      "line": "oresuki",
+      "uid": 42316,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "本大爷_五月百花祭与三轮花舞",
+      "title": "终曲里的半步",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "三色院菫子"
+      ],
+      "file": "oresuki/42316-n5.webp",
+      "anchorWords": [
+        "体育馆",
+        "终曲",
+        "聚光灯",
+        "双人桌"
+      ]
+    },
+    {
+      "id": "oresuki-42320-n5",
+      "line": "oresuki",
+      "uid": 42320,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "本大爷_夏季地区决赛与发夹投票",
+      "title": "第一百枚发夹",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "三色院菫子",
+        "蒲田公英"
+      ],
+      "file": "oresuki/42320-n5.webp",
+      "anchorWords": [
+        "球场",
+        "通道",
+        "发夹",
+        "一百枚"
+      ]
+    },
+    {
+      "id": "oresuki-42323-n5",
+      "line": "oresuki",
+      "uid": 42323,
+      "node": 5,
+      "lastNode": false,
+      "branch": "rg:oresuki.14.n5.flirt",
+      "allowUserGate": true,
+      "eventKey": "本大爷_暑末庙会与花火",
+      "title": "烟火亮起的地方",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "三色院菫子"
+      ],
+      "file": "oresuki/42323-n5.webp",
+      "anchorWords": [
+        "河岸",
+        "高坡",
+        "烟火",
+        "夜空"
+      ]
+    },
+    {
+      "id": "oresuki-42327-n7",
+      "line": "oresuki",
+      "uid": 42327,
+      "node": 7,
+      "lastNode": true,
+      "branch": "rg:oresuki.18.n7.confession",
+      "allowUserGate": true,
+      "eventKey": "本大爷_缭乱祭与最佳情侣选拔赛",
+      "title": "撤展哨声之后",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "真山亚茶花"
+      ],
+      "file": "oresuki/42327-n7.webp",
+      "anchorWords": [
+        "展区出口",
+        "撤展",
+        "路边",
+        "哨声"
+      ]
+    },
+    {
+      "id": "oresuki-42329-n4",
+      "line": "oresuki",
+      "uid": 42329,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "本大爷_雪道、丁香花与归程承诺",
+      "title": "雪坡边等了几分钟",
+      "subtitle": "",
+      "fx": "snow",
+      "chars": [
+        "三色院菫子"
+      ],
+      "file": "oresuki/42329-n4.webp",
+      "anchorWords": [
+        "雪坡",
+        "护目镜",
+        "收板",
+        "积雪"
+      ]
+    },
+    {
+      "id": "oresuki-42333-n6",
+      "line": "oresuki",
+      "uid": 42333,
+      "node": 6,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "本大爷_旧书的线索与她自己的名字",
+      "title": "借来的名字",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "虹彩寺菫"
+      ],
+      "file": "oresuki/42333-n6.webp",
+      "anchorWords": [
+        "路口",
+        "书脊",
+        "旧书",
+        "车祸"
+      ]
+    },
+    {
+      "id": "oresuki-42334-n5",
+      "line": "oresuki",
+      "uid": 42334,
+      "node": 5,
+      "lastNode": false,
+      "branch": "终章",
+      "allowUserGate": true,
+      "eventKey": "本大爷_长椅上的真名与彼此的答复",
+      "title": "六点四十五分的长椅",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "三色院菫子"
+      ],
+      "file": "oresuki/42334-n5.webp",
+      "anchorWords": [
+        "球场",
+        "西出口",
+        "长椅",
+        "路灯"
+      ]
+    },
+    {
+      "id": "eupho-827-n1",
+      "line": "eupho",
+      "uid": 827,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "京吹_入部与低音声部的三人",
+      "title": "练习室门口的三个人",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "黄前久美子",
+        "加藤叶月",
+        "川岛绿辉",
+        "高坂丽奈"
+      ],
+      "file": "eupho/827-n1.webp",
+      "anchorWords": [
+        "练习室",
+        "铜管",
+        "低音提琴",
+        "小号席"
+      ]
+    },
+    {
+      "id": "eupho-828-n7",
+      "line": "eupho",
+      "uid": 828,
+      "node": 7,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "京吹_选拔与夏日",
+      "title": "奔向宇治川大桥",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "黄前久美子"
+      ],
+      "file": "eupho/828-n7.webp",
+      "anchorWords": [
+        "宇治川",
+        "大桥",
+        "河面",
+        "排练"
+      ]
+    },
+    {
+      "id": "eupho-831-n6",
+      "line": "eupho",
+      "uid": 831,
+      "node": 6,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "京吹_京都府大会",
+      "title": "名单念到了北宇治",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "黄前久美子",
+        "加藤叶月",
+        "川岛绿辉",
+        "高坂丽奈"
+      ],
+      "file": "eupho/831-n6.webp",
+      "anchorWords": [
+        "音乐会堂",
+        "代表校",
+        "名单",
+        "关西大会"
+      ]
+    },
+    {
+      "id": "eupho-833-n4",
+      "line": "eupho",
+      "uid": 833,
+      "node": 4,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "京吹_宇治川的花火",
+      "title": "明年也来看花火吧",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "黄前久美子",
+        "高坂丽奈"
+      ],
+      "file": "eupho/833-n4.webp",
+      "anchorWords": [
+        "宇治川",
+        "河堤",
+        "花火",
+        "夜风"
+      ]
+    },
+    {
+      "id": "eupho-835-n9",
+      "line": "eupho",
+      "uid": 835,
+      "node": 9,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "京吹_明日香的退部风波",
+      "title": "河堤上的无名曲",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "黄前久美子",
+        "田中明日香"
+      ],
+      "file": "eupho/835-n9.webp",
+      "anchorWords": [
+        "宇治川",
+        "草坡",
+        "上低音号",
+        "谱册"
+      ]
+    },
+    {
+      "id": "eupho-837-n5",
+      "line": "eupho",
+      "uid": 837,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "京吹_全国大会·铜赏",
+      "title": "观众席上第一个站起来的人",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "高坂丽奈",
+        "小笠原晴香"
+      ],
+      "file": "eupho/837-n5.webp",
+      "anchorWords": [
+        "观众席",
+        "指挥者",
+        "表彰",
+        "铜奖"
+      ]
+    },
+    {
+      "id": "eupho-829-n5",
+      "line": "eupho",
+      "uid": 829,
+      "node": 5,
+      "lastNode": true,
+      "branch": "rg:eupho.4603.n4.music-room",
+      "allowUserGate": true,
+      "eventKey": "京吹_莉兹与青鸟",
+      "title": "理科室门旁的拥抱",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "铠冢霙",
+        "伞木希美"
+      ],
+      "file": "eupho/829-n5.webp",
+      "anchorWords": [
+        "理科室",
+        "门旁",
+        "走廊",
+        "拥抱"
+      ]
+    },
+    {
+      "id": "eupho-844-n3",
+      "line": "eupho",
+      "uid": 844,
+      "node": 3,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "京吹_黑江真由的转学",
+      "title": "楼梯间的入部答复",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "黑江真由"
+      ],
+      "file": "eupho/844-n3.webp",
+      "anchorWords": [
+        "楼梯间",
+        "吹奏乐部",
+        "合奏",
+        "入部"
+      ]
+    },
+    {
+      "id": "eupho-848-n3",
+      "line": "eupho",
+      "uid": 848,
+      "node": 3,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "京吹_全国大会·金赏",
+      "title": "等了三年的金奖",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "黄前久美子",
+        "高坂丽奈",
+        "黑江真由"
+      ],
+      "file": "eupho/848-n3.webp",
+      "anchorWords": [
+        "颁奖台",
+        "全国大会",
+        "金奖",
+        "奖状"
+      ]
+    },
+    {
+      "id": "eupho-45032-n4",
+      "line": "eupho",
+      "uid": 45032,
+      "node": 4,
+      "lastNode": true,
+      "branch": "rg:eupho.25.n4.reina-vow",
+      "allowUserGate": true,
+      "eventKey": "京吹_最后一次定期演奏会与大吉山冬夜",
+      "title": "大吉山上的归期",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "高坂丽奈"
+      ],
+      "file": "eupho/45032-n4.webp",
+      "anchorWords": [
+        "大吉山",
+        "展望台",
+        "手套",
+        "灯火"
+      ]
+    },
+    {
+      "id": "eupho-45034-n2",
+      "line": "eupho",
+      "uid": 45034,
+      "node": 2,
+      "lastNode": false,
+      "branch": "终章",
+      "allowUserGate": true,
+      "eventKey": "京吹_北宇治毕业式与奔向明日的乐章",
+      "title": "旧音乐室的最后一页",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "黄前久美子",
+        "加藤叶月",
+        "川岛绿辉",
+        "黑江真由"
+      ],
+      "file": "eupho/45034-n2.webp",
+      "anchorWords": [
+        "露天走廊",
+        "纪念册",
+        "音乐室",
+        "谱架"
+      ]
+    },
+    {
+      "id": "gochiusa-1429-n2",
+      "line": "gochiusa",
+      "uid": 1429,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "点兔_迷路初遇与Rabbit House的咖啡香",
+      "title": "头顶传来一声轻咳",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "香风智乃",
+        "保登心爱"
+      ],
+      "file": "gochiusa/1429-n2.webp",
+      "anchorWords": [
+        "吧台",
+        "围裙",
+        "白兔",
+        "腹语术"
+      ]
+    },
+    {
+      "id": "gochiusa-1449-n1",
+      "line": "gochiusa",
+      "uid": 1449,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "点兔_提比的温柔告别与全新的Rabbit House",
+      "title": "掌心里还暖着",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "香风智乃"
+      ],
+      "file": "gochiusa/1449-n1.webp",
+      "anchorWords": [
+        "休息区",
+        "膝头",
+        "掌心",
+        "轻咳"
+      ]
+    },
+    {
+      "id": "gochiusa-1432-n3",
+      "line": "gochiusa",
+      "uid": 1432,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "点兔_面包香气与智麻惠队的一日店员",
+      "title": "今天由智麻惠队当班",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "香风智乃",
+        "条河麻耶",
+        "奈津惠"
+      ],
+      "file": "gochiusa/1432-n3.webp",
+      "anchorWords": [
+        "吧台",
+        "咖啡豆",
+        "餐包",
+        "餐巾"
+      ]
+    },
+    {
+      "id": "gochiusa-1435-n3",
+      "line": "gochiusa",
+      "uid": 1435,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "点兔_夏末浴衣与河畔烟火夜",
+      "title": "草坡上数花火",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "香风智乃",
+        "条河麻耶",
+        "奈津惠"
+      ],
+      "file": "gochiusa/1435-n3.webp",
+      "anchorWords": [
+        "河畔",
+        "草坡",
+        "苹果糖",
+        "纸扇"
+      ]
+    },
+    {
+      "id": "gochiusa-1436-n3",
+      "line": "gochiusa",
+      "uid": 1436,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "点兔_传说中的姐姐保登摩卡来访",
+      "title": "心爱自己的面包",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "保登摩卡",
+        "保登心爱",
+        "香风智乃"
+      ],
+      "file": "gochiusa/1436-n3.webp",
+      "anchorWords": [
+        "后厨",
+        "烤箱",
+        "面团",
+        "甜面包"
+      ]
+    },
+    {
+      "id": "gochiusa-1439-n4",
+      "line": "gochiusa",
+      "uid": 1439,
+      "node": 4,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "点兔_香风智乃的生日茶会与瓶中船",
+      "title": "吧台上最亮的角落",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "香风智乃"
+      ],
+      "file": "gochiusa/1439-n4.webp",
+      "anchorWords": [
+        "吧台",
+        "玻璃瓶",
+        "瓶中船",
+        "生日茶会"
+      ]
+    },
+    {
+      "id": "gochiusa-1441-n2",
+      "line": "gochiusa",
+      "uid": 1441,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "点兔_雪夜圣诞派对与交换礼物",
+      "title": "平安夜的第一杯",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "天天座理世",
+        "条河麻耶",
+        "奈津惠"
+      ],
+      "file": "gochiusa/1441-n2.webp",
+      "anchorWords": [
+        "店堂",
+        "吧台",
+        "特调",
+        "举杯"
+      ]
+    },
+    {
+      "id": "gochiusa-1442-n3",
+      "line": "gochiusa",
+      "uid": 1442,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "点兔_新春振袖初诣与雪兔比赛",
+      "title": "两只雪兔",
+      "subtitle": "",
+      "fx": "snow",
+      "chars": [
+        "香风智乃",
+        "天天座理世"
+      ],
+      "file": "gochiusa/1442-n3.webp",
+      "anchorWords": [
+        "石板商街",
+        "广场",
+        "雪兔",
+        "战壕"
+      ]
+    },
+    {
+      "id": "gochiusa-1444-n5",
+      "line": "gochiusa",
+      "uid": 1444,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "点兔_早春志愿与理世的百桥毕业纪念旅行",
+      "title": "亮灯时的合影",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "天天座理世",
+        "风衣叶冬优",
+        "香风智乃"
+      ],
+      "file": "gochiusa/1444-n5.webp",
+      "anchorWords": [
+        "运河",
+        "桥头",
+        "合影",
+        "手账"
+      ]
+    },
+    {
+      "id": "gochiusa-48007-n2",
+      "line": "gochiusa",
+      "uid": 48007,
+      "node": 2,
+      "lastNode": false,
+      "branch": "终章",
+      "allowUserGate": true,
+      "eventKey": "点兔_木屋町高三毕业式与不散场的面包咖啡约",
+      "title": "三杯兔子皇冠拿铁",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "香风智乃",
+        "保登心爱",
+        "宇治松千夜",
+        "桐间纱路",
+        "保登摩卡"
+      ],
+      "file": "gochiusa/48007-n2.webp",
+      "anchorWords": [
+        "毕业茶会",
+        "拿铁",
+        "皇冠",
+        "托盘"
+      ]
+    },
+    {
+      "id": "revuestarlight-42230-n4",
+      "line": "revuestarlight",
+      "uid": 42230,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "少歌_转学重逢与没有实现的同住",
+      "title": "星形发夹回来了",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "爱城华恋",
+        "神乐光"
+      ],
+      "file": "revuestarlight/42230-n4.webp",
+      "anchorWords": [
+        "教室",
+        "转学生",
+        "星形发夹",
+        "伦敦"
+      ]
+    },
+    {
+      "id": "revuestarlight-42231-n4",
+      "line": "revuestarlight",
+      "uid": 42231,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "少歌_追入地下与激情之Revue",
+      "title": "第一次踏上零号位",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "爱城华恋",
+        "星见纯那"
+      ],
+      "file": "revuestarlight/42231-n4.webp",
+      "anchorWords": [
+        "地下剧场",
+        "箭雨",
+        "搭扣",
+        "零号位"
+      ]
+    },
+    {
+      "id": "revuestarlight-42233-n6",
+      "line": "revuestarlight",
+      "uid": 42233,
+      "node": 6,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "少歌_首席挡在华恋面前",
+      "title": "高台上的首席",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "天堂真矢",
+        "爱城华恋"
+      ],
+      "file": "revuestarlight/42233-n6.webp",
+      "anchorWords": [
+        "高台",
+        "红披肩",
+        "搭扣",
+        "零号位"
+      ]
+    },
+    {
+      "id": "revuestarlight-42234-n6",
+      "line": "revuestarlight",
+      "uid": 42234,
+      "node": 6,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "少歌_东京塔下再约",
+      "title": "从东京塔走回去",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "爱城华恋",
+        "神乐光"
+      ],
+      "file": "revuestarlight/42234-n6.webp",
+      "anchorWords": [
+        "东京塔",
+        "零钱",
+        "电车",
+        "游乐场"
+      ]
+    },
+    {
+      "id": "revuestarlight-42235-n5",
+      "line": "revuestarlight",
+      "uid": 42235,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "少歌_嫉妒之Revue与真昼的光芒",
+      "title": "保龄球道闯进了舞台",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "露崎真昼",
+        "爱城华恋"
+      ],
+      "file": "revuestarlight/42235-n5.webp",
+      "anchorWords": [
+        "保龄球道",
+        "银锤",
+        "转门",
+        "计分牌"
+      ]
+    },
+    {
+      "id": "revuestarlight-42236-n6",
+      "line": "revuestarlight",
+      "uid": 42236,
+      "node": 6,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "少歌_双叶与香子的两条花道",
+      "title": "并肩走过花道",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "石动双叶",
+        "花柳香子"
+      ],
+      "file": "revuestarlight/42236-n6.webp",
+      "anchorWords": [
+        "朱红拱桥",
+        "长戟",
+        "桥栏",
+        "花道"
+      ]
+    },
+    {
+      "id": "revuestarlight-42251-n4",
+      "line": "revuestarlight",
+      "uid": 42251,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "少歌_毕业去向与列车上的突袭",
+      "title": "列车开往何方",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "大场奈奈",
+        "天堂真矢",
+        "西条克洛迪娜",
+        "石动双叶",
+        "花柳香子",
+        "露崎真昼",
+        "星见纯那"
+      ],
+      "file": "revuestarlight/42251-n4.webp",
+      "anchorWords": [
+        "列车",
+        "车厢",
+        "双刀",
+        "披肩"
+      ]
+    },
+    {
+      "id": "revuestarlight-42239-n6",
+      "line": "revuestarlight",
+      "uid": 42239,
+      "node": 6,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "少歌_命运之Revue与双人终决",
+      "title": "两件披肩一起落下",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "天堂真矢",
+        "西条克洛迪娜"
+      ],
+      "file": "revuestarlight/42239-n6.webp",
+      "anchorWords": [
+        "地下剧场",
+        "搭扣",
+        "披肩",
+        "红布"
+      ]
+    },
+    {
+      "id": "revuestarlight-42244-n7",
+      "line": "revuestarlight",
+      "uid": 42244,
+      "node": 7,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "少歌_打破再演与《Starlight》新章",
+      "title": "铁塔架起的桥",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "爱城华恋",
+        "神乐光"
+      ],
+      "file": "revuestarlight/42244-n7.webp",
+      "anchorWords": [
+        "塔身",
+        "舞台",
+        "星屑",
+        "零号位"
+      ]
+    },
+    {
+      "id": "revuestarlight-42255-n4",
+      "line": "revuestarlight",
+      "uid": 42255,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "少歌_狩猎之Revue与夺刀新生",
+      "title": "竹雾散时",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "星见纯那",
+        "大场奈奈"
+      ],
+      "file": "revuestarlight/42255-n4.webp",
+      "anchorWords": [
+        "竹林",
+        "小太刀",
+        "浓雾",
+        "零号位"
+      ]
+    },
+    {
+      "id": "revuestarlight-42256-n5",
+      "line": "revuestarlight",
+      "uid": 42256,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "少歌_灵魂之Revue与本真之争",
+      "title": "火光中的再战之约",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "西条克洛迪娜",
+        "天堂真矢"
+      ],
+      "file": "revuestarlight/42256-n5.webp",
+      "anchorWords": [
+        "舞台",
+        "火光",
+        "披肩",
+        "搭扣"
+      ]
+    },
+    {
+      "id": "revuestarlight-42257-n5",
+      "line": "revuestarlight",
+      "uid": 42257,
+      "node": 5,
+      "lastNode": false,
+      "branch": "终章",
+      "allowUserGate": true,
+      "eventKey": "少歌_最后的台词与各自的新舞台",
+      "title": "最后一道追光",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "爱城华恋",
+        "神乐光"
+      ],
+      "file": "revuestarlight/42257-n5.webp",
+      "anchorWords": [
+        "巨塔",
+        "零号位",
+        "番茄",
+        "追光"
+      ]
+    },
+    {
+      "id": "citrus-1300-n1",
+      "line": "citrus",
+      "uid": 1300,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "柑橘味香气_校门初遇与玄关里的妹妹",
+      "title": "口袋里的手机",
+      "subtitle": "",
+      "fx": "maple",
+      "chars": [
+        "蓝原芽衣",
+        "蓝原柚子",
+        "丸田加代"
+      ],
+      "file": "citrus/1300-n1.webp",
+      "anchorWords": [
+        "校门",
+        "风纪",
+        "口袋",
+        "手机"
+      ]
+    },
+    {
+      "id": "citrus-1302-n5",
+      "line": "citrus",
+      "uid": 1302,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "柑橘味香气_换床后的争执与理事长室的便条",
+      "title": "夕阳里的沉默",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "蓝原芽衣",
+        "蓝原柚子"
+      ],
+      "file": "citrus/1302-n5.webp",
+      "anchorWords": [
+        "理事长室",
+        "漫画",
+        "袖口",
+        "眼泪"
+      ]
+    },
+    {
+      "id": "citrus-1304-n6",
+      "line": "citrus",
+      "uid": 1304,
+      "node": 6,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "柑橘味香气_芽衣病倒与车站送别",
+      "title": "闸机前的那声爸爸",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "蓝原芽衣",
+        "蓝原柚子"
+      ],
+      "file": "citrus/1304-n6.webp",
+      "anchorWords": [
+        "闸机",
+        "行李箱",
+        "护栏",
+        "检票"
+      ]
+    },
+    {
+      "id": "citrus-1305-n6",
+      "line": "citrus",
+      "uid": 1305,
+      "node": 6,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "柑橘味香气_茉莉重逢与停车场的照片",
+      "title": "鞋柜旁的第二部手机",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "水泽茉莉",
+        "蓝原芽衣"
+      ],
+      "file": "citrus/1305-n6.webp",
+      "anchorWords": [
+        "鞋柜",
+        "走廊",
+        "耳机",
+        "备用手机"
+      ]
+    },
+    {
+      "id": "citrus-1306-n5",
+      "line": "citrus",
+      "uid": 1306,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "柑橘味香气_平安夜的赴约与没能说出口的答复",
+      "title": "留在桌上的小熊蛋糕",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "蓝原芽衣",
+        "蓝原柚子"
+      ],
+      "file": "citrus/1306-n5.webp",
+      "anchorWords": [
+        "公寓",
+        "小熊蛋糕",
+        "银叉",
+        "瓷盘"
+      ]
+    },
+    {
+      "id": "citrus-1308-n4",
+      "line": "citrus",
+      "uid": 1308,
+      "node": 4,
+      "lastNode": false,
+      "branch": "rg:citrus.e09.n4.confess",
+      "allowUserGate": true,
+      "eventKey": "柑橘味香气_京都塔归还手册与八坂神社的答复",
+      "title": "石阶上的小熊",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "蓝原芽衣",
+        "蓝原柚子"
+      ],
+      "file": "citrus/1308-n4.webp",
+      "anchorWords": [
+        "八坂神社",
+        "石阶",
+        "鸟居",
+        "小熊"
+      ]
+    },
+    {
+      "id": "citrus-1313-n2",
+      "line": "citrus",
+      "uid": 1313,
+      "node": 2,
+      "lastNode": true,
+      "branch": "rg:citrus.e13b.n2.ring",
+      "allowUserGate": true,
+      "eventKey": "柑橘味香气_首饰店与卧室里的对戒",
+      "title": "两枚银色的戒指",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "蓝原芽衣",
+        "蓝原柚子"
+      ],
+      "file": "citrus/1313-n2.webp",
+      "anchorWords": [
+        "床头灯",
+        "丝绒",
+        "首饰盒",
+        "对戒"
+      ]
+    },
+    {
+      "id": "citrus-1315-n2",
+      "line": "citrus",
+      "uid": 1315,
+      "node": 2,
+      "lastNode": false,
+      "branch": "rg:citrus.e15.n2.kiss",
+      "allowUserGate": true,
+      "eventKey": "柑橘味香气_夏祭河堤与白帆的电话",
+      "title": "河堤上的吻",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "蓝原芽衣",
+        "蓝原柚子"
+      ],
+      "file": "citrus/1315-n2.webp",
+      "anchorWords": [
+        "河堤",
+        "石阶",
+        "烟花",
+        "捞金鱼"
+      ]
+    },
+    {
+      "id": "citrus-1319-n4",
+      "line": "citrus",
+      "uid": 1319,
+      "node": 4,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "柑橘味香气_高三的教室与芽衣的告别信",
+      "title": "信纸上晕开的字",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "蓝原芽衣",
+        "蓝原柚子"
+      ],
+      "file": "citrus/1319-n4.webp",
+      "anchorWords": [
+        "教室",
+        "课桌",
+        "信纸",
+        "婚约"
+      ]
+    },
+    {
+      "id": "citrus-1321-n1",
+      "line": "citrus",
+      "uid": 1321,
+      "node": 1,
+      "lastNode": true,
+      "branch": "rg:citrus.e21.n1.proposal",
+      "allowUserGate": true,
+      "eventKey": "柑橘味香气_宇田川家的露台",
+      "title": "露台上伸出的手",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "蓝原芽衣",
+        "蓝原柚子"
+      ],
+      "file": "citrus/1321-n1.webp",
+      "anchorWords": [
+        "露台",
+        "玻璃门",
+        "求婚",
+        "牵手"
+      ]
+    },
+    {
+      "id": "citrus-47006-n4",
+      "line": "citrus",
+      "uid": 47006,
+      "node": 4,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "柑橘味香气_蓝原学院毕业式与走向春天的誓言",
+      "title": "又走过那段红砖坡道",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "蓝原芽衣",
+        "蓝原柚子"
+      ],
+      "file": "citrus/47006-n4.webp",
+      "anchorWords": [
+        "红砖校门",
+        "坡道",
+        "校徽",
+        "早樱"
+      ]
+    },
+    {
+      "id": "watanare-637-n4",
+      "line": "watanare",
+      "uid": 637,
+      "node": 4,
+      "lastNode": false,
+      "branch": "rg:watanare.3961.n6.confession",
+      "allowUserGate": true,
+      "eventKey": "我恋不行_楼顶交心与试行提议",
+      "title": "比朋友再多一点",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "王冢真唯",
+        "甘织玲奈子"
+      ],
+      "file": "watanare/637-n4.webp",
+      "anchorWords": [
+        "楼顶",
+        "午休",
+        "树上",
+        "朋友"
+      ]
+    },
+    {
+      "id": "watanare-640-n6",
+      "line": "watanare",
+      "uid": 640,
+      "node": 6,
+      "lastNode": false,
+      "branch": "rg:watanare.3973.n7.pool-kiss",
+      "allowUserGate": true,
+      "eventKey": "我恋不行_嫉妒、决裂与月底和解",
+      "title": "水里的片刻停顿",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "王冢真唯",
+        "甘织玲奈子"
+      ],
+      "file": "watanare/640-n6.webp",
+      "anchorWords": [
+        "泳池",
+        "潜水",
+        "水面",
+        "牵手"
+      ]
+    },
+    {
+      "id": "watanare-641-n1",
+      "line": "watanare",
+      "uid": 641,
+      "node": 1,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "我恋不行_两周契约与琴家交心",
+      "title": "限定两周",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "琴纱月",
+        "甘织玲奈子"
+      ],
+      "file": "watanare/641-n1.webp",
+      "anchorWords": [
+        "楼顶",
+        "商场",
+        "绿茶",
+        "两周"
+      ]
+    },
+    {
+      "id": "watanare-642-n5",
+      "line": "watanare",
+      "uid": 642,
+      "node": 5,
+      "lastNode": false,
+      "branch": "rg:watanare.3983.n4.rally-kiss",
+      "allowUserGate": true,
+      "eventKey": "我恋不行_料亭对质与射击决胜",
+      "title": "再认真比一场",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "琴纱月",
+        "甘织玲奈子"
+      ],
+      "file": "watanare/642-n5.webp",
+      "anchorWords": [
+        "洗手间",
+        "练习",
+        "比赛",
+        "打气"
+      ]
+    },
+    {
+      "id": "watanare-645-n2",
+      "line": "watanare",
+      "uid": 645,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "我恋不行_祭典与旅行返家",
+      "title": "捞气球也要赢",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "王冢真唯",
+        "濑名紫阳花",
+        "甘织玲奈子"
+      ],
+      "file": "watanare/645-n2.webp",
+      "anchorWords": [
+        "祭典",
+        "气球",
+        "章鱼烧",
+        "苹果糖"
+      ]
+    },
+    {
+      "id": "watanare-646-n4",
+      "line": "watanare",
+      "uid": 646,
+      "node": 4,
+      "lastNode": false,
+      "branch": "rg:watanare.3997.n6.park-confession",
+      "allowUserGate": true,
+      "eventKey": "我恋不行_公园告白与考虑期",
+      "title": "紫阳花说完了",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "濑名紫阳花",
+        "甘织玲奈子",
+        "王冢真唯"
+      ],
+      "file": "watanare/646-n4.webp",
+      "anchorWords": [
+        "公园",
+        "旅行",
+        "朋友",
+        "交往"
+      ]
+    },
+    {
+      "id": "watanare-650-n6",
+      "line": "watanare",
+      "uid": 650,
+      "node": 6,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "我恋不行_幕张演出",
+      "title": "三分钟，走进灯光里",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "小柳香穗",
+        "甘织玲奈子"
+      ],
+      "file": "watanare/650-n6.webp",
+      "anchorWords": [
+        "比赛",
+        "后台",
+        "舞台",
+        "三分钟"
+      ]
+    },
+    {
+      "id": "watanare-652-n6-ajisai",
+      "line": "watanare",
+      "uid": 652,
+      "node": 6,
+      "lastNode": false,
+      "branch": "watanareAjisai",
+      "allowUserGate": true,
+      "eventKey": "我恋不行_主舞台告白与分别答复",
+      "title": "紫阳花伸出了手",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "濑名紫阳花",
+        "甘织玲奈子",
+        "王冢真唯"
+      ],
+      "file": "watanare/652-n6-ajisai.webp",
+      "anchorWords": [
+        "主舞台",
+        "长椅",
+        "期限",
+        "约定"
+      ]
+    },
+    {
+      "id": "watanare-652-n7-mai",
+      "line": "watanare",
+      "uid": 652,
+      "node": 7,
+      "lastNode": false,
+      "branch": "watanareMai",
+      "allowUserGate": true,
+      "eventKey": "我恋不行_主舞台告白与分别答复",
+      "title": "真唯不再强笑",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "王冢真唯",
+        "甘织玲奈子"
+      ],
+      "file": "watanare/652-n7-mai.webp",
+      "anchorWords": [
+        "主舞台",
+        "眼泪",
+        "嫉妒",
+        "承诺"
+      ]
+    },
+    {
+      "id": "watanare-658-n5",
+      "line": "watanare",
+      "uid": 658,
+      "node": 5,
+      "lastNode": true,
+      "branch": "rg:watanare.4037.n5.kiss",
+      "allowUserGate": true,
+      "eventKey": "我恋不行_屋顶约会",
+      "title": "夕阳里的一句询问",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "濑名紫阳花",
+        "甘织玲奈子"
+      ],
+      "file": "watanare/658-n5.webp",
+      "anchorWords": [
+        "屋顶",
+        "夕阳",
+        "询问",
+        "回答"
+      ]
+    },
+    {
+      "id": "watanare-672-n6",
+      "line": "watanare",
+      "uid": 672,
+      "node": 6,
+      "lastNode": false,
+      "branch": "rg:watanare.4093.n8.proposal",
+      "allowUserGate": true,
+      "eventKey": "我恋不行_露西求助与陪伴的界限",
+      "title": "想有一个家",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "露西·列斐伏尔",
+        "甘织玲奈子"
+      ],
+      "file": "watanare/672-n6.webp",
+      "anchorWords": [
+        "公园",
+        "游戏",
+        "衣角",
+        "家人"
+      ]
+    },
+    {
+      "id": "watanare-47007-n4",
+      "line": "watanare",
+      "uid": 47007,
+      "node": 4,
+      "lastNode": false,
+      "branch": "rg:WL-31",
+      "allowUserGate": true,
+      "eventKey": "我恋不行_女王玫瑰谈判与圣诞夜的真话",
+      "title": "圣诞树下的围巾",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "王冢真唯",
+        "甘织玲奈子",
+        "濑名紫阳花",
+        "琴纱月"
+      ],
+      "file": "watanare/47007-n4.webp",
+      "anchorWords": [
+        "广场",
+        "圣诞树",
+        "围巾",
+        "彩灯"
+      ]
+    },
+    {
+      "id": "watanare-47014-n1",
+      "line": "watanare",
+      "uid": 47014,
+      "node": 1,
+      "lastNode": false,
+      "branch": "终章",
+      "allowUserGate": true,
+      "eventKey": "我恋不行_芦谷高三尾声与不散场的五重奏",
+      "title": "斜阳里的五人合影",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "甘织玲奈子",
+        "王冢真唯",
+        "濑名紫阳花",
+        "琴纱月",
+        "小柳香穗"
+      ],
+      "file": "watanare/47014-n1.webp",
+      "anchorWords": [
+        "露台",
+        "栏杆",
+        "手机",
+        "合影"
+      ]
+    },
+    {
+      "id": "yagakimi-52201-n5",
+      "line": "yagakimi",
+      "uid": 52201,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "终将成为你_星辰之外的初遇与铁道口表态",
+      "title": "铁道口的约定",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "小糸侑",
+        "七海灯子"
+      ],
+      "file": "yagakimi/52201-n5.webp",
+      "anchorWords": [
+        "铁道口",
+        "横杆",
+        "电车",
+        "警示铃"
+      ]
+    },
+    {
+      "id": "yagakimi-52202-n5",
+      "line": "yagakimi",
+      "uid": 52202,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "终将成为你_推荐责任人与学生会长选举",
+      "title": "讲台上的推荐词",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "小糸侑",
+        "七海灯子"
+      ],
+      "file": "yagakimi/52202-n5.webp",
+      "anchorWords": [
+        "大讲堂",
+        "讲台",
+        "麦克风",
+        "推荐演说"
+      ]
+    },
+    {
+      "id": "yagakimi-52203-n4",
+      "line": "yagakimi",
+      "uid": 52203,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "终将成为你_新学生会始动与Echo的秘密",
+      "title": "咖啡馆里的默契",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "箱崎理子",
+        "儿玉都",
+        "小糸侑",
+        "佐伯沙弥香"
+      ],
+      "file": "yagakimi/52203-n4.webp",
+      "anchorWords": [
+        "咖啡厅",
+        "眼镜",
+        "资料",
+        "红茶"
+      ]
+    },
+    {
+      "id": "yagakimi-52205-n4",
+      "line": "yagakimi",
+      "uid": 52205,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "终将成为你_体育祭接力棒与体育仓库的心跳",
+      "title": "风吹过仓库门",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "小糸侑",
+        "七海灯子"
+      ],
+      "file": "yagakimi/52205-n4.webp",
+      "anchorWords": [
+        "旧体育仓库",
+        "接力棒",
+        "跳箱",
+        "高窗"
+      ]
+    },
+    {
+      "id": "yagakimi-52208-n4",
+      "line": "yagakimi",
+      "uid": 52208,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "终将成为你_盛夏演剧合宿与市谷知雪的真相",
+      "title": "树影里的七年",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "七海灯子",
+        "小糸侑"
+      ],
+      "file": "yagakimi/52208-n4.webp",
+      "anchorWords": [
+        "庭院",
+        "树影",
+        "合宿",
+        "蝉声"
+      ]
+    },
+    {
+      "id": "yagakimi-52209-n3",
+      "line": "yagakimi",
+      "uid": 52209,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "终将成为你_夏末水族馆与水母灯台",
+      "title": "水槽前的倒影",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "小糸侑",
+        "七海灯子"
+      ],
+      "file": "yagakimi/52209-n3.webp",
+      "anchorWords": [
+        "水族馆",
+        "水母",
+        "玻璃",
+        "圆柱水槽"
+      ]
+    },
+    {
+      "id": "yagakimi-52212-n4",
+      "line": "yagakimi",
+      "uid": 52212,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "终将成为你_联合学园祭公演《只有你知道》",
+      "title": "最后一张面具",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "小糸侑",
+        "七海灯子"
+      ],
+      "file": "yagakimi/52212-n4.webp",
+      "anchorWords": [
+        "大讲堂",
+        "聚光灯",
+        "护士服",
+        "面具"
+      ]
+    },
+    {
+      "id": "yagakimi-52213-n3",
+      "line": "yagakimi",
+      "uid": 52213,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "终将成为你_河堤暮色与打破约定的告白",
+      "title": "四月的约定，到这里为止",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "小糸侑",
+        "七海灯子"
+      ],
+      "file": "yagakimi/52213-n3.webp",
+      "anchorWords": [
+        "河堤",
+        "石阶",
+        "跨河桥",
+        "约定"
+      ]
+    },
+    {
+      "id": "yagakimi-52214-n3",
+      "line": "yagakimi",
+      "uid": 52214,
+      "node": 3,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "终将成为你_京都修学旅行与沙弥香的灯火",
+      "title": "纸灯笼下的告白",
+      "subtitle": "",
+      "fx": "warm-dust",
+      "chars": [
+        "佐伯沙弥香",
+        "七海灯子"
+      ],
+      "file": "yagakimi/52214-n3.webp",
+      "anchorWords": [
+        "旅馆",
+        "檐廊",
+        "纸灯笼",
+        "庭院"
+      ]
+    },
+    {
+      "id": "yagakimi-52215-n4",
+      "line": "yagakimi",
+      "uid": 52215,
+      "node": 4,
+      "lastNode": false,
+      "branch": "rg:yagakimi.15.n4.touko-confess",
+      "allowUserGate": true,
+      "eventKey": "终将成为你_天文馆穹顶与我喜欢的人",
+      "title": "暮色里的学生会室",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "七海灯子",
+        "小糸侑"
+      ],
+      "file": "yagakimi/52215-n4.webp",
+      "anchorWords": [
+        "学生会室",
+        "暮色",
+        "电车",
+        "手指"
+      ]
+    },
+    {
+      "id": "yagakimi-52216-n4",
+      "line": "yagakimi",
+      "uid": 52216,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "终将成为你_夜与朝：灯子家留宿与平安夜之约",
+      "title": "薄帘上的月光",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "七海灯子",
+        "小糸侑"
+      ],
+      "file": "yagakimi/52216-n4.webp",
+      "anchorWords": [
+        "台灯",
+        "窗帘",
+        "月光",
+        "被角"
+      ]
+    },
+    {
+      "id": "yagakimi-52223-n4",
+      "line": "yagakimi",
+      "uid": 52223,
+      "node": 4,
+      "lastNode": false,
+      "branch": "终章",
+      "allowUserGate": true,
+      "eventKey": "终将成为你_终章船路：同一片星空下的归途",
+      "title": "同一片冬夜星空",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "小糸侑",
+        "七海灯子"
+      ],
+      "file": "yagakimi/52223-n4.webp",
+      "anchorWords": [
+        "天文馆",
+        "穹顶",
+        "星座",
+        "志愿单"
+      ]
     }
   ],
   "repo": "campus-romance-cg"
