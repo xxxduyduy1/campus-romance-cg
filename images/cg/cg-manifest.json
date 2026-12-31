@@ -1,6 +1,6 @@
 {
   "schema": "campus-cg-manifest-v1",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "items": [
     {
       "id": "zerosector-52301-n1",
@@ -8860,6 +8860,304 @@
         "星座",
         "志愿单"
       ]
+    },
+    {
+      "id": "bocchi-53033-n2",
+      "line": "bocchi",
+      "uid": 53033,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "孤独摇滚_黄金周秋千与完熟芒果纸箱",
+      "title": "秋千上的邀约",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "后藤一里",
+        "伊地知虹夏"
+      ],
+      "file": "bocchi/53033-n2.webp"
+    },
+    {
+      "id": "bocchi-53033-n5",
+      "line": "bocchi",
+      "uid": 53033,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "孤独摇滚_黄金周秋千与完熟芒果纸箱",
+      "title": "完熟芒果的首演",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "后藤一里",
+        "伊地知虹夏",
+        "山田凉"
+      ],
+      "file": "bocchi/53033-n5.webp"
+    },
+    {
+      "id": "bocchi-53034-n6",
+      "line": "bocchi",
+      "uid": 53034,
+      "node": 6,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "孤独摇滚_下北泽打工与六弦贝斯归队",
+      "title": "第四个声部",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "后藤一里",
+        "伊地知虹夏",
+        "山田凉",
+        "喜多郁代"
+      ],
+      "file": "bocchi/53034-n6.webp"
+    },
+    {
+      "id": "bocchi-53035-n2",
+      "line": "bocchi",
+      "uid": 53035,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "孤独摇滚_乐队宣传照与作词焦虑",
+      "title": "起跳慢了半拍",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "后藤一里",
+        "伊地知虹夏",
+        "山田凉",
+        "喜多郁代"
+      ],
+      "file": "bocchi/53035-n2.webp"
+    },
+    {
+      "id": "bocchi-53036-n4",
+      "line": "bocchi",
+      "uid": 53036,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "孤独摇滚_STARRY试镜与苍蓝星球",
+      "title": "试镜的间奏",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "后藤一里",
+        "伊地知虹夏",
+        "山田凉",
+        "喜多郁代",
+        "伊地知星歌",
+        "PA小姐"
+      ],
+      "file": "bocchi/53036-n4.webp"
+    },
+    {
+      "id": "bocchi-53037-n5",
+      "line": "bocchi",
+      "uid": 53037,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "孤独摇滚_五张门票与金泽八景路演",
+      "title": "海风里的二重奏",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "后藤一里",
+        "广井菊里",
+        "粉丝1号",
+        "粉丝2号"
+      ],
+      "file": "bocchi/53037-n5.webp"
+    },
+    {
+      "id": "bocchi-53039-n4",
+      "line": "bocchi",
+      "uid": 53039,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "孤独摇滚_台风夜首演与孤独摇滚真意",
+      "title": "台风夜的第一步",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "后藤一里",
+        "伊地知虹夏",
+        "山田凉",
+        "喜多郁代"
+      ],
+      "file": "bocchi/53039-n4.webp"
+    },
+    {
+      "id": "bocchi-53039-n7",
+      "line": "bocchi",
+      "uid": 53039,
+      "node": 7,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "孤独摇滚_台风夜首演与孤独摇滚真意",
+      "title": "孤独摇滚！",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "后藤一里",
+        "伊地知虹夏"
+      ],
+      "file": "bocchi/53039-n7.webp"
+    },
+    {
+      "id": "bocchi-53040-n2",
+      "line": "bocchi",
+      "uid": 53040,
+      "node": 2,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "孤独摇滚_盛夏尾声的江之岛团建",
+      "title": "黑鸢来袭",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "后藤一里",
+        "伊地知虹夏",
+        "山田凉",
+        "喜多郁代"
+      ],
+      "file": "bocchi/53040-n2.webp"
+    },
+    {
+      "id": "bocchi-53041-n4",
+      "line": "bocchi",
+      "uid": 53041,
+      "node": 4,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "孤独摇滚_秀华祭请柬与新宿FOLT朝圣",
+      "title": "SICK HACK 的夜晚",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "广井菊里",
+        "清水伊莱莎",
+        "岩下志麻",
+        "后藤一里"
+      ],
+      "file": "bocchi/53041-n4.webp"
+    },
+    {
+      "id": "bocchi-53042-n6",
+      "line": "bocchi",
+      "uid": 53042,
+      "node": 6,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "孤独摇滚_秀华祭：断弦、滑棒与舞台跳水",
+      "title": "断弦与玻璃瓶",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "后藤一里",
+        "伊地知虹夏",
+        "山田凉",
+        "喜多郁代"
+      ],
+      "file": "bocchi/53042-n6.webp"
+    },
+    {
+      "id": "bocchi-53042-n7",
+      "line": "bocchi",
+      "uid": 53042,
+      "node": 7,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "孤独摇滚_秀华祭：断弦、滑棒与舞台跳水",
+      "title": "纵身一跃",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "后藤一里",
+        "喜多郁代"
+      ],
+      "file": "bocchi/53042-n7.webp"
+    },
+    {
+      "id": "bocchi-53043-n5",
+      "line": "bocchi",
+      "uid": 53043,
+      "node": 5,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "孤独摇滚_御茶水乐器街与新吉他诞生",
+      "title": "新琴与归途",
+      "subtitle": "",
+      "fx": "maple",
+      "chars": [
+        "后藤一里",
+        "伊地知虹夏",
+        "山田凉",
+        "喜多郁代"
+      ],
+      "file": "bocchi/53043-n5.webp"
+    },
+    {
+      "id": "bocchi-53045-n5",
+      "line": "bocchi",
+      "uid": 53045,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "孤独摇滚_新宿劲敌SIDEROS与平安夜派对",
+      "title": "沉默的平安夜餐桌",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "后藤一里",
+        "山田凉",
+        "大槻代代子"
+      ],
+      "file": "bocchi/53045-n5.webp"
+    },
+    {
+      "id": "bocchi-53048-n5",
+      "line": "bocchi",
+      "uid": 53048,
+      "node": 5,
+      "lastNode": false,
+      "branch": "any",
+      "eventKey": "孤独摇滚_网投保卫战与未确认现场决战",
+      "title": "站到话筒前",
+      "subtitle": "",
+      "fx": "none",
+      "chars": [
+        "后藤一里",
+        "伊地知虹夏",
+        "山田凉",
+        "喜多郁代"
+      ],
+      "file": "bocchi/53048-n5.webp"
+    },
+    {
+      "id": "bocchi-53053-n6",
+      "line": "bocchi",
+      "uid": 53053,
+      "node": 6,
+      "lastNode": true,
+      "branch": "any",
+      "eventKey": "孤独摇滚_《1977》MV、高三放榜与毕业启程",
+      "title": "向东名阪出发",
+      "subtitle": "",
+      "fx": "sakura",
+      "chars": [
+        "后藤一里",
+        "伊地知虹夏",
+        "山田凉",
+        "喜多郁代"
+      ],
+      "file": "bocchi/53053-n6.webp"
     }
   ],
   "repo": "campus-romance-cg"
